@@ -1,6 +1,6 @@
-## 🏠  [Home](https://www.youtube.com/)
+## 🏠  [Home](https://github.com/bounswe/bounswe2023group7/wiki)
 
 ## 👥 Who We Are
 
-* [Melih Gezer](https://www.youtube.com/)
+* [Melih Gezer](https://github.com/bounswe/bounswe2023group7/wiki/Melih-Gezer)
 
