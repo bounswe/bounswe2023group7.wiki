@@ -3,4 +3,5 @@
 ## 👥 Who We Are
 
 * [Melih Gezer](https://github.com/bounswe/bounswe2023group7/wiki/Melih-Gezer)
+* [Yunus Emre Altuğ](https://github.com/bounswe/bounswe2023group7/wiki/Yunus-Emre-Altu%C4%9F)
 
