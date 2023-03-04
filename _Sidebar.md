@@ -6,6 +6,7 @@
 * [Yunus Emre Altuğ](https://github.com/bounswe/bounswe2023group7/wiki/Yunus-Emre-Altu%C4%9F)
 * [Fatma Sena Alçı](https://github.com/bounswe/bounswe2023group7/wiki/Fatma-Sena-Alçı)
 * [Furkan Ülke](https://github.com/bounswe/bounswe2023group7/wiki/Furkan-Ülke)
+* [Hakan Karakuş](https://github.com/bounswe/bounswe2023group7/wiki/Hakan-Karaku%C5%9F)
 
 ## 📝 Researches
 
