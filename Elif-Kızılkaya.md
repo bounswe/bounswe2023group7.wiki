@@ -39,3 +39,12 @@ Regarding my experience, I worked at the Database Management Systems at Turkcell
 * <a href="https://github.com/elifkizilky"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"></img></a>
 
 </details>
+
+## Contributions
+</details>
+
+<details><summary>Week 1</summary>
+
+<!---Note the *double enter* or else Markdown won't work--->
+
+</details>
