@@ -1,0 +1,41 @@
+# Hello :wave:
+
+<img align="left" src="https://user-images.githubusercontent.com/69367633/222961407-5a6f32d9-5ee8-4975-b26b-db7e1fc9551b.jpg" height = "150" width = "180" > I'm a senior computer engineering student at Bogazici University. I'm also doing double major in physics. Since astronomy and physics are my favorite subjects since I was little, this contributed to my interest in satellites and curiosity about signal processing. Apart from these, I love cinema very much and spend most of my free time watching movies or going to the cinema.
+
+Regarding my experience, I worked at the Database Management Systems at Turkcell and did a testing tool for large databases. Then, I had a little experience with game programming. I like to try many things and see if I like them and try to improve myself in various fields.
+
+
+## Skills and Interests
+
+<details open>
+<summary>Skills</summary>
+
+<!---Note the *double enter* or else Markdown won't work--->
+* <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"></img>
+* <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"></img>
+* <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white"></img>
+* <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54"></img>
+
+
+</details>
+
+<details><summary>Interests</summary>
+
+<!---Note the *double enter* or else Markdown won't work--->
+* Cinema
+* Satellites
+* Astronomy
+* Physics
+* Dinosaurs
+
+</details>
+
+## Contact Info
+
+<!---Note the *double enter* or else Markdown won't work--->
+* <a href="mailto:elifkizilky@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></img></a>
+* <a href="https://www.linkedin.com/in/elif-k%C4%B1z%C4%B1lkaya-608bb4177/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></img></a>
+* <a href="https://www.instagram.com/elifkizilky/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></img></a> 
+* <a href="https://github.com/elifkizilky"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"></img></a>
+
+</details>
