@@ -46,5 +46,10 @@ Regarding my experience, I worked at the Database Management Systems at Turkcell
 <details><summary>Week 1</summary>
 
 <!---Note the *double enter* or else Markdown won't work--->
+| Task                 | Subject        | Result   |
+| ------------------   | -------------- | -------  |
+| Attended meeting 1   | Organizational |          |
+
+
 
 </details>
