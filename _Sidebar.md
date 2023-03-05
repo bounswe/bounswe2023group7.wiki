@@ -1,3 +1,4 @@
+# Welcome to the Wiki Page of Group 7! 👋 
 ## 🏠  [Home](https://github.com/bounswe/bounswe2023group7/wiki)
 
 ## 👥 Who We Are
