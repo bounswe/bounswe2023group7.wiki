@@ -6,7 +6,7 @@
 
 + [Youtube Api](https://github.com/bounswe/bounswe2023group7/wiki/Youtube-Api)
 
-+ [Flutter](https://github.com/bounswe/bounswe2023group7/wiki/Flutter)
++ [Flutter](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(M.-Tayyip-Kamilo%C4%9Flu))
 
 + [thirdweb](https://github.com/bounswe/bounswe2023group7/wiki/thirdweb)
 
