@@ -18,9 +18,9 @@ The Unity Machine Learning Agents Toolkit (ML-Agents) is an open-source project 
 ***
 
 ## Where does it lack?
-*	It does not hava a wiki page.
+*	It does not have a wiki page.
 *	It does not have a sufficient number of labels to properly define an issue.
-*	It does not hava a good issue management system. Some issues remain open even though problem is resolved.
+*	It does not have a good issue management system. Some issues remain open even though problem is resolved.
 
 ***
 
