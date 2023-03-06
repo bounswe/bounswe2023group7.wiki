@@ -12,9 +12,9 @@ The Clash of Clans API provides game related data to everyone that wants to deve
 ## Things I Like
 * The API has a well-defined [swagger documentation](https://developer.clashofclans.com/#/documentation) that enables the developer to try the endpoints easily. 
 * The response bodies for different status codes are documented also. Thanks to this, the developers probably do not encounter unexpected responses.
-# Things I Dislike
+## Things I Dislike
 * Even though the API has detailed documentation, there are no example values for endpoint parameters. Maybe there can be some example player and clan tags.
-# An Example Call
+## An Example Call
 **Request URL**: https://api.clashofclans.com/v1/players/%2390JUYPRO <br/>
 **Method**: GET <br/>
 **Headers**: `Authorization: Bearer API_TOKEN` <br/>
