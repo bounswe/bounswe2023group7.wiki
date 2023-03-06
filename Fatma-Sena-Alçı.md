@@ -47,7 +47,7 @@ I love to watch films, play games and travel. Also, I love to go to the gym.
 ## Contributions
 </details>
 
-<details><summary>Week #</summary>
+<details><summary>Week 1</summary>
 
 <!---Note the *double enter* or else Markdown won't work--->
 | Task                 | Subject        | Result   |
