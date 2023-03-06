@@ -1,22 +1,22 @@
 # Meeting Details
 
-**Date**: 1 January 1970 \
-**Location**: \
-**Time**: 16.00 - 17.15 \
-**Moderator**: \
-**Note Taker**: 
+:date: **Date**: 1 January 1970 \
+:world_map: **Location**: \
+:alarm_clock: **Time**: 16.00 - 17.15 \
+:speaking_head: **Moderator**: \
+:pencil2: **Note Taker**: 
 
-# Participants
+# :busts_in_silhouette: Participants
 - x
 - y
 - z
 
-# Agenda
+# :clipboard: Agenda
 - a
 - b
 - c
 
-# Discussion Notes
+# :mega: Discussion Notes
 - a
   - a1
   - a2
@@ -27,7 +27,7 @@
   - b3
 
 
-# Action Items
+# :pushpin: Action Items
 |Action|Assignee|Deadline|
 | --- | --- | --- |
 |    action1    |     x     |     01.01.1970     |
