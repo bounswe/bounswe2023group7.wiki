@@ -14,4 +14,5 @@
 
 ## 📝 Researches
 * [Furkan Ülke](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Furkan-Ülke))
+* [Elif Kızılkaya](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Elif-K%C4%B1z%C4%B1lkaya))
 
