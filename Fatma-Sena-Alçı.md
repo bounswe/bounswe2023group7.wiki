@@ -1,3 +1,37 @@
 # Hello :wave:
 
-<img align="left" src="https://user-images.githubusercontent.com/98026115/223132812-4e1a06ea-f688-4a4f-8684-c8bd069c01b6.jpeg" height = "180" width = "180" > Hi, I am Sena. I am a junior computer engineering student at Bogazici University. I am  trying different fields of work to find the one that suits me. For now, I am interested in games, web3 applications and frontend developments. I am working as a blockchain developer intern. Also, I love watching films and playing games. 
+<img align="left" src="https://user-images.githubusercontent.com/98026115/223132812-4e1a06ea-f688-4a4f-8684-c8bd069c01b6.jpeg" height = "180" width = "180" > Hi, I am Sena. I am a junior computer engineering student at Bogazici University. I am  trying different fields of work to find the one that suits me. For now, I am interested in games, web3 applications and frontend developments. I am working as a blockchain developer intern. 
+      I love watching films and playing games. Also, I love to go to the gym.
+
+
+## Skills and Interests
+
+<details open>
+<summary>Skills</summary>
+
+<!---Note the *double enter* or else Markdown won't work--->
+* <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"></img>
+* <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"></img>
+* <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white"></img>
+* <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54"></img>
+
+
+</details>
+
+<details><summary>Interests</summary>
+
+<!---Note the *double enter* or else Markdown won't work--->
+* Games
+* Cinema
+* Museums
+* Travel
+
+
+</details>
+
+## Contact Info
+
+<!---Note the *double enter* or else Markdown won't work--->
+* <a href="mailto:fatmasenaalci@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></img></a>
+* <a href="https://www.linkedin.com/in/fatmasenaalci/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></img></a> 
+* <a href="https://github.com/senaal"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"></img></a>
