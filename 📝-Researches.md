@@ -9,3 +9,5 @@
 + [Flutter](https://github.com/bounswe/bounswe2023group7/wiki/Flutter)
 
 + [thirdweb](https://github.com/bounswe/bounswe2023group7/wiki/thirdweb)
+
++ [DS4Windows](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Yunus-Emre-Altu%C4%9F))
