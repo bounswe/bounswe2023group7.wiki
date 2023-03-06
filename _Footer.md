@@ -1,1 +1,0 @@
-*prepared by* **Melih Gezer**.
