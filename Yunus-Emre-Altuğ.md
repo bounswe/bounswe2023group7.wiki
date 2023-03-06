@@ -18,9 +18,7 @@ Hello. I am a junior Computer Engineering student at Boğaziçi University. I am
 * Game Development
 * Video/Photo Editing
 * Video Games
-</details>
-
-<details open><summary><h2>Contact</h2></summary>
+</details><details open><summary><h2>Contact</h2></summary>
 
 * [<img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"></img>](https://github.com/yunusemrealtug)
 * [<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></img>](https://www.linkedin.com/in/yunus-emre-altu%C4%9F-79040a226)
