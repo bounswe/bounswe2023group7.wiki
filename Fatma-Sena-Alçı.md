@@ -1,6 +1,6 @@
 # Hello :wave:
 
-<img align="left" src="https://user-images.githubusercontent.com/98026115/223132812-4e1a06ea-f688-4a4f-8684-c8bd069c01b6.jpeg" height = "180" width = "180" > Hi, I am Sena. I am a junior computer engineering student at Bogazici University. I am  trying different fields of work to find the one that suits me. For now, I am interested in games, web3 applications and frontend developments. I am working as a blockchain developer intern. Additionally, I have some experience on frontend development.
+<img align="left" src="https://user-images.githubusercontent.com/98026115/223132812-4e1a06ea-f688-4a4f-8684-c8bd069c01b6.jpeg" height = "150" width = "150" > Hi, I am Sena. I am a junior computer engineering student at Bogazici University. I am  trying different fields of work to find the one that suits me. For now, I am interested in games, web3 applications and frontend developments. I am working as a blockchain developer intern. Additionally, I have some experience on frontend development.
 
 I love to watch films, play games and travel. Also, I love to go to the gym.
 
@@ -17,7 +17,8 @@ I love to watch films, play games and travel. Also, I love to go to the gym.
 * <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"></img>
 * <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white"></img>
 * <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54"></img>
-* <img src="https://img.shields.io/badge/Yarn-2C8EBB?style=for-the-badge&logo=yarn&logoColor=white"></img>
+* <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"></img>
+* <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"></img>
 * <img src="https://img.shields.io/badge/Solidity-e6e6e6?style=for-the-badge&logo=solidity&logoColor=black"></img>
 </details>
 
