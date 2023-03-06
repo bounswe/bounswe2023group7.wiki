@@ -5,18 +5,13 @@
 I love watching films and playing games. Also, I love to go to the gym.
 
 
-
-
-
-
-## Skills and Interests
+### Skills and Interests
 
 <details open>
 <summary>Skills</summary>
 
 <!---Note the *double enter* or else Markdown won't work--->
 * <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"></img>
-* <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"></img>
 * <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white"></img>
 * <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54"></img>
 
