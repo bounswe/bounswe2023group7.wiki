@@ -40,9 +40,9 @@ I am interested in backend development -espcially Java Spring and still learning
 
 <!---Note the *double enter* or else Markdown won't work--->
 * <a href="mailto:mt.kamiloglu@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></img></a>
-* <a href="[linkedin_link](https://www.linkedin.com/in/muhammettayyipkamiloglu/)"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></img></a>
-* <a href="[instagram_link](https://www.instagram.com/tayyip.kamiloglu/)"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></img></a> 
-* <a href="[github_link](https://github.com/mtkamiloglu)"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"></img></a>
+* <a href="https://www.linkedin.com/in/muhammettayyipkamiloglu/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></img></a>
+* <a href="https://www.instagram.com/tayyip.kamiloglu/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></img></a> 
+* <a href="https://github.com/mtkamiloglu"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"></img></a>
 
 </details>
 
