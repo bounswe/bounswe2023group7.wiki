@@ -3,4 +3,4 @@ Hi! I am a junior Computer Engineering student at [Bogazici University](https://
 Here you can see my personal links below.
 * [LinkedIn](https://www.linkedin.com/in/furkan-ülke-285511171)
 * [Github](https://github.com/frknlke)
-* Mail: frknlke@yandex.com
+* [Mail](mailto:frknlke@yandex.com)
