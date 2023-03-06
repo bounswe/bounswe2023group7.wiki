@@ -23,10 +23,10 @@ I love watching films and playing games. Also, I love to go to the gym.
 <details><summary>Interests</summary>
 
 <!---Note the *double enter* or else Markdown won't work--->
-* Games
-* :movie_camera: Cinema
-* Museums
-* Travel
+:video_game: Games
+:movie_camera: Cinema
+:moyai: Museums
+:airplane: Travel
 
 
 </details>
