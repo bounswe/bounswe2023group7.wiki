@@ -34,7 +34,9 @@ I am an Erasmus exchange student from Germany. Right now I am at the computeer e
 ## Contact Info
 
 <!---Note the *double enter* or else Markdown won't work--->
-
+* <a href="mailto:marcel.namyslo@student.kit.edu"><img src="https://img.shields.io/badge/Microsoft_Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white"></img></a>
+* [<img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"></img>](https://github.com/Mercyrion)
+* [<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></img>](https://www.linkedin.com/in/marcel-namyslo-1653a2268/)
 </details>
 
 ## Contributions
