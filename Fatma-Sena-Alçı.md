@@ -24,8 +24,11 @@ I love watching films and playing games. Also, I love to go to the gym.
 
 <!---Note the *double enter* or else Markdown won't work--->
 :video_game: Games
+
 :movie_camera: Cinema
+
 :moyai: Museums
+
 :airplane: Travel
 
 
