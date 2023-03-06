@@ -5,8 +5,6 @@
 Hello. I am a junior Computer Engineering student at Boğaziçi University. I am interested in Machine Learning, game development and web scraping. I have worked as Machine Learning intern in Virasoft. Except computer science, I am keen on video/photo editing.
 <br/><br/>I enjoy video games and cinema like most people.  Although, I like watching sports competitions, I mostly play basketball or tennis in my free time.
 <br/><br/><br/><br/>
-
-
 <details open><summary><h2> Skills & Experiences</h2></summary>
 
 * <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white"></img>
