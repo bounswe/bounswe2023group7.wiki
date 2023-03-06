@@ -1,12 +1,12 @@
 # Meeting Details
 
-**Date**: 5 March 2023 \
-**Location**: Discord \
-**Time**: 16.00 - 17.15 \
-**Moderator**: Elif Kızılkaya \
-**Note Taker**: Hakan Karakuş
+:date: **Date**: 5 March 2023 \
+:world_map: **Location**: Discord \
+:alarm_clock: **Time**: 16.00 - 17.15 \
+:speaking_head: **Moderator**: Elif Kızılkaya \
+:pencil2: **Note Taker**: Hakan Karakuş
 
-# Participants
+# :busts_in_silhouette: Participants
 - Elif Kızılkaya
 - Hakan Karakuş
 - Furkan Ülke
@@ -18,7 +18,7 @@
 - Fatma Sena Alçı
 - Yunus Emre Altuğ
 
-# Agenda
+# :clipboard: Agenda
 - Introducing ourselves
 - Our wiki page design & content
 - Communication channels
@@ -27,7 +27,7 @@
 - Meeting notes
 - New labels for issues
 
-# Discussion Notes
+# :mega: Discussion Notes
 - Communication channels
 
   - Discord will be used as the communication channel. Online meetings will also be held on Discord.
@@ -54,7 +54,7 @@
   - Labels describing status, effort, priority are needed.
 
 
-# Action Items
+# :pushpin: Action Items
 |Action|Assignee|Deadline|
 | --- | --- | --- |
 | Create template for meeting notes | Hakan Karakuş | 07.03.2023 |
