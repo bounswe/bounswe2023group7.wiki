@@ -11,3 +11,5 @@
 + [thirdweb](https://github.com/bounswe/bounswe2023group7/wiki/thirdweb)
 
 + [DS4Windows](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Yunus-Emre-Altu%C4%9F))
+
++ [Clash of Clans API](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-API-(%C3%96mer-%C5%9Eafak-Bebek))
