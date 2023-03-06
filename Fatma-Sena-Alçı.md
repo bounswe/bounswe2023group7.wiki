@@ -1,8 +1,8 @@
 # Hello :wave:
 
-<img align="left" src="https://user-images.githubusercontent.com/98026115/223132812-4e1a06ea-f688-4a4f-8684-c8bd069c01b6.jpeg" height = "180" width = "180" > Hi, I am Sena. I am a junior computer engineering student at Bogazici University. I am  trying different fields of work to find the one that suits me. For now, I am interested in games, web3 applications and frontend developments. I am working as a blockchain developer intern. 
+<img align="left" src="https://user-images.githubusercontent.com/98026115/223132812-4e1a06ea-f688-4a4f-8684-c8bd069c01b6.jpeg" height = "180" width = "180" > Hi, I am Sena. I am a junior computer engineering student at Bogazici University. I am  trying different fields of work to find the one that suits me. For now, I am interested in games, web3 applications and frontend developments. I am working as a blockchain developer intern. Additionally, I have some experience on frontend development.
 
-I love watching films and playing games. Also, I love to go to the gym.
+I love to watch films, play games and travel. Also, I love to go to the gym.
 
 
 
@@ -26,12 +26,13 @@ I love watching films and playing games. Also, I love to go to the gym.
 <!---Note the *double enter* or else Markdown won't work--->
 :video_game: Games
 
-:movie_camera: Cinema
+:clapper: Cinema
 
 :moyai: Museums
 
-:airplane: Travel
+:camera: Taking Photos
 
+:sparkler: Parties
 
 </details>
 
