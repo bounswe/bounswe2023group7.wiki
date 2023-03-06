@@ -14,5 +14,5 @@ Hi 👋, I'm a Computer Engineering student at Boğaziçi University. I develop 
 * Movies & TV Series
 
 ### Contact
-email: guneyyuksel7@gmail.com
-[Github](https://github.com/SouthAscend)
+* email: guneyyuksel7@gmail.com 
+* [Github](https://github.com/SouthAscend)
