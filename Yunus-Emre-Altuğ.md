@@ -2,7 +2,7 @@
 
 <img align="left" src="https://user-images.githubusercontent.com/100098311/223149288-7d75aa75-ce4b-4bc7-b03e-3e934ec1a55e.jpg" height = "180" width = "150" > 
 
-Hello. I am a junior Computer Engineering student at Boğaziçi University. I am interested in Machine Learning, game development and web scraping. I have worked as Machine Learning intern in Virasoft. Except computer science, I am keen on video/photo editing.
+I am a junior Computer Engineering student at Boğaziçi University. I am interested in Machine Learning, game development and web scraping. I have worked as Machine Learning intern in Virasoft. Except computer science, I am keen on video/photo editing.
 <br/><br/>I enjoy video games and cinema like most people.  Although, I like watching sports competitions, I mostly play basketball or tennis in my free time.
 <br/><br/>
 <details open><summary><h2> Skills & Experiences</h2></summary>
