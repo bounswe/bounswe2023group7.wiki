@@ -1,6 +1,5 @@
 # Hello :wave:
 <img align="left" src="https://user-images.githubusercontent.com/61520034/223525911-52ea7a32-ca5b-4616-9d8f-8e93f3da4261.jpeg" height ="190" width ="170" >
-<br/>
 
 I am a junior Computer Engineering student at [Bogazici University](https://www.boun.edu.tr). I am interested in artificial intelligence and want to advance in this field. During my internship at Baykar Tech, I worked on Reinforcement Learning. Although I have focused on AI development so far, I would like to have experience in web applications and game development. 
 
