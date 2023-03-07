@@ -16,3 +16,5 @@
 
 ## 📝 [Researches](https://github.com/bounswe/bounswe2023group7/wiki/%F0%9F%93%9D-Researches)
 
+## 📃 [Templates](https://github.com/bounswe/bounswe2023group7/wiki/Templates)
+
