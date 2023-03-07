@@ -4,7 +4,7 @@
 
 + [Unity ML-Agents Toolkit](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Furkan-%C3%9Clke))
 
-+ [Youtube Api](https://github.com/bounswe/bounswe2023group7/wiki/Youtube-Api)
++ [Youtube API](https://github.com/bounswe/bounswe2023group7/wiki/Youtube-Api-(Melih-Gezer))
 
 + [Flutter](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(M.-Tayyip-Kamilo%C4%9Flu))
 
