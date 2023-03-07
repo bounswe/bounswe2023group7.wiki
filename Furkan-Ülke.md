@@ -1,6 +1,55 @@
-Hi! I am a junior Computer Engineering student at [Bogazici University](https://www.boun.edu.tr). I am interested in artificial intelligence and want to advance in this field. This page will contain my personal info and also my weekly efforts for [Cmpe 352](https://www.cmpe.boun.edu.tr/tr/courses/cmpe352) and [Cmpe 451](https://www.cmpe.boun.edu.tr/tr/courses/cmpe451) courses. I am also very fond of learning history in all its forms.
+# Hello :wave:
+<img align="left" src="https://user-images.githubusercontent.com/61520034/223525911-52ea7a32-ca5b-4616-9d8f-8e93f3da4261.jpeg" height ="190" width ="170" >
+<br/>
 
-Here you can see my personal links below.
-* [LinkedIn](https://www.linkedin.com/in/furkan-ülke-285511171)
-* [Github](https://github.com/frknlke)
-* [Mail](mailto:frknlke@yandex.com)
+I am a junior Computer Engineering student at [Bogazici University](https://www.boun.edu.tr). I am interested in artificial intelligence and want to advance in this field. During my internship at Baykar Tech, I worked on Reinforcement Learning. Although I have focused on AI development so far, I would like to have experience in web applications and game development. 
+
+I am interested in every subdomain of history. Also, getting lost in the Tolkien universe is one of my favorite activities. 
+
+This page will contain my personal info and also my weekly efforts for [Cmpe 352](https://www.cmpe.boun.edu.tr/tr/courses/cmpe352) and [Cmpe 451](https://www.cmpe.boun.edu.tr/tr/courses/cmpe451) courses.
+
+<br/>
+
+## Skills & Experiences
+
+* <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"> </img><img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white"></img>
+
+* <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white"></img> <img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue"></img>
+
+* <img src="https://img.shields.io/badge/Numpy-777BB4?style=for-the-badge&logo=numpy&logoColor=white"></img> <img src="https://img.shields.io/badge/Pandas-2C2D72?style=for-the-badge&logo=pandas&logoColor=white"></img>
+
+* <img src="https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white">
+
+* <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=TensorFlow&logoColor=white"></img> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"></img>
+
+<br/>
+
+## Interests & Hobbies
+* 🥊 Boxing
+* ♟️ Chess
+* 🏓 Table Tennis
+* 🎮 Video Games
+
+<br/>
+
+## Contact Info
+* <a href="https://www.linkedin.com/in/furkan-ülke-285511171"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></img></a>
+* <a href="https://github.com/frknlke"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"></img></a>
+* <a href="mailto:frknlke@yandex.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></img></a>
+
+<br/>
+
+## Contributions
+</details>
+
+<details><summary>Week 1</summary>
+
+<!---Note the *double enter* or else Markdown won't work--->
+| Task                 | Subject        | Result   |
+| ------------------   | -------------- | -------  |
+| Attended meeting 1   | Organizational |          |
+
+
+</details>
+
+
