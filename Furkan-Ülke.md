@@ -5,8 +5,6 @@ I am a junior Computer Engineering student at [Bogazici University](https://www.
 
 I am interested in every subdomain of history. Also, getting lost in the Tolkien universe is one of my favorite activities. 
 
-This page will contain my personal info and also my weekly efforts for [Cmpe 352](https://www.cmpe.boun.edu.tr/tr/courses/cmpe352) and [Cmpe 451](https://www.cmpe.boun.edu.tr/tr/courses/cmpe451) courses.
-
 <br/>
 
 ## Skills & Experiences
