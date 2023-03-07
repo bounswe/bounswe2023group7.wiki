@@ -1,4 +1,4 @@
-## There are our researches on a github repository or an api below.
+## These are our research on a GitHub repository or an API below.
 
 + [SpaceVim](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Elif-K%C4%B1z%C4%B1lkaya))
 
