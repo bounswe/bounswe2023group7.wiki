@@ -4,4 +4,4 @@
 
 * 👫 [Personal Page Template](https://github.com/bounswe/bounswe2023group7/wiki/Personal-Page-Template)
 
-* 😢 Issue Template (will be added soon)
+* 📎 [Task Issue Template](https://github.com/bounswe/bounswe2023group7/issues/new/choose)
