@@ -4,7 +4,7 @@
 
 ## About 
 
-thirdweb is open-source and decentralized development tools. This tools makes it very easy to enter web3 development circle and no-code community. It includes almost everything to be part of web3 environment and provides to connect your work to the chains. 
+thirdweb is open-source and decentralized development tools. These tools make it very easy to enter web3 development circle and no-code community. It includes almost everything to be part of web3 environment and provides to connect your work to the chains. 
 
 
 ## Advantages of this repo
