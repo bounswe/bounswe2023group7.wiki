@@ -17,3 +17,5 @@
 + [Metahuman DNA Calibration](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(G%C3%BCney-Y%C3%BCksel))
 
 + [Manim](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Hakan-Karaku%C5%9F))
+
++ [ChatGPT Desktop Applications](https://github.com/bounswe/bounswe2023group7/wiki/Favourite-Repository-(Mehmet-Tuluyhan-S%C3%B6zen))
