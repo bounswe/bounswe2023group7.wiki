@@ -1,5 +1,5 @@
 # [ChatGPT Desktop](https://github.com/lencx/ChatGPT)
-<img align="right" src="https://github.com/lencx/ChatGPT/blob/main/public/logo.png" height = "120" width ="250">
+<img align="right" src="https://github.com/lencx/ChatGPT/blob/main/public/logo.png" height = "200" width ="200">
 
 
 ## About 
