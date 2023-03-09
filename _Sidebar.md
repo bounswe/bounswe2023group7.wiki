@@ -20,3 +20,4 @@
 
 ## 📓 [Meeting Notes (Cmpe352)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-Notes-(Cmpe-352))
 
+## :eyes: Requirements
