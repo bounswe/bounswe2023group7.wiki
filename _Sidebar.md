@@ -13,6 +13,7 @@
 * [Ömer Şafak Bebek](https://github.com/bounswe/bounswe2023group7/wiki/%C3%96mer-%C5%9Eafak-Bebek)
 * [Güney Yüksel](https://github.com/bounswe/bounswe2023group7/wiki/G%C3%BCney-Y%C3%BCksel)
 * [Mehmet Tuluyhan Sözen](https://github.com/bounswe/bounswe2023group7/wiki/Mehmet-Tuluyhan-S%C3%B6zen)
+* [Marcel Namyslo](https://github.com/bounswe/bounswe2023group7/wiki/Marcel)
 
 ## 📝 [Researches](https://github.com/bounswe/bounswe2023group7/wiki/%F0%9F%93%9D-Researches)
 
