@@ -26,6 +26,9 @@ Briefly, this project is being developed to make gamers be able to socialize. Mo
     + [thirdweb](https://github.com/bounswe/bounswe2023group7/wiki/thirdweb)
     + [DS4Windows](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Yunus-Emre-Altu%C4%9F))
     + [Metahuman DNA Calibration](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(G%C3%BCney-Y%C3%BCksel))
+    + [Manim](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Hakan-Karaku%C5%9F))
+    + [ChatGPT Desktop Applications](https://github.com/bounswe/bounswe2023group7/wiki/Favourite-Repository-(Mehmet-Tuluyhan-S%C3%B6zen))
+    + [Lanelet2](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Marcel))
 * APIs
     + [Youtube API](https://github.com/bounswe/bounswe2023group7/wiki/Youtube-Api-(Melih-Gezer))
     + [Clash of Clans API](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-API-(%C3%96mer-%C5%9Eafak-Bebek))
