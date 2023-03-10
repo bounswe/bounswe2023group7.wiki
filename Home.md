@@ -15,10 +15,10 @@ Briefly, this project is being developed to make gamers be able to socialize. Mo
 - [*Muhammet Tayyip Kamiloğlu*](https://github.com/bounswe/bounswe2023group7/wiki/Muhammet-Tayyip-Kamilo%C4%9Flu)
 - [*Ömer Şafak Bebek*](https://github.com/bounswe/bounswe2023group7/wiki/%C3%96mer-%C5%9Eafak-Bebek)
 - [*Yunus Emre Altuğ*](https://github.com/bounswe/bounswe2023group7/wiki/Yunus-Emre-Altu%C4%9F)
-## 📝 Meeting Notes of 352
+## 📓 Meeting Notes of 352
 * [Meeting #1 (05.03.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%231-(05.03.2023))
 ## :eyes: Requirements
-## 🔬 Researches
+## 📝 Researches
 * Repositories
     + [SpaceVim](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Elif-K%C4%B1z%C4%B1lkaya))
     + [Unity ML-Agents Toolkit](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Furkan-%C3%9Clke))
