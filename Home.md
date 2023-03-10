@@ -1,1 +1,36 @@
-Welcome to the bounswe2023group7 wiki!
+# Welcome to the bounswe2023group7 wiki! <br/>
+##  👥 Who We Are <br/>
+We are students at the Computer Engineering department of Bogazici University. The picture below includes our team members. <br/>
+## ℹ️ About the Project
+Briefly, this project is being developed to make gamers be able to socialize. More details can be found [here]().
+## 👤 Team Members
+- [*Elif Kızılkaya*](https://github.com/bounswe/bounswe2023group7/wiki/Elif-K%C4%B1z%C4%B1lkaya)
+- [*Fatma Sena Alçı*](https://github.com/bounswe/bounswe2023group7/wiki/Fatma-Sena-Al%C3%A7%C4%B1)
+- [*Furkan Ülke*](https://github.com/bounswe/bounswe2023group7/wiki/Furkan-%C3%9Clke)
+- [*Güney Yüksel*](https://github.com/bounswe/bounswe2023group7/wiki/G%C3%BCney-Y%C3%BCksel)
+- [*Hakan Karakuş*](https://github.com/bounswe/bounswe2023group7/wiki/Hakan-Karaku%C5%9F)
+- [*Marcel Namyslo*](https://github.com/bounswe/bounswe2023group7/wiki/Marcel)
+- [*Mehmet Tuluyhan Sözen*](https://github.com/bounswe/bounswe2023group7/wiki/Mehmet-Tuluyhan-S%C3%B6zen)
+- [*Melih Gezer*](https://github.com/bounswe/bounswe2023group7/wiki/Melih-Gezer)
+- [*Muhammet Tayyip Kamiloğlu*](https://github.com/bounswe/bounswe2023group7/wiki/Muhammet-Tayyip-Kamilo%C4%9Flu)
+- [*Ömer Şafak Bebek*](https://github.com/bounswe/bounswe2023group7/wiki/%C3%96mer-%C5%9Eafak-Bebek)
+- [*Yunus Emre Altuğ*](https://github.com/bounswe/bounswe2023group7/wiki/Yunus-Emre-Altu%C4%9F)
+## 📝 Meeting Notes of 352
+* [Meeting #1 (05.03.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%231-(05.03.2023))
+## :eyes: Requirements
+## 🔬 Researches
+* Repositories
+    + [SpaceVim](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Elif-K%C4%B1z%C4%B1lkaya))
+    + [Unity ML-Agents Toolkit](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Furkan-%C3%9Clke))
+    + [Flutter](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(M.-Tayyip-Kamilo%C4%9Flu))
+    + [thirdweb](https://github.com/bounswe/bounswe2023group7/wiki/thirdweb)
+    + [DS4Windows](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Yunus-Emre-Altu%C4%9F))
+    + [Metahuman DNA Calibration](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(G%C3%BCney-Y%C3%BCksel))
+* APIs
+    + [Youtube API](https://github.com/bounswe/bounswe2023group7/wiki/Youtube-Api-(Melih-Gezer))
+    + [Clash of Clans API](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-API-(%C3%96mer-%C5%9Eafak-Bebek))
+
+
+
+
+
