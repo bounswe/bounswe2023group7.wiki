@@ -51,10 +51,10 @@
   - Group photo will be taken and added.
   - Description will be updated.
 
--ReadMe
+- ReadMe
   - GitHub profiles will be added.
 
--Wiki sidebar
+- Wiki sidebar
 
 
 
