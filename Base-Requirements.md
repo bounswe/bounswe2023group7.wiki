@@ -33,4 +33,21 @@ In this page, all the base requirements for gaming community platform were liste
 8. Platform shall have functionality that users can offline events and online meetings.
     * 8.1 Users shall be able to add locations with geotagging for offline events.
   
+9. Platform shall have web page and Android application.
+    * 9.1 Platform shall be a web application with API implementations for the front end.
+    * 9.2 Android application of platform shall have same functionalities with web application.
+    * 9.3 Android application shall provide a satisfying user experience.
+    * 9.4 Android application shall keep users active with regular notifications. 
+    * 9.5 Web application and Android application shall have different user interface regarding to user experience and ease of use.
+
+10. Platform shall allow to annotate text or image to clarify posts.
+    * 10.1 Users shall be able to annotate content on the platform with text or images.
+    * 10.2 Annotations can be a URI that should act as a hyperlink, or semantic resources that provide detailed information about the resource.
+    * 10.3 Annotations shall be compliant with the W3C Web Annotation Data Model and checked to follow W3C standards.
+
+11. Ethical concerns shall be considered.
+    * 11.1 The rules defined by GDPR/KVKK shall be followed while implementing the project. 
+    * 11.2 Personal information and contact information shall be protect according to GDPR.
+    * 11.3 Adherence to copyrights and licensing considerations shall be secured.
+
      
