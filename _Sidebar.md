@@ -16,9 +16,39 @@
 * [Marcel Namyslo](https://github.com/bounswe/bounswe2023group7/wiki/Marcel)
 
 ## 📝 [Researches](https://github.com/bounswe/bounswe2023group7/wiki/%F0%9F%93%9D-Researches)
+<details>
+<summary>Researches</summary>
+
++ [SpaceVim](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Elif-K%C4%B1z%C4%B1lkaya))
++ [Unity ML-Agents Toolkit](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Furkan-%C3%9Clke))
++ [Youtube API](https://github.com/bounswe/bounswe2023group7/wiki/Youtube-Api-(Melih-Gezer))
++ [Flutter](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(M.-Tayyip-Kamilo%C4%9Flu))
++ [thirdweb](https://github.com/bounswe/bounswe2023group7/wiki/thirdweb)
++ [DS4Windows](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Yunus-Emre-Altu%C4%9F))
++ [Clash of Clans API](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-API-(%C3%96mer-%C5%9Eafak-Bebek))
++ [Metahuman DNA Calibration](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(G%C3%BCney-Y%C3%BCksel))
++ [Manim](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Hakan-Karaku%C5%9F))
++ [ChatGPT Desktop Applications](https://github.com/bounswe/bounswe2023group7/wiki/Favourite-Repository-(Mehmet-Tuluyhan-S%C3%B6zen))
++ [Lanelet2](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Marcel))
+</details>
 
 ## 📃 [Templates](https://github.com/bounswe/bounswe2023group7/wiki/Templates)
+<details>
+<summary>Templates</summary>
+
++ [📓 Meeting Notes Template](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-Notes-Template-(Meeting-%23%3F-01.01.1970))
++ [👫 Personal Page Template](https://github.com/bounswe/bounswe2023group7/wiki/Personal-Page-Template)
++ [📎 Task Issue Template](https://github.com/bounswe/bounswe2023group7/issues/new/choose)
+</details>
+
 
 ## 📓 [Meeting Notes (Cmpe352)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-Notes-(Cmpe-352))
+<details>
+<summary>Meeting Notes</summary>
+
++ [Meeting #1 (05.03.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%231-(05.03.2023))
++ [Customer Meeting #1 (10.03.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Customer-Meeting-%231-(09.03.2023))
+
+</details>
 
 ## :eyes: Requirements
