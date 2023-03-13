@@ -55,7 +55,8 @@
   - GitHub profiles will be added.
 
 - Wiki sidebar
-
+  - The links inside the page will be moved to the sidebar.
+  - To be alphabetized
 
 
 # :pushpin: Action Items
