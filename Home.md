@@ -17,6 +17,7 @@ Briefly, this project is being developed to make gamers be able to socialize. Mo
 - [*Yunus Emre Altuğ*](https://github.com/bounswe/bounswe2023group7/wiki/Yunus-Emre-Altu%C4%9F)
 ## 📓 Meeting Notes of 352
 * [Meeting #1 (05.03.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%231-(05.03.2023))
+* [Meeting #2 (10.03.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-Notes-%232-(10.03.2023))
 ## :eyes: Requirements
 * [Base Requirements](https://github.com/bounswe/bounswe2023group7/wiki/Base-Requirements)
 ## 📝 Researches
