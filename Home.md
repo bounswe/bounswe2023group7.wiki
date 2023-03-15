@@ -2,7 +2,7 @@
 ##  👥 Who We Are <br/>
 We are students at the Computer Engineering department of Bogazici University. The picture below includes our team members. <br/>
 ## ℹ️ About the Project
-Briefly, this project is being developed to make gamers be able to socialize. More details can be found [here]().
+Briefly, this project is being developed to make gamers be able to socialize. More details can be found [here](https://github.com/bounswe/bounswe2023group7/files/10950664/Project_Description.pdf).
 ## 👤 Team Members
 - [*Elif Kızılkaya*](https://github.com/bounswe/bounswe2023group7/wiki/Elif-K%C4%B1z%C4%B1lkaya)
 - [*Fatma Sena Alçı*](https://github.com/bounswe/bounswe2023group7/wiki/Fatma-Sena-Al%C3%A7%C4%B1)
