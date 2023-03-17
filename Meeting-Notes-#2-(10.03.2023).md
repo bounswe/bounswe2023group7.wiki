@@ -62,10 +62,10 @@
 # :pushpin: Action Items
 |Action|Assignee|Deadline|
 | --- | --- | --- |
-| Edit label colors                                       | Ömer Şafak Bebek |  |
-| Uploading the requirements in the description to GitHub | Fatma Sena Alçı, Furkan Ülke                    | |
-| Edit wiki sidebar                                       | Muhammet Tayyip Kamiloğlu                       | |
-| Meeting Notes                                       | Mehmet Tuluyhan Sözen                        | |
+| Edit label colors                                       | Ömer Şafak Bebek |15.03.2023  |
+| Uploading the requirements in the description to GitHub | Fatma Sena Alçı, Furkan Ülke                    |15.03.2023 |
+| Edit wiki sidebar                                       | Muhammet Tayyip Kamiloğlu                       |15.03.2023 |
+| Meeting Notes                                       | Mehmet Tuluyhan Sözen                        |15.03.2023 |
 
 
 
