@@ -7,29 +7,38 @@
 :pencil2: **Note Taker**: 
 
 # :busts_in_silhouette: Participants
-- x
-- y
-- z
+- [ ] Elif Kızılkaya
+- [ ] Hakan Karakuş
+- [ ] Furkan Ülke
+- [ ] Güney Yüksel
+- [ ] Marcel Namyslo
+- [ ] Melih Gezer
+- [ ] Muhammet Tayyip Kamiloğlu
+- [ ] Ömer Şafak Bebek
+- [ ] Fatma Sena Alçı
+- [ ] Yunus Emre Altuğ
+- [ ] Mehmet Tuluyhan Sözen
 
 # :clipboard: Agenda
-- a
-- b
-- c
+1. a
+2. b
+3. c
 
 # :mega: Discussion Notes
-- a
-  - a1
-  - a2
-  - a3
-- b
-  - b1
-  - b2
-  - b3
+1. a
+    1. a1
+    2. a2
+2. b
+    1. b1
+    2. b2
+3. c
+    1. c1
+    2. c2
 
 
 # :pushpin: Action Items
-|Action|Assignee|Deadline|
-| --- | --- | --- |
-|    action1    |     x     |     01.01.1970     |
-|    action2    |     y     |     01.01.1970     |
-|    action3    |     z     |     01.01.1970     |
+|Action|Assignee|Deadline|Issue|
+| --- | --- | --- | --- |
+|    action1    |     x     |     01.01.1970     |   |
+|    action2    |     y     |     01.01.1970     |   |
+|    action3    |     z     |     01.01.1970     |   |
