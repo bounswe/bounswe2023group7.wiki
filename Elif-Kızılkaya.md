@@ -48,8 +48,22 @@ Regarding my experience, I worked at the Database Management Systems at Turkcell
 <!---Note the *double enter* or else Markdown won't work--->
 | Task                 | Subject        | Result   |
 | ------------------   | -------------- | -------  |
-| Attended meeting 1   | Organizational |          |
+| Attended meeting 1   | Organizational | [link](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%231-(05.03.2023))         |
+| Created Personal Page Template   | Documentation| [link](https://github.com/bounswe/bounswe2023group7/issues/4)          |
+| Created Personal Page   | Documentation| [link](https://github.com/bounswe/bounswe2023group7/wiki/Elif-K%C4%B1z%C4%B1lkaya)| 
+| Done research about a good Github Repository   | Research|     [link](https://github.com/bounswe/bounswe2023group7/issues/5)     |
 
+</details>
+
+<details><summary>Week 2</summary>
+
+<!---Note the *double enter* or else Markdown won't work--->
+| Task                 | Subject        | Result   |
+| ------------------   | -------------- | -------  |
+| Prepared 17 questions for requirements   | Requirements|         |
+| Attended customer meeting  | Organizational | [link](https://github.com/bounswe/bounswe2023group7/wiki/Customer-Meeting-%231-(09.03.2023))        |
+| Took notes at customer meeting & created meeting notes page  | Documentation| [link](https://github.com/bounswe/bounswe2023group7/wiki/Customer-Meeting-%231-(09.03.2023))          |
+| Attended meeting 2   | Organizational | [link](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-Notes-%232-(10.03.2023))         |
 
 
 </details>
