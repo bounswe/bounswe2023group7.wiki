@@ -39,7 +39,7 @@
 
 + [Mock-Up Research](https://github.com/bounswe/bounswe2023group7/wiki/Mock-Up-Research)
 + [JoyFreak (Similar Project)](https://github.com/bounswe/bounswe2023group7/wiki/JoyFreak)
-+ [Web3 Annotation MODEL] (https://github.com/bounswe/bounswe2023group7/wiki/Web3-Annotation-Model)
++ [Web3 Annotation MODEL](https://github.com/bounswe/bounswe2023group7/wiki/Web3-Annotation-Model)
 </details>
 
 
