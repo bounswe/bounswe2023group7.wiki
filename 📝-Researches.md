@@ -1,4 +1,6 @@
-## These are our research on a GitHub repository or an API below.
+## Here is our team's research library on a variety of topics.
+
+> Below are our Github Repository & API Researches.
 
 + [SpaceVim](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Elif-K%C4%B1z%C4%B1lkaya))
 
@@ -21,5 +23,9 @@
 + [ChatGPT Desktop Applications](https://github.com/bounswe/bounswe2023group7/wiki/Favourite-Repository-(Mehmet-Tuluyhan-S%C3%B6zen))
 
 + [Lanelet2](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Marcel))
+
+---
+
+> Below are our researches on topics that we wanted to learn more about.
 
 + [Mock-Up Research](https://github.com/bounswe/bounswe2023group7/wiki/Mock-Up-Research)
