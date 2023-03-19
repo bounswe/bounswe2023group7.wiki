@@ -71,5 +71,4 @@
 ## :eyes: Requirements
 * [Base Requirements](https://github.com/bounswe/bounswe2023group7/wiki/Base-Requirements)
 
-## :hammer_and_wrench: Mock-Ups
-* [Project Mock-Ups](https://github.com/bounswe/bounswe2023group7/wiki/Mock-Ups)
+## :hammer_and_wrench: [Mock-Ups](https://github.com/bounswe/bounswe2023group7/wiki/Mock-Ups)
