@@ -68,3 +68,6 @@
 
 ## :eyes: Requirements
 * [Base Requirements](https://github.com/bounswe/bounswe2023group7/wiki/Base-Requirements)
+
+## Mock-Ups
+* Mock-Up
