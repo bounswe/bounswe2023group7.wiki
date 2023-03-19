@@ -1,0 +1,117 @@
+<h1> Requirements</h1>
+
+<h2> Introduction
+
+<h2> Purpose </h2>
+
+<h2> Document Convention</h2>
+
+<h2> Product scope </h2>
+
+<h2> References </h2>
+
+<h2> Functional Requirements</h2>
+<h3>1. User Requirements</h3>
+
+- 1.1. Platform shall include registering facility for guests. 
+    - 1.1.1. Platform shall give username to each user.
+    - 1.1.2. Platform shall get extra personal information such as name, hometown…
+    - 1.1.3. Users shall be able to change their password and e-mails.
+    - 1.1.4. Users shall be able to reset their password.
+    - 1.1.5. Users should be able to sign in with their other social media accounts which are, Facebook, Google, Amazon, and Apple.
+    - 1.1.6. Platform shall not require user to enter all information about them while signing up. 
+    - 1.1.7. Some users such as developers, professional players, streamers, video producers should be able to get verified account.
+    - 1.1.8. Users should be able to delete or make inactive their accounts.
+- 1.2. Platform shall include loginning facility for guests.
+    - 1.2.1. Users shall be able to sign in the platform with email and password.
+    - 1.2.2. Users shall be able to sign out.
+    - 1.2.3. Users should be able to keep account signed in for a week.
+    - 1.2.4. Users shall be able to sign in without validation when they requested to be remembered with “Remember Me” option.
+- 1.3 Platform shall present content to guests.
+    - 1.3.1. Guests shall be able to visit and comment each page of forum except administration forums.
+    - 1.3.2. Guests shall be able to search features as users.
+    - 1.3.3. Guests shall not be able to add anything to platform.
+    - 1.3.4. Besides users, guests shall be able to communicate with developers to suggest features. 
+- 1.4ç Platform shall have a land page.
+    - 1.4.1. Users shall be able to see what platform contains features. These features are forum, events, reviews, upcoming titles, communities, recommendations.
+    - 1.4.2. Users should be able to use search bar in this page.
+    - 1.4.3. Users shall be use register link and login link in this page. 
+- 1.5. Platform shall include a forum.
+    - 1.5.1. Forum shall consist of subforums which are involved with game types or directly games.
+    - 1.5.2. Users shall be able to visit and comment each page of forum except administration forums.
+    - 1.5.3. Each subforum shall contain threads.
+    - 1.5.4. Threads shall consist of one first post and comments.
+    - 1.5.5. Users shall be able to open a thread.
+    - 1.5.6. Users shall be able to cite and comment to first post.
+    - 1.5.7. Users shall be able to cite and comment the others’ comments.
+    - 1.5.8. Users shall be able to like or dislike a post or comment.
+    - 1.5.9. Users should be able to find useful a post or comment.
+    - 1.5.10. Users should be able to edit their comments and first posts.
+    - 1.5.11. Users should be able to delete their comment unless it is first post.
+    - 1.5.12. Specific users shall be able to delete a thread and a first post.
+    - 1.5.13. Specific users shall be able to lock or unlock a thread if problem is resolved.
+    - 1.5.14. Post owner shall be able to edit thread header.
+    - 1.5.15. Post owner shall be able to tag header.
+    - 1.5.16. Some volunteer users shall be approved to have more authority on forum than normal users. They shall be able to be forum moderator which is mentioned in 1.5.12. and 1.5.13. as specific users.
+    - 1.5.17. Users should be able to watch from YouTube mini video launcher.
+    - 1.5.18. Users should be able to screen image links.
+    - 1.5.19. Users shall be able to subscribe some threads.
+- 1.6. Platform shall have pages for user profiles.
+    - 1.6.1.	Users shall be able to change their personal information in their profile.
+    - 1.6.2.	Users shall be able to be free about which information they share on their profile.
+    - 1.6.3.	Users shall be able to adjust their visibility depending on member status and user relationships.
+    - 1.6.4.	Users’ membership status for forum shall be seen on their profile.
+    - 1.6.5.	Users should be able to get labels in their profile based on their interests and specialties on their profiles.
+    - 1.6.6.	Users shall be able to share their favorite games on their profiles.
+    - 1.6.7.	Users should be able to share their achievements on their profiles.
+    - 1.6.8.	Users shall be able to share their gaming platform profiles, which are Steam, Epic, IndieGala, Humble Bundle, Ubisoft Connect, GOG, Origins, Xbox Live, itch.io, Google Play Games, on their profiles.
+    - 1.6.9.	Users should be able to share the other social media accounts.
+    - 1.6.10.	Users shall be able to add a profile photo or avatar to their profiles.
+    - 1.6.11.	Users shall be able to add their favorite developers to their profiles.
+    - 1.6.12.	Users shall be able to add tags related to their favorite genre to their profiles.
+    - 1.6.13.	Users should be able to get and share badges on their profiles for experiences in the platform.
+    - 1.6.14.	Users should be able to share preview about their contents which they created on their profiles.
+    - 1.6.15.	Users’ last activities should be seen on their profiles.
+    - 1.6.16.	Users should be able to share their speedrunnning successes on their profiles.
+    - 1.6.17.	Users should be able to share their reputation points on their profiles.
+    - 1.6.18.	Number of messages and posts of users shall be seen on profile.
+- 1.7 Users shall be able to interact with one another.
+    - 1.7.1. Users shall be able to message the other users.
+    - 1.7.2. Users shall be able to inhibit message receiving.
+    - 1.7.3. Users should be able to delete message which they sent.
+    - 1.7.4. Users shall be able to view the other users’ profiles as much as permitted.
+    - 1.7.5. Users should be able to give reputation points the other users.
+    - 1.7.6. Users should be able to follow the other users.
+    - 1.7.7. Users should be able to unfollow the other users.
+    - 1.7.8. Users shall be able to report the other users.
+    - 1.7.9. Users shall be able to block some users not to receive message from them.
+    - 1.7.10. Users shall be able to unblock some users which they blocked to receive message from them.
+    - 1.7.11. Users shall be able to mention some users in the forum.
+    - 1.7.12. Specific users shall be able to imply a restriction for a user. For instance, banned for posting, commenting, and messaging due to illegal behavior.
+    - 1.7.13. Specific users shall be able to delete a user account due to illegal behavior.
+- 1.8. Platform shall support semantic search functionality.
+    - 1.8.1. Users shall be able to search, forum thread, subforum, forum comment, message, upcoming titles, gaming communities-groups, users, and events.
+    - 1.8.2. Users shall be able to filter what type of feature they searched. For instance, users shall be able to search only users and events.
+    - 1.8.3. Users shall be able to filter user mentioned comments. For example, user named @user123 shall be able to search comments which @user124 is mentioned.
+    - 1.8.4. Users shall be able to filter community groups with game genre or game of community.
+    - 1.8.5. Users shall be able to filter upcoming titles with developer and game genre.
+    - 1.8.6. Users shall be able to use sorting features ascending or descending.
+    - 1.8.7. Users shall be able to sort the threads, alphabetically, by first post date, by last post date,by number of comments in threads and by usefulness of a thread.
+    - 1.8.8. Users shall be able to sort the subforum alphabetically, by first post date, by last post date, by number of comments in forum and by usefulness of a forum.
+    - 1.8.9. Users shall be able to sort the comments by date, by number of replies for the comment and by usefulness of the comment.
+    - 1.8.10. Users shall be able to sort the messages by date.
+    - 1.8.11. Users shall be able to sort upcoming titles by post date or launch date.
+    - 1.8.12. Users shall be able to sort gaming communities alphabetically and by number of members.
+    - 1.8.13. Users shall be able to sort users alphabetically, by reputation points, user membership date or number of messages or number of posts.
+    - 1.8.14. Users shall be able to sort events by date or number of participants. 
+- 1.9. Users shall be create online or offline event.
+    - 1.9.1 Organizers shall be able to determine a date interval for an event.
+    - 1.9.2 Organizers shall be able to cancel an event.
+    - 1.9.3 Organizers shall be able to determine a place for an offline event.
+    - 1.9.4 Organizers shall be able to determine a communication channel for event.
+    - 1.9.5 Organizers shall be able to determine an attendee limit.
+    - 1.9.6 Users shall be able to join an event if limit is not passed.
+    - 1.9.7 Organizers shall be able to leave notes to all users for event.
+    - 1.9.8 Organizers shall be able to exclude user from event.
+    - 1.9.9 Organizers shall be able to tag event.
+
