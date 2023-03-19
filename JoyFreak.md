@@ -15,6 +15,24 @@ JoyFreak is a video gaming forum. It includes game-related news and discussion p
 <img class ="center" src="https://user-images.githubusercontent.com/69367633/226177600-df31846c-dd57-47ec-ab7f-833c87ae1073.png">
 </p>
 
+### User Profile Page
+
+* The user profile has a simple design and users can follow each other. "Profile posts", "Latest activity", "Postings", "Trophies", "About", "Post areas" sections are defined for users.
+<p align="center">
+<img class ="center" src="https://user-images.githubusercontent.com/69367633/226182397-85dfc8e7-4d4c-440e-829a-7cb92e7be178.png">
+</p>
+
+* In the post areas section, the user's shares are categorized.
+<p align="center">
+<img class ="center" src="https://user-images.githubusercontent.com/69367633/226182574-e9538b97-a36f-400e-bdb7-dcaa0b89267f.png">
+</p>
+
+* In addition, the rewards for the site users are defined as follows.
+<p align="center">
+<img class ="center" src="https://user-images.githubusercontent.com/69367633/226182642-097969e6-ea22-49b5-8046-ce57b8fac67e.png">
+</p>
+
+
 
 
 ## Things I Like:
@@ -31,7 +49,13 @@ JoyFreak is a video gaming forum. It includes game-related news and discussion p
 </p>
 
 
+* It is a nice detail that there is a chat section in the lower left corner of the main page and the user can easily access it.
+<p align="center">
+<img class ="center" src="https://user-images.githubusercontent.com/69367633/226182240-d15fe693-14df-4768-b75e-400d34809512.png">
+</p>
+
 
 
 ## Things I Dislike:
 
+* In general, I did not like the site aesthetics and colors. If we compare it with our own project since there will be game developers as well as gamers in our user scale, a design in which users can present more attractive advertisements and attract attention will be better.
