@@ -70,4 +70,4 @@
 * [Base Requirements](https://github.com/bounswe/bounswe2023group7/wiki/Base-Requirements)
 
 ## :hammer_and_wrench: Mock-Ups
-* Mock-Up
+* [Project Mock-Ups](https://github.com/bounswe/bounswe2023group7/wiki/Mock-Ups)
