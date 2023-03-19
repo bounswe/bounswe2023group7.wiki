@@ -21,3 +21,5 @@
 + [ChatGPT Desktop Applications](https://github.com/bounswe/bounswe2023group7/wiki/Favourite-Repository-(Mehmet-Tuluyhan-S%C3%B6zen))
 
 + [Lanelet2](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Marcel))
+
++ [Mock-Up Research](https://github.com/bounswe/bounswe2023group7/wiki/Mock-Up-Research)
