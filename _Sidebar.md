@@ -19,6 +19,9 @@
 <details>
 <summary>Researches</summary>
 
+<details>
+<summary>Github Repository & API Researches</summary>
+
 + [SpaceVim](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Elif-K%C4%B1z%C4%B1lkaya))
 + [Unity ML-Agents Toolkit](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Furkan-%C3%9Clke))
 + [Youtube API](https://github.com/bounswe/bounswe2023group7/wiki/Youtube-Api-(Melih-Gezer))
@@ -30,7 +33,14 @@
 + [Manim](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Hakan-Karaku%C5%9F))
 + [ChatGPT Desktop Applications](https://github.com/bounswe/bounswe2023group7/wiki/Favourite-Repository-(Mehmet-Tuluyhan-S%C3%B6zen))
 + [Lanelet2](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Marcel))
+</details>
+
+<details>
+<summary>Chosen Researches by Our Team</summary>
+
 + [Mock-Up Research](https://github.com/bounswe/bounswe2023group7/wiki/Mock-Up-Research)
+</details>
+
 </details>
 
 ## 📃 [Templates](https://github.com/bounswe/bounswe2023group7/wiki/Templates)
