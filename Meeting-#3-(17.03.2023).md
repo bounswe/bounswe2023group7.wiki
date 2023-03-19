@@ -57,9 +57,9 @@
 |    Adding Meeting Notes     |   Fatma Sena Alçı      |     18.03.2023     | [#35](https://github.com/bounswe/bounswe2023group7/issues/35)  |
 |    Research about Mock-up    |     Güney Yüksel     |     19.03.2023     | [#34](https://github.com/bounswe/bounswe2023group7/issues/34) |
 |    Research about Similar Projects    |   Elif Kızılkaya-Hakan Karakuş       |     19.03.2023     | [#33](https://github.com/bounswe/bounswe2023group7/issues/33)  |
-|    Research about Web3 Annotation    |     Marcel Namyslo   |     20.03.2023     |   |
-|    Research about Geotagging    |   Muhammet Tayyip Kamiloğlu       |     20.03.2023     |   |
-|    Research about Semantic Search   |   Mehmet Tuluyhan Sözen      |     20.03.2023     |   |
+|    Research about Web3 Annotation    |     Marcel Namyslo   |     20.03.2023     | [#42](https://github.com/bounswe/bounswe2023group7/issues/42)  |  
+|    Research about Geotagging    |   Muhammet Tayyip Kamiloğlu       |     20.03.2023     | [#38](https://github.com/bounswe/bounswe2023group7/issues/38)  |  
+|    Research about Semantic Search   |   Mehmet Tuluyhan Sözen      |     20.03.2023     | [#43](https://github.com/bounswe/bounswe2023group7/issues/43)  |
 |    Categorizing User Requirements    |   Mehmet Tuluyhan Sözen-Yunus Emre Altuğ       |     20.03.2023     | [#31](https://github.com/bounswe/bounswe2023group7/issues/31) |
 |    Categorizing System Requirements    |   Ömer Şafak Bebek-Furkan Ülke       |     20.03.2023     | [#31](https://github.com/bounswe/bounswe2023group7/issues/31)  |
 |    Categorizing Non-Functional Requirements    |   Fatma Sena Alçı-Yunus Emre Altuğ      |     20.03.2023     |[#31](https://github.com/bounswe/bounswe2023group7/issues/31)   |
