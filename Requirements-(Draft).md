@@ -32,7 +32,7 @@
     - 1.3.2. Guests shall be able to search features as users.
     - 1.3.3. Guests shall not be able to add anything to platform.
     - 1.3.4. Besides users, guests shall be able to communicate with developers to suggest features. 
-- 1.4ç Platform shall have a land page.
+- 1.4. Platform shall have a land page.
     - 1.4.1. Users shall be able to see what platform contains features. These features are forum, events, reviews, upcoming titles, communities, recommendations.
     - 1.4.2. Users should be able to use search bar in this page.
     - 1.4.3. Users shall be use register link and login link in this page. 
@@ -56,6 +56,7 @@
     - 1.5.17. Users should be able to watch from YouTube mini video launcher.
     - 1.5.18. Users should be able to screen image links.
     - 1.5.19. Users shall be able to subscribe some threads.
+    - 1.5.20. Users shall be able to subscribe subforums to reach another users who play same game. 
 - 1.6. Platform shall have pages for user profiles.
     - 1.6.1.	Users shall be able to change their personal information in their profile.
     - 1.6.2.	Users shall be able to be free about which information they share on their profile.
@@ -75,6 +76,7 @@
     - 1.6.16.	Users should be able to share their speedrunnning successes on their profiles.
     - 1.6.17.	Users should be able to share their reputation points on their profiles.
     - 1.6.18.	Number of messages and posts of users shall be seen on profile.
+    - 1.6.19.   Developers and e-sports players shall be able to add their associated titles/teams/companies to their profiles.
 - 1.7 Users shall be able to interact with one another.
     - 1.7.1. Users shall be able to message the other users.
     - 1.7.2. Users shall be able to inhibit message receiving.
@@ -89,6 +91,9 @@
     - 1.7.11. Users shall be able to mention some users in the forum.
     - 1.7.12. Specific users shall be able to imply a restriction for a user. For instance, banned for posting, commenting, and messaging due to illegal behavior.
     - 1.7.13. Specific users shall be able to delete a user account due to illegal behavior.
+    - 1.7.14. Users should be able to create group for easy communication.
+    - 1.7.15. Users should be able to message between group members.
+    - 1.7.16. Users should be able to send invitation to some group members.
 - 1.8. Platform shall support semantic search functionality.
     - 1.8.1. Users shall be able to search, forum thread, subforum, forum comment, message, upcoming titles, gaming communities-groups, users, and events.
     - 1.8.2. Users shall be able to filter what type of feature they searched. For instance, users shall be able to search only users and events.
@@ -114,4 +119,18 @@
     - 1.9.7 Organizers shall be able to leave notes to all users for event.
     - 1.9.8 Organizers shall be able to exclude user from event.
     - 1.9.9 Organizers shall be able to tag event.
+- 1.10. Developers shall be able to use the platform to promote their upcoming titles to other users.
+    - 1.10.1. Developers shall be able to share new developments for the game.
+    - 1.10.2. Developers shall be able to share launching date.
+    - 1.10.3. Developers shall be able to share demo version of the game.
+- 1.11. Platform shall recommend games for users.
+- 1.12. Platform shall have web page and Android application.
+- 1.13. Platform shall allow to annotate text or image to clarify posts.
+- 1.14. Ethical concerns shall be considered.
+     - 1.14.1 Platform shall censor inappropriate words.
+     - 1.14.2 Specific users shall be able to punish inappropriate behaviors as mentioned in 1.7.13. and 1.7.14..
+
+
+
+
 
