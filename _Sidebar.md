@@ -38,6 +38,7 @@
 <summary>Chosen Researches by Our Team</summary>
 
 + [Mock-Up Research](https://github.com/bounswe/bounswe2023group7/wiki/Mock-Up-Research)
++ [JoyFreak (Similar Project)](https://github.com/bounswe/bounswe2023group7/wiki/JoyFreak)
 </details>
 
 
