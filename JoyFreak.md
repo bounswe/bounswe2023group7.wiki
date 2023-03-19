@@ -1,5 +1,5 @@
 ## About 
-JoyFreak is a video gaming forum. It includes game-related news and discussion platform. 
+[JoyFreak](https://www.joyfreak.com/) is a video gaming forum. It includes game-related news and discussion platform. 
 ## Design & Feature Analysis
 
 * The big picture scheme with the main news written by the editor draws attention. Having the latest content on the side and clicking on the "communities", "marketplace", "poll threads", "Question Threads" and "Gaming Blogs" options on the small icons at the top make it easy for the user to display those contents.
