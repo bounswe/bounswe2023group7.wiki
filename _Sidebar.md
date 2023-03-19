@@ -16,8 +16,6 @@
 * [Marcel Namyslo](https://github.com/bounswe/bounswe2023group7/wiki/Marcel)
 
 ## 📝 [Researches](https://github.com/bounswe/bounswe2023group7/wiki/%F0%9F%93%9D-Researches)
-<details>
-<summary>Researches</summary>
 
 <details>
 <summary>Github Repository & API Researches</summary>
@@ -41,7 +39,7 @@
 + [Mock-Up Research](https://github.com/bounswe/bounswe2023group7/wiki/Mock-Up-Research)
 </details>
 
-</details>
+
 
 ## 📃 [Templates](https://github.com/bounswe/bounswe2023group7/wiki/Templates)
 <details>
