@@ -33,9 +33,27 @@ I am a junior Computer Engineering student at Boğaziçi University. I am intere
 
 | Task                 | Subject        | Result   |
 | ------------------   | -------------- | -------  |
-| Attended meeting 1   | Organizational |          |
+| Attending meeting 1.<br> Preparing a repository research.<br> Creating my wiki page.   | Organizational | Done<br> Done<br> Done<br>|
 
 
 
+</details>
+<details><summary>Week 2</summary>
+<br/>
+
+| Task                 | Subject        | Result   |
+| ------------------   | -------------- | -------  |
+| Attending meeting 2 <br> Attending customer meeting.<br> Designing the README.md.   | Organizational |    Done<br> Done<br> Done<br>      |
+
+
+
+
+</details>
+<details><summary>Week 3</summary>
+<br/>
+
+| Task                 | Subject        | Result   |
+| ------------------   | -------------- | -------  |
+| Attended meeting 3.<br> Created the requirements page.<br> Formalized the user requirements.<br>Formalized the non-functional requirements.   | Organizational |    Done<br> Done<br> Done<br>Done        |
 </details>
 </details>
