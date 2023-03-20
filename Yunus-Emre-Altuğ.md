@@ -54,6 +54,6 @@ I am a junior Computer Engineering student at Boğaziçi University. I am intere
 
 | Task                 | Subject        | Result   |
 | ------------------   | -------------- | -------  |
-| Attended meeting 3.<br> Created the requirements page.<br> Formalized the user requirements.<br>Formalized the non-functional requirements.   | Organizational |    Done<br> Done<br> Done<br>Done        |
+| Attending meeting 3.<br> Creating the requirements page.<br> Formalizing the user requirements.<br>Formalizing the non-functional requirements.   | Organizational |    Done<br> Done<br> Done<br>Done        |
 </details>
 </details>
