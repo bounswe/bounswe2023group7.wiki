@@ -94,22 +94,7 @@
     - 1.7.14. Users should be able to create group for easy communication.
     - 1.7.15. Users should be able to message between group members.
     - 1.7.16. Users should be able to send invitation to some group members.
-- 1.8. The platform shall support semantic search functionality.
-
-    - 1.8.1. Users shall be able to search, forum thread, subforum, forum comment, message, upcoming titles, gaming communities-groups, users, and events.
-    - 1.8.2. Users shall be able to filter what type of feature they searched. For instance, users shall be able to search only users and events.
-    - 1.8.3. Users shall be able to filter user mentioned comments. For example, user named @user123 shall be able to search comments which @user124 is mentioned.
-    - 1.8.4. Users shall be able to filter community groups with game genre or game of community.
-    - 1.8.5. Users shall be able to filter upcoming titles with developer and game genre.
-    - 1.8.6. Users shall be able to use sorting features ascending or descending.
-    - 1.8.7. Users shall be able to sort the threads, alphabetically, by first post date, by last post date,by number of comments in threads and by usefulness of a thread.
-    - 1.8.8. Users shall be able to sort the subforum alphabetically, by first post date, by last post date, by number of comments in forum and by usefulness of a forum.
-    - 1.8.9. Users shall be able to sort the comments by date, by number of replies for the comment and by usefulness of the comment.
-    - 1.8.10. Users shall be able to sort the messages by date.
-    - 1.8.11. Users shall be able to sort upcoming titles by post date or launch date.
-    - 1.8.12. Users shall be able to sort gaming communities alphabetically and by number of members.
-    - 1.8.13. Users shall be able to sort users alphabetically, by reputation points, user membership date or number of messages or number of posts.
-    - 1.8.14. Users shall be able to sort events by date or number of participants. 
+- 1.8. Users shall be able to search semantically.
 
 - 1.9. Users shall be create online or offline event.
 
@@ -138,6 +123,42 @@
     - 1.14.2 Specific users shall be able to punish inappropriate behaviors as mentioned in 1.7.13. and 1.7.14..
 
 <h3>2. System Requirements</h3>
+
+- 2.1 Search
+  - 2.1.1 System shall allow user to search for forum thread, subforum, forum comment, message, upcoming titles, gaming communities-groups, users, and events.
+  - 2.1.2 System shall allow user to filter the search results.
+    - 2.1.2.1 System shall allow users to filter what type of feature they searched. For instance, users shall be able to search only users and events.
+    - 2.1.2.2 System shall allow users to filter user mentioned comments. For example, user named @user123 shall be able to search comments which @user124 is mentioned.
+    - 2.1.2.3 System shall allow users to filter community groups with game genre or game.
+    - 2.1.2.4 System shall allow users to filter upcoming titles with developer and game genre.
+  - 2.1.3 System shall allow users to sort the search results.
+    - 2.1.3.1 System shall allow users to use sorting features ascending or descending.
+    - 2.1.3.2 System shall allow users to sort the threads, alphabetically, by first post date, by last post date,by number of comments in threads and by usefulness of a thread.
+    - 2.1.3.3 System shall allow users to sort the subforum alphabetically, by first post date, by last post date, by number of comments in forum and by usefulness of a forum.
+    - 2.1.3.4 System shall allow users to sort the comments by date, by number of replies for the comment and by usefulness of the comment.
+    - 2.1.3.5 System shall allow users to sort the messages by date.
+    - 2.1.3.6 System shall allow users to sort upcoming titles by post date or launch date.
+    - 2.1.3.7 System shall allow users to sort gaming communities alphabetically and by number of members.
+    - 2.1.3.8 System shall allow users to sort users alphabetically, by reputation points, user membership date or number of messages or number of posts.
+    - 2.1.3.9 System shall allow users to sort events by date or number of participants. 
+
+- 2.2 Notifications
+  - 2.2.1 Users shall get notifications from the system.
+    - 2.2.1.1 System shall notify user regarding the posts on the forum.
+      - 2.2.1.1.1 System shall notify user when another user likes or comments the user's post.
+      - 2.2.1.1.2 System shall notify user when another user likes or comments the user's comment.
+    - 2.2.1.2 System shall notify user when another user follows the user.      
+    - 2.2.1.3 System shall sends notifications to the user about other users' posts for which the user has previously turned on notifications.
+    
+- 2.3 Recommendations
+  - 2.3.1 System shall recommend the posts or events according to the user's preferences.
+     - 2.3.1.1 Preferences can be determined by tags.
+  - 2.3.2 System shall recommend other users according to the user's preferences.
+     - 2.3.2.1 Preferences can be determined by tags.
+- 2.4 Annotations
+   - 2.4.1 System shall allow user to annotate content on the platform with text or images.
+   - 2.4.2 Annotations can be a URI that should act as a hyperlink, or semantic resources that provide detailed information about the resource.
+   - 2.4.3 Annotations shall be compliant with the W3C Web Annotation Data Model and checked to follow W3C standards.
 <h2> Non-Functional Requirements</h2>
 
 - 3.1. The platform shall serve proper performance.
