@@ -161,7 +161,7 @@
    - 2.4.3 Annotations shall be compliant with the W3C Web Annotation Data Model and checked to follow W3C standards.
 <h2> Non-Functional Requirements</h2>
 
-- 3.1. The platform shall serve proper performance.
+- 3.1. Performance
 
     - 3.1.1.	The platform shall strive to have a Largest Contentful Paint (LCP) of 2.5 seconds or less, except external image and video sources, for at least 75% of page visits for both mobile application and web page.
     - 3.1.2.	The platform shall strive to have a First Input Delay (FID) of 100 milliseconds or less, except external image and video sources, for at least 75% of page visits for both mobile application and web page.
@@ -173,11 +173,13 @@
     - 3.1.8.	The platform shall have basic response time at most 4 second with more than 10000 users at the same time.
     - 3.1.9. The platform shall back up content every day. 
     - 3.1.10 The platform shall be accessible at least %98 of a day.
-- 3.2. The platform shall serve proper compatibility.
+
+- 3.2. Compatibility
 
     - 3.2.1 The mobile application of platform shall run on Android 7.93.4 and above. 
     - 3.2.2 The web site shall support support versions of the following browsers: Edge, Safari, Chrome, Firefox, any browser based on Webkit / Chromium engines and Tor network.
-- 3.3. The platform shall provide proper privacy for users.
+
+- 3.3. Privacy
 
     - 3.3.1.	The rules defined by GDPR/KVKK shall be followed.
     - 3.3.2.	Personal information and contact information shall be protect according to GDPR.
@@ -187,7 +189,7 @@
     - 3.3.6.	All content shall be able to make private or public via user’s decisions.
     - 3.3.7.	Online or offline events can be organized public or private.
 
-- 3.4. The platform shall provide proper security for users.
+- 3.4. Security
 
     - 3.4.1.	Bot accounts shall be eliminated.
     - 3.4.2.	Passwords shall contain at least one number and one capital letter.
