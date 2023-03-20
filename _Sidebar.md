@@ -70,7 +70,9 @@
 </details>
 
 ## :eyes: Requirements
+* [Questions for Requirements](https://github.com/bounswe/bounswe2023group7/wiki/Questions-For-Requirements)
 * [Base Requirements](https://github.com/bounswe/bounswe2023group7/wiki/Base-Requirements)
 * [Requirements (Draft)](https://github.com/bounswe/bounswe2023group7/wiki/Requirements-(Draft))
+
 
 ## :hammer_and_wrench: [Mock-Ups](https://github.com/bounswe/bounswe2023group7/wiki/Mock-Ups)
