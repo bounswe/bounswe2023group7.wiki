@@ -44,6 +44,8 @@ I love to watch films, play games and travel. Also, I love to go to the gym.
 * <a href="https://www.linkedin.com/in/fatmasenaalci/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></img></a> 
 * <a href="https://github.com/senaal"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"></img></a>
 
+</details>
+
 ## Contributions
 </details>
 
@@ -52,7 +54,31 @@ I love to watch films, play games and travel. Also, I love to go to the gym.
 <!---Note the *double enter* or else Markdown won't work--->
 | Task                 | Subject        | Result   |
 | ------------------   | -------------- | -------  |
-| Read Me Page         | Design         |          |
+| Attended meeting 1   | Organizational | [link](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%231-(05.03.2023))         |
+| Created Personal Page   | Documentation| [link](https://github.com/bounswe/bounswe2023group7/wiki/Fatma-Sena-Alçı)| 
+| Done research about a good Github Repository   | Research|     [link](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Fatma-Sena-Alçı))     |
+| Design readme page | Design | [link](https://github.com/bounswe/bounswe2023group7/issues/14)|
 
 </details>
 
+<details><summary>Week 2</summary>
+
+<!---Note the *double enter* or else Markdown won't work--->
+| Task                 | Subject        | Result   |
+| ------------------   | -------------- | -------  |
+| Attended customer meeting 1   | Organizational | [link](https://github.com/bounswe/bounswe2023group7/wiki/Customer-Meeting-%231-(09.03.2023))|
+| Attended meeting 2   | Organizational | [link](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-Notes-%232-(10.03.2023))         |
+| Uploading requirements in the project description to GitHub  | Requirement| [link](https://github.com/bounswe/bounswe2023group7/issues/23)|  
+| Prepared some questions about requirements  | Requirement| [link](https://github.com/bounswe/bounswe2023group7/wiki/Questions-For-Requirements)|  
+</details>
+
+<details><summary>Week 3</summary>
+
+<!---Note the *double enter* or else Markdown won't work--->
+| Task                 | Subject        | Result   |
+| ------------------   | -------------- | -------  |
+| Attended meeting 3   | Organizational | [link](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%233-(17.03.2023))         |
+| Taking notes at the meeting and uploading them to the wiki  |Documentation| [link](https://github.com/bounswe/bounswe2023group7/issues/35)|  
+| Collect and categorizing non-functional requirements  | Requirement| [link](https://github.com/bounswe/bounswe2023group7/issues/36)| 
+| Posting questions about requirements  | Requirement| [link](https://github.com/bounswe/bounswe2023group7/issues/30)| 
+</details>
