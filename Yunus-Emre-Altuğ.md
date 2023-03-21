@@ -33,7 +33,9 @@ I am a junior Computer Engineering student at Boğaziçi University. I am intere
 
 | Task                 | Subject        | Result   |
 | ------------------   | -------------- | -------  |
-| Attending meeting 1.<br> Preparing a repository research.<br> Creating my wiki page.   | Organizational | Done<br> Done<br> Done<br>|
+| Attending meeting 1  | Organizational | [See](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%231-(05.03.2023))|
+| Preparing a repository research. | Research| [See](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Yunus-Emre-Altu%C4%9F))|
+| Creating my wiki page.   | Documentation|[See](https://github.com/bounswe/bounswe2023group7/wiki/Yunus-Emre-Altu%C4%9F) |
 
 
 
@@ -43,7 +45,9 @@ I am a junior Computer Engineering student at Boğaziçi University. I am intere
 
 | Task                 | Subject        | Result   |
 | ------------------   | -------------- | -------  |
-| Attending meeting 2 <br> Attending customer meeting.<br> Designing the README.md.   | Organizational |    Done<br> Done<br> Done<br>      |
+| Attending meeting 2    | Organizational |   [See](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-Notes-%232-(10.03.2023))    |
+| Attending customer meeting.  | Organizational | [See](https://github.com/bounswe/bounswe2023group7/wiki/Customer-Meeting-%231-(09.03.2023))         |
+| Designing the README.md.   | Documentation|   [See](https://github.com/bounswe/bounswe2023group7/blob/main/README.md)       |
 
 
 
@@ -54,6 +58,9 @@ I am a junior Computer Engineering student at Boğaziçi University. I am intere
 
 | Task                 | Subject        | Result   |
 | ------------------   | -------------- | -------  |
-| Attending meeting 3.<br> Creating the requirements page.<br> Formalizing the user requirements.<br>Formalizing the non-functional requirements.   | Organizational |    Done<br> Done<br> Done<br>Done        |
+| Attending meeting 3.   | Organizational |      [See](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%233-(17.03.2023))   |
+| Creating the requirements page.   | Organizational |   [See](https://github.com/bounswe/bounswe2023group7/wiki/Requirements)         |
+| Formalizing the user requirements. | Organizational |   [See](https://github.com/bounswe/bounswe2023group7/wiki/Requirements-(Draft)#1-user-requirements)        |
+|Formalizing the non-functional requirements.   | Organizational |   [See](https://github.com/bounswe/bounswe2023group7/wiki/Requirements-(Draft)#-non-functional-requirements)      |
 </details>
 </details>
