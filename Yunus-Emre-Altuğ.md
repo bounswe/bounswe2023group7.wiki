@@ -59,8 +59,8 @@ I am a junior Computer Engineering student at Boğaziçi University. I am intere
 | Task                 | Subject        | Result   |
 | ------------------   | -------------- | -------  |
 | Attending meeting 3.   | Organizational |      [See](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%233-(17.03.2023))   |
-| Creating the requirements page.   | Organizational |   [See](https://github.com/bounswe/bounswe2023group7/wiki/Requirements)         |
-| Formalizing the user requirements. | Organizational |   [See](https://github.com/bounswe/bounswe2023group7/wiki/Requirements-(Draft)#1-user-requirements)        |
-|Formalizing the non-functional requirements.   | Organizational |   [See](https://github.com/bounswe/bounswe2023group7/wiki/Requirements-(Draft)#-non-functional-requirements)      |
+| Creating the requirements page.   | Requirements |   [See](https://github.com/bounswe/bounswe2023group7/wiki/Requirements)         |
+| Formalizing the user requirements. | Requirements |   [See](https://github.com/bounswe/bounswe2023group7/wiki/Requirements-(Draft)#1-user-requirements)        |
+|Formalizing the non-functional requirements.   | Requirements |   [See](https://github.com/bounswe/bounswe2023group7/wiki/Requirements-(Draft)#-non-functional-requirements)      |
 </details>
 </details>
