@@ -46,24 +46,39 @@ Regarding my experience, I worked at the Database Management Systems at Turkcell
 <details><summary>Week 1</summary>
 
 <!---Note the *double enter* or else Markdown won't work--->
-| Task                 | Subject        | Result   |
-| ------------------   | -------------- | -------  |
-| Attended meeting 1   | Organizational | [link](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%231-(05.03.2023))         |
-| Created Personal Page Template   | Documentation| [link](https://github.com/bounswe/bounswe2023group7/issues/4)          |
-| Created Personal Page   | Documentation| [link](https://github.com/bounswe/bounswe2023group7/wiki/Elif-K%C4%B1z%C4%B1lkaya)| 
-| Done research about a good Github Repository   | Research|     [link](https://github.com/bounswe/bounswe2023group7/issues/5)     |
+| Task                 | Subject        | Duration | Result      |
+| ------------------   | -------------- | -------  |-------      |
+| Created meeting 1 agenda  | Meeting | 15 minutes | [link](https://github.com/bounswe/bounswe2023group7/issues/2)
+| Attended meeting 1   | Organizational | 1 hour 15 minuttes    |[link](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%231-(05.03.2023))         |
+| Created Personal Page Template   | Documentation| 30 minutes |  [link](https://github.com/bounswe/bounswe2023group7/issues/4)          |
+| Created Personal Page   | Documentation| 30 minutes | [link](https://github.com/bounswe/bounswe2023group7/wiki/Elif-K%C4%B1z%C4%B1lkaya)| 
+| Done research about a good Github Repository   |  Research| 1 hour 30 minutes   | [link](https://github.com/bounswe/bounswe2023group7/issues/5)     |
 
 </details>
 
 <details><summary>Week 2</summary>
 
 <!---Note the *double enter* or else Markdown won't work--->
-| Task                 | Subject        | Result   |
-| ------------------   | -------------- | -------  |
-| Prepared 17 questions for requirements   | Requirements|         |
-| Attended customer meeting  | Organizational | [link](https://github.com/bounswe/bounswe2023group7/wiki/Customer-Meeting-%231-(09.03.2023))        |
-| Took notes at customer meeting & created meeting notes page  | Documentation| [link](https://github.com/bounswe/bounswe2023group7/wiki/Customer-Meeting-%231-(09.03.2023))          |
-| Attended meeting 2   | Organizational | [link](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-Notes-%232-(10.03.2023))         |
+| Task                 | Subject        | Duration | Result      |
+| ------------------   | -------------- | -------  |-------      |
+| Prepared 17 questions for requirements   | Requirements| 2 hours        |   |
+| Attended customer meeting  | Organizational |  30 minutes |[link](https://github.com/bounswe/bounswe2023group7/wiki/Customer-Meeting-%231-(09.03.2023))        |
+| Took notes at customer meeting & created meeting notes page  | Documentation| 1 hour      |[link](https://github.com/bounswe/bounswe2023group7/wiki/Customer-Meeting-%231-(09.03.2023))          |
+| Attended meeting 2   | Organizational | 40 minutes |   [link](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-Notes-%232-(10.03.2023))         
 
+
+</details>
+
+
+<details><summary>Week 3</summary>
+
+<!---Note the *double enter* or else Markdown won't work--->
+| Task                 | Subject        | Duration | Result      |
+| ------------------   | -------------- | -------  |-------      |
+| Organized meeting 3 agenda and weekly tasks  | Meeting| 15 minutes        |   |
+| Attended meeting 3 | Organizational |  1 hour 10 minutes | [link](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%233-(17.03.2023))        |
+| Done research about Joyfreak as a similar project  | Research | 2 hours      | [link](https://github.com/bounswe/bounswe2023group7/wiki/JoyFreak)   |
+| Helped communication plan   | Organizational | 15 minutes | [link](https://github.com/bounswe/bounswe2023group7/wiki/Communication-Plan)           |
+| Home page, User profile page, Android Application login and land page mock-up design with Melih Gezer  | Design | 6 hours | [link](https://github.com/bounswe/bounswe2023group7/wiki/Mock-Ups) |
 
 </details>
