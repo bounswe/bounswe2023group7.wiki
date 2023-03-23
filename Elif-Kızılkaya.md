@@ -80,5 +80,18 @@ Regarding my experience, I worked at the Database Management Systems at Turkcell
 | Done research about Joyfreak as a similar project  | Research | 2 hours      | [link](https://github.com/bounswe/bounswe2023group7/wiki/JoyFreak)   |
 | Helped communication plan   | Organizational | 15 minutes | [link](https://github.com/bounswe/bounswe2023group7/wiki/Communication-Plan)           |
 | Home page, User profile page, Android Application login and land page mock-up design with Melih Gezer  | Design | 6 hours | [link](https://github.com/bounswe/bounswe2023group7/wiki/Mock-Ups) |
+| Helped categorizing the questions for requirements | Requirements | 15 minutes | [link](https://github.com/bounswe/bounswe2023group7/wiki/Questions-For-Requirements)|
 
 </details>
+
+
+<details><summary>Week 4</summary>
+
+<!---Note the *double enter* or else Markdown won't work--->
+| Task                 | Subject        | Duration | Result      |
+| ------------------   | -------------- | -------  |-------      |
+       
+
+
+</details>
+
