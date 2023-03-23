@@ -36,8 +36,8 @@
 <details><summary>Week #</summary>
 
 <!---Note the *double enter* or else Markdown won't work--->
-| Task                 | Subject        | Result   |
-| ------------------   | -------------- | -------  |
+| Task                 | Subject        | Duration | Result      |
+| ------------------   | -------------- | -------  |-------      |
 
 </details>
 
