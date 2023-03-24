@@ -414,8 +414,8 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 
 * 2.3.1. Bot accounts shall be eliminated.
 * 2.3.2. Passwords shall contain at least one number and one capital letter.
-* 2.3.3. Verification code shall be sent when logging in from a different device.
-* 2.3.4. Users can enable two-factor authentication for security concerns.
+* 2.3.3. Verification code should be sent when logging in from a different device.
+* 2.3.4. Users should be able to enable two-factor authentication for security concerns.
 * 2.3.5. Users who disturb other users or violate the rules shall be banned for a period or permanently.
 * 2.3.6. Annotations shall be scanned to avoid any malware.
 
