@@ -63,11 +63,11 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 
 <details><summary>1.1.1.1. Register</summary>
 
-* 1.1.1.1.1. Users shall be able to register to the platform.
-* 1.1.1.1.2. Users should be able to register with their other social media accounts which are, Facebook, Google, Amazon, and Apple.
+* 1.1.1.1.1. Guests shall be able to register to the platform.
+* 1.1.1.1.2. Guests should be able to register with their other social media accounts which are, Facebook, Google, Amazon, and Apple.
 * 1.1.1.1.3. Users shall be able to verify their accounts via e-mails.
-* 1.1.1.1.4. Developers, professional players, streamers, video producers should be able to get certificated accounts.
- * 1.1.1.1.5. Users shall agree to the privacy policy and terms & conditions.
+* 1.1.1.1.4. Famous developers, professional e-sports players, famous streamers, famous video producers should be able to get certificated accounts.
+* 1.1.1.1.5. Users shall agree to the privacy policy and terms & conditions.
 
 </details>
 
@@ -101,10 +101,10 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 * 1.1.2.4.4. Users shall be able to add their favorite games on their profiles.
 * 1.1.2.4.5. Users shall be able to share the other social media accounts.
 * 1.1.2.4.6. Users shall be able to add their favorite developers to their profiles.
-* 1.1.2.4.7. Users shall be able to share the number of comments and the number of posts on their profiles.
+* 1.1.2.4.7. Users shall be able to share the number of entries and the number of posts on their profiles.
 * 1.1.2.4.8. Developers and e-sports players shall be able to add their associated titles/teams/companies to their profiles.
 * 1.1.2.4.9. Users shall be able to share their gaming platform profiles, which are Steam, Epic, IndieGala, Humble Bundle, Ubisoft Connect, GOG, Origins, Xbox Live, itch.io, Google Play Games, on their profiles.
-* 1.1.2.4.10. Users shall be able to display their user types, that are gamer, developer, and e-sport player.
+* 1.1.2.4.10. Users shall be able to display their user types, that are gamer, developer, and e-sports player.
 
 
 
@@ -182,14 +182,14 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 <details><summary>1.1.3.2.1. Forum </summary>
 
 * 1.1.3.2.1.1 Guests shall be able to visit and comment on each page of the forum.
-* 1.1.3.2.1.2 Guests shall be able to search features like registered users.
+* 1.1.3.2.1.2 Guests shall be able to search features like users.
 * 1.1.3.2.1.3 Guests shall not be able to add anything to the platform.
 * 1.1.3.2.1.4 Users shall be able to visit and comment on each page of the forum.
 * 1.1.3.2.1.5 Users shall be able to open a thread.
 * 1.1.3.2.1.6. Users shall be able to cite and comment to post.
 * 1.1.3.2.1.7. Users shall be able to mention other users in the forum.
-* 1.1.3.2.1.8. Users shall be able to like or dislike a post
-* 1.1.3.2.1.9. Users shall be able to comment on the post.
+* 1.1.3.2.1.8. Users shall be able to like or dislike posts and comments.
+* 1.1.3.2.1.9. Users shall be able to cite and comment on the other comments.
 * 1.1.3.2.1.10. Users shall be able to edit their comments and first posts.
 * 1.1.3.2.1.11. Users shall be able to delete their comment on the post.
 * 1.1.3.2.1.12. The post owner shall be able to edit the thread header.
@@ -227,7 +227,7 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 
 <details><summary>1.1.4 Game Page</summary><blockquote>
 
-* 1.1.4.1. Users shall be able to comment on the Game page.
+* 1.1.4.1. Users shall be able to review the game on the Game page.
 * 1.1.4.2. Users shall be able to rate the game.
 * 1.1.4.3. Users shall be able to display the average rating of the game and his/her own rating.
 * 1.1.4.4. Users shall be able to display the number of followers of the game.
@@ -242,7 +242,7 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 
 <details><summary>1.1.5 Advertisements</summary><blockquote>
 
-* 1.1.5.1.  Developers shall be able to use the platform to promote their upcoming titles to other users.
+* 1.1.5.1. Developers shall be able to use the platform to promote their upcoming titles to other users.
 * 1.1.5.2. Developers shall be able to share their new developments for the game.
 * 1.1.5.3. Developers shall be able to share the launching date.
 * 1.1.5.4. Developers shall be able to share a demo version of the game.
@@ -303,7 +303,7 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 * 1.1.8.9. Group administrators shall be able to make other members group administrators.
 * 1.1.8.10. Group administrators shall be able to leave the group administrator role if there is another group administrator.
 * 1.1.8.11. Users shall be able to display the members of the group.
-* 1.1.8.12. Users  shall be able to filter the groups according to games, tags, and names.
+* 1.1.8.12. Users shall be able to filter the groups according to games, tags, and names.
 * 1.1.8.13. Users shall be able to sort the groups according to selected criteria.
 * 1.1.8.14. Users shall be able to participate in the group unless it is full.
 * 1.1.8.15. Users shall be able to leave the group.
@@ -319,7 +319,7 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 
 * 1.2.1.1. System shall have a forum.
 * 1.2.1.2. System shall have a Reviews page.
-* 1.2.1.3. The Forum shall consist of subforums which are involved with game types or directly games.
+* 1.2.1.3. The forum shall consist of subforums which are involved with game types or directly games.
 * 1.2.1.4. The subforum shall contain threads.
 * 1.2.1.5. System shall censor inappropriate words.
 * 1.2.1.6. The forum and reviews should include a timestamp for each entry and the owner name should be at the top of each entry.
@@ -442,6 +442,57 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 
 <details><summary><h1> Appendix</h1></summary>
 <details><summary><h2> Glossary </h2></summary>
+
+* 1. **Guest:** Someone who has not registered or logged in to platform.
+* 2. **User:** Someone who has registered and logged in to platform.
+* 3. **Certificated Account:** An account which confirms user's real identity.
+* 4. **Developer:** A user type for a spesific users who aims publish and advertise their games on the platform. 
+* 5. **E-sports Player:** Tag for a spesific users who have been a member of professional e-sports team. 
+* 6. **Post:** A forum content of a user to start a discussion about something. 
+* 7. **Experience:** Contribution of and membership duration of a user on the platform.
+* 8. **Speedrunning:** A play-through of a computer or video game in which the whole game or a select part of it, such as a single level, is played with the intent of completing it as quickly as possible, optionally with certain prerequisites. 
+* 9. **Last Activity:** An information which shows a user is online or when logged out lastly if the user is offline. 
+* 10. **Event:** A planned meeting of users to do something together. 
+* 11. **Forum Comment:** A reply of user to a post or another comment to the post 
+* 12. **Review:** A criticism of a user about a game on a game page. 
+* 13. **Reputation points:** An indicator for a user, which demonstrates how the user gets feedback about their contribution from the other users on the platform. 
+* 14. **Thread:** A discussion contains both a post and comments on the post. 
+* 15. **Like:** A user facility for supporting and showing interest on content of another user to enable content to be seen by more users. 
+* 16. **Dislike:** A user facility for not supporting and showing disinterest on content of another user to disable content from being seen by more users.
+* 17. **Subforum:** A part of a forum, which consists of various threads on same topic. 
+* 18. **Cite:** To refer an another entry on forum. 
+* 19. **Advertisement:** A notice or announcement in a public medium promoting a game. 
+* 20. **Promoting Games:** Advertisement of a game, which includes features of the game, launching date and more information developer wants to share, by its developer. 
+* 21. **Gamer:** A user type for a spesific users who likes playing games. 
+* 22. **Launching date:** When the game published officially for everyone. 
+* 23. **Demo Version:** The version of a game which has less and more limited content than the official game. 
+* 24. **Online Event:** A planned meeting of users to do something together online. 
+* 25. **Offline Event:** A planned meeting of users to do something together face to face. 
+* 26. **Organizer:** A creator of an event. 
+* 27. **Upvote:** A user facility for supporting and showing interest on content of another user to enable content to be seen by more users. 
+* 28. **Downvote:** A user facility for not supporting and showing disinterest on content of another user to disable content from being seen by more users.
+* 29. **Group Administrator:** Someone who has more authority than the other group members. The default group administrator of a group is who constitutes the group. 
+* 30. **Entry:** A text of a user to reach everyone who uses the platform. Each review, post, comment is an entry. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 </details>
 </details>
