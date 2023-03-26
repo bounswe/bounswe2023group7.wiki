@@ -101,7 +101,7 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 * 1.1.2.4.4. Users shall be able to add their favorite games on their profiles.
 * 1.1.2.4.5. Users shall be able to share the other social media accounts.
 * 1.1.2.4.6. Users shall be able to add their favorite developers to their profiles.
-* 1.1.2.4.7. Users shall be able to share the number of entries and the number of posts on their profiles.
+* 1.1.2.4.7. Users shall be able to share the number of comments on the forum, the number of posts on the forum and number of reviews they published, on their profiles.
 * 1.1.2.4.8. Developers and e-sports players shall be able to add their associated titles/teams/companies to their profiles.
 * 1.1.2.4.9. Users shall be able to share their gaming platform profiles, which are Steam, Epic, IndieGala, Humble Bundle, Ubisoft Connect, GOG, Origins, Xbox Live, itch.io, Google Play Games, on their profiles.
 * 1.1.2.4.10. Users shall be able to display their user types, that are gamer, developer, and e-sports player.
