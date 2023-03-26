@@ -7,17 +7,17 @@
 :pencil2: **Note Taker**: Elif Kızılkaya
 
 # :busts_in_silhouette: Participants
-- [ ] Elif Kızılkaya
-- [ ] Hakan Karakuş
-- [ ] Furkan Ülke
-- [ ] Güney Yüksel
+- [x] Elif Kızılkaya
+- [x] Hakan Karakuş
+- [x] Furkan Ülke
+- [x] Güney Yüksel
 - [ ] Marcel Namyslo
-- [ ] Melih Gezer
-- [ ] Muhammet Tayyip Kamiloğlu
-- [ ] Ömer Şafak Bebek
-- [ ] Fatma Sena Alçı
-- [ ] Yunus Emre Altuğ
-- [ ] Mehmet Tuluyhan Sözen
+- [x] Melih Gezer
+- [x] Muhammet Tayyip Kamiloğlu
+- [x] Ömer Şafak Bebek
+- [x] Fatma Sena Alçı
+- [x] Yunus Emre Altuğ
+- [x] Mehmet Tuluyhan Sözen
 
 # :clipboard: Agenda
 1. Revision of requirements
