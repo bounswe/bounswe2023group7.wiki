@@ -20,6 +20,7 @@ Briefly, this project is being developed to make gamers be able to socialize. Mo
 * [Customer Meeting #1 (09.03.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Customer-Meeting-%231-(09.03.2023))
 * [Meeting #2 (10.03.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-Notes-%232-(10.03.2023))
 * [Meeting #3 (17.03.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%233-(17.03.2023))
+* [Meeting #4 (22.03.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%234-(22.03.2023))
 ## :eyes: Requirements
 * [Base Requirements](https://github.com/bounswe/bounswe2023group7/wiki/Base-Requirements)
 ## 📝 Researches
