@@ -22,7 +22,10 @@ Briefly, this project is being developed to make gamers be able to socialize. Mo
 * [Meeting #3 (17.03.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%233-(17.03.2023))
 * [Meeting #4 (22.03.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%234-(22.03.2023))
 ## :eyes: Requirements
+* [Questions for Requirements](https://github.com/bounswe/bounswe2023group7/wiki/Questions-For-Requirements)
 * [Base Requirements](https://github.com/bounswe/bounswe2023group7/wiki/Base-Requirements)
+* [Requirements (Draft)](https://github.com/bounswe/bounswe2023group7/wiki/Requirements-(Draft))
+* [Requirements](https://github.com/bounswe/bounswe2023group7/wiki/Requirements)
 ## 📝 Researches
 * Repositories
     + [SpaceVim](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Elif-K%C4%B1z%C4%B1lkaya))
