@@ -446,8 +446,8 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 * 1. **Guest:** Someone who has not registered or logged in to platform.
 * 2. **User:** Someone who has registered and logged in to platform.
 * 3. **Certificated Account:** An account which confirms user's real identity.
-* 4. **Developer:** A user type for a spesific users who aims publish and advertise their games on the platform. 
-* 5. **E-sports Player:** Tag for a spesific users who have been a member of professional e-sports team. 
+* 4. **Developer:** A user type for a spesific users who aims to publish and advertise their games on the platform. 
+* 5. **E-sports Player:** Tag for a spesific users who have been a member of a professional e-sports team. 
 * 6. **Post:** A forum content of a user to start a discussion about something. 
 * 7. **Experience:** Contribution of and membership duration of a user on the platform.
 * 8. **Speedrunning:** A play-through of a computer or video game in which the whole game or a select part of it, such as a single level, is played with the intent of completing it as quickly as possible, optionally with certain prerequisites. 
@@ -463,7 +463,7 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 * 18. **Cite:** To refer an another entry on forum. 
 * 19. **Advertisement:** A notice or announcement in a public medium promoting a game. 
 * 20. **Promoting Games:** Advertisement of a game, which includes features of the game, launching date and more information developer wants to share, by its developer. 
-* 21. **Gamer:** A user type for a spesific users who likes playing games. 
+* 21. **Gamer:** A user type for spesific users who like playing games. 
 * 22. **Launching date:** When the game published officially for everyone. 
 * 23. **Demo Version:** The version of a game which has less and more limited content than the official game. 
 * 24. **Online Event:** A planned meeting of users to do something together online. 
