@@ -181,8 +181,8 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 <blockquote>
 <details><summary>1.1.3.2.1. Forum </summary>
 
-* 1.1.3.2.1.1 Guests shall be able to visit and comment on each page of the forum.
-* 1.1.3.2.1.2 Guests shall be able to search features like users.
+* 1.1.3.2.1.1 Guests shall be able to visit each page of the forum.
+* 1.1.3.2.1.2 Guests shall be able to search features like users on forum.
 * 1.1.3.2.1.3 Guests shall not be able to add anything to the platform.
 * 1.1.3.2.1.4 Users shall be able to visit and comment on each page of the forum.
 * 1.1.3.2.1.5 Users shall be able to open a thread.
