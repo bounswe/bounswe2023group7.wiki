@@ -34,7 +34,7 @@ I am a junior Computer Engineering student at Boğaziçi University. I am intere
 | Task                 | Subject        | Result   | Issues|Duration|Description|
 | ------------------   | -------------- | -------  |-------  |-------  |-------  |
 | Attending meeting 1  | Organizational | [See](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%231-(05.03.2023))||75 Minutes||
-| Preparing a repository research. | Research| [See](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Yunus-Emre-Altu%C4%9F))|[#9](https://github.com/bounswe/bounswe2023group7/issues/9),[#3](https://github.com/bounswe/bounswe2023group7/issues/3)|90 Minutes|Repo structure, ReadMe and code is a analyzed little.|
+| Preparing a repository research. | Research| [See](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Yunus-Emre-Altu%C4%9F))|[#9](https://github.com/bounswe/bounswe2023group7/issues/9),[#3](https://github.com/bounswe/bounswe2023group7/issues/3)|90 Minutes|Repo structure, ReadMe and code is analyzed little.|
 | Creating my wiki page.   | Documentation|[See](https://github.com/bounswe/bounswe2023group7/wiki/Yunus-Emre-Altu%C4%9F) |[#1](https://github.com/bounswe/bounswe2023group7/issues/1)|30 Minutes|It is revised every week.|
 
 
