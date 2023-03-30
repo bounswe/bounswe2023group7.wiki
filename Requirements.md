@@ -157,7 +157,7 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 
 </blockquote></details>
 
-<details><summary>1.1.3  User Interaction</summary><blockquote>
+<details><summary>1.1.3.  User Interaction</summary><blockquote>
 
 <details><summary>1.1.3.1. User-User Interaction</summary>
 
@@ -199,7 +199,7 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 * 1.1.3.2.1.16. Users shall be able to subscribe to subforums to reach other users who play the same game.
 
 </details>
-<details><summary>1.1.3.2.2. Review </summary>
+<details><summary>1.1.3.2.2. Game Page & Reviews </summary>
 
 * 1.1.3.2.2.1. Users shall be able to create game posts if admins approve them.
 * 1.1.3.2.2.2. Users shall be able to rate a game out of 5.
@@ -208,12 +208,18 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 * 1.1.3.2.2.5. Users shall be able to like or dislike the other reviews.
 * 1.1.3.2.2.6. Users shall be able to share their rating on their reviews. 
 * 1.1.3.2.2.7. Users shall be able to delete their reviews.
+* 1.1.3.2.2.8. Users shall be able to display the average rating of the game and his/her own rating.
+* 1.1.3.2.2.9. Users shall be able to display the number of followers of the game.
+* 1.1.3.2.2.10. Users shall be able to follow the Game page.
+* 1.1.3.2.2.11. Users shall be able to display the tags of the game.
+* 1.1.3.2.2.12. Users shall be able to display the entries about the game.
+* 1.1.3.2.2.13. Users shall be able to display the events of the game.
 
 
 </details>
 
 
-* 1.1.3.2.2. Users shall be able to see the content of the platform features that are forum, events, reviews, upcoming titles, communities, recommendations.
+* 1.1.3.2.3. Users shall be able to see the content of the platform features that are forum, events, reviews, upcoming titles, communities, recommendations.
 
 
 
@@ -225,89 +231,74 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 
 </blockquote></details>
 
-<details><summary>1.1.4 Game Page</summary><blockquote>
 
-* 1.1.4.1. Users shall be able to review the game on the Game page.
-* 1.1.4.2. Users shall be able to rate the game.
-* 1.1.4.3. Users shall be able to display the average rating of the game and his/her own rating.
-* 1.1.4.4. Users shall be able to display the number of followers of the game.
-* 1.1.4.5. Users shall be able to follow the Game page.
-* 1.1.4.6. Users shall be able to display the tags of the game.
-* 1.1.4.7. Users shall be able to display the entries about the game.
-* 1.1.4.8. Users shall be able to display the events of the game.
 
+<details><summary>1.1.4. Advertisements</summary><blockquote>
+
+* 1.1.4.1. Developers shall be able to use the platform to promote their upcoming titles to other users.
+* 1.1.4.2. Developers shall be able to share their new developments for the game.
+* 1.1.4.3. Developers shall be able to share the launching date.
+* 1.1.4.4. Developers shall be able to share a demo version of the game.
 
 
 </blockquote></details>
 
-<details><summary>1.1.5 Advertisements</summary><blockquote>
+<details><summary>1.1.5. Events </summary><blockquote>
 
-* 1.1.5.1. Developers shall be able to use the platform to promote their upcoming titles to other users.
-* 1.1.5.2. Developers shall be able to share their new developments for the game.
-* 1.1.5.3. Developers shall be able to share the launching date.
-* 1.1.5.4. Developers shall be able to share a demo version of the game.
-
-
-</blockquote></details>
-
-<details><summary>1.1.6 Events </summary><blockquote>
-
-* 1.1.6.1. Users shall be able to create online or offline events.
-* 1.1.6.2. Organizers shall be able to have a title, which has less characters than 50 characters, for their events.
-* 1.1.6.3. Organizers shall be able to write a description of their events. 
-* 1.1.6.4. Organizers shall be able to edit their description of their events.
-* 1.1.6.5. Organizers shall be able to determine a date interval for an event.
-* 1.1.6.6. Organizers shall be able to edit the date interval for the event they organized.
-* 1.1.6.7. Organizers shall be able to cancel an event.
-* 1.1.6.8. Organizers shall be able to determine a place for an offline event via geotagging.
-* 1.1.6.9. Organizers shall be able to determine a communication channel for the event.
-* 1.1.6.10. Organizers shall be able to determine an attendee limit.
-* 1.1.6.11. Users shall be able to join an event if the limit is not passed.
-* 1.1.6.12. Organizers shall be able to leave notes to all users for the event.
-* 1.1.6.13. Organizers shall be able to exclude users from the event.
-* 1.1.6.14. Organizers shall be able to tag events.
-* 1.1.6.15. Users shall be able to comment on events.
-* 1.1.6.16. Users shall be able to comment on others’ comments.
-* 1.1.6.17. Users shall be able to upvote or downvote the comments of the event. 
-* 1.1.6.18. Users shall be able to filter and sort the events according to selected criterias.
-
+* 1.1.5.1. Users shall be able to create online or offline events.
+* 1.1.5.2. Organizers shall be able to have a title, which has less characters than 50 characters, for their events.
+* 1.1.5.3. Organizers shall be able to write a description of their events. 
+* 1.1.5.4. Organizers shall be able to edit their description of their events.
+* 1.1.5.5. Organizers shall be able to determine a date interval for an event.
+* 1.1.5.6. Organizers shall be able to edit the date interval for the event they organized.
+* 1.1.5.7. Organizers shall be able to cancel an event.
+* 1.1.5.8. Organizers shall be able to determine a place for an offline event via geotagging.
+* 1.1.5.9. Organizers shall be able to determine a communication channel for the event.
+* 1.1.5.10. Organizers shall be able to determine an attendee limit.
+* 1.1.5.11. Users shall be able to join an event if the limit is not passed.
+* 1.1.5.12. Organizers shall be able to leave notes to all users for the event.
+* 1.1.5.13. Organizers shall be able to exclude users from the event.
+* 1.1.5.14. Organizers shall be able to tag events.
+* 1.1.5.15. Users shall be able to comment on events.
+* 1.1.5.16. Users shall be able to comment on others’ comments.
+* 1.1.5.17. Users shall be able to upvote or downvote the comments of the event. 
+* 1.1.5.18. Users shall be able to filter and sort the events according to selected criterias.
 
 </blockquote></details>
 
 
 
-<details><summary>1.1.7  Administration</summary><blockquote>
+<details><summary>1.1.6.  Administration</summary><blockquote>
 
-* 1.1.7.1. Admins shall be able to ban the users from posting, commenting, and messaging due to illegal behavior.
-* 1.1.7.2. Admins shall be able to delete a user account due to illegal behavior.
-* 1.1.7.3. Admins shall be able to delete a thread and a post.
-* 1.1.7.4. Admins shall be able to lock or unlock a thread if the problem is resolved.
-* 1.1.7.5. Admins shall be able to control the content before it becomes visible to users.
-
+* 1.1.6.1. Admins shall be able to ban the users from posting, commenting, and messaging due to illegal behavior.
+* 1.1.6.2. Admins shall be able to delete a user account due to illegal behavior.
+* 1.1.6.3. Admins shall be able to delete a thread and a post.
+* 1.1.6.4. Admins shall be able to lock or unlock a thread if the problem is resolved.
+* 1.1.6.5. Admins shall be able to control the content before it becomes visible to users.
 
 </details>
 
 </blockquote>
 
 
-<details><summary>1.1.8  Group</summary><blockquote>
+<details><summary>1.1.7.  Group</summary><blockquote>
 
-* 1.1.8.1. Users shall be able to create a group.
-* 1.1.8.2. Group administrators shall be able to add a title for the group.
-* 1.1.8.3. Group administrators shall be able to specify the number of members of the group.
-* 1.1.8.4. Group administrators shall be able to add description to their groups.
-* 1.1.8.5. Group administrators shall be able to add tags to the group.
-* 1.1.8.6. Group administrators shall be able to specify the game name on their groups.
-* 1.1.8.7. Group administrators shall be able to discard a group member.
-* 1.1.8.8. Group administrators shall be able to add members to their groups.
-* 1.1.8.9. Group administrators shall be able to make other members group administrators.
-* 1.1.8.10. Group administrators shall be able to leave the group administrator role if there is another group administrator.
-* 1.1.8.11. Users shall be able to display the members of the group.
-* 1.1.8.12. Users shall be able to filter the groups according to games, tags, and names.
-* 1.1.8.13. Users shall be able to sort the groups according to selected criteria.
-* 1.1.8.14. Users shall be able to participate in the group unless it is full.
-* 1.1.8.15. Users shall be able to leave the group.
-* 1.1.8.16. Users shall be able to chat with other group members.
+* 1.1.7.1. Users shall be able to create a group.
+* 1.1.7.2. Group administrators shall be able to add a title for the group.
+* 1.1.7.3. Group administrators shall be able to specify the number of members of the group.
+* 1.1.7.4. Group administrators shall be able to add description to their groups.
+* 1.1.7.5. Group administrators shall be able to add tags to the group.
+* 1.1.7.6. Group administrators shall be able to specify the game name on their groups.
+* 1.1.7.7. Group administrators shall be able to discard a group member.
+* 1.1.7.8. Group administrators shall be able to add members to their groups.
+* 1.1.7.9. Group administrators shall be able to make other members group administrators.
+* 1.1.7.10. Group administrators shall be able to leave the group administrator role if there is another group administrator.
+* 1.1.7.11. Users shall be able to display the members of the group.
+* 1.1.7.12. Users shall be able to filter the groups according to games, tags, and names.
+* 1.1.7.13. Users shall be able to sort the groups according to selected criteria.
+* 1.1.7.14. Users shall be able to participate in the group unless it is full.
+* 1.1.7.15. Users shall be able to leave the group.
+* 1.1.7.16. Users shall be able to chat with other group members.
 
 </details>
 
