@@ -31,11 +31,11 @@ I am a junior Computer Engineering student at Boğaziçi University. I am intere
 <details><summary>Week 1</summary>
 <br/>
 
-| Task                 | Subject        | Result   |
-| ------------------   | -------------- | -------  |
-| Attending meeting 1  | Organizational | [See](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%231-(05.03.2023))|
-| Preparing a repository research. | Research| [See](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Yunus-Emre-Altu%C4%9F))|
-| Creating my wiki page.   | Documentation|[See](https://github.com/bounswe/bounswe2023group7/wiki/Yunus-Emre-Altu%C4%9F) |
+| Task                 | Subject        | Result   | Issues|Duration|Description|
+| ------------------   | -------------- | -------  |-------  |-------  |-------  |
+| Attending meeting 1  | Organizational | [See](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%231-(05.03.2023))||75 Minutes||
+| Preparing a repository research. | Research| [See](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Yunus-Emre-Altu%C4%9F))|[#9](https://github.com/bounswe/bounswe2023group7/issues/9),[#3](https://github.com/bounswe/bounswe2023group7/issues/3)|90 Minutes|Repo structure, ReadMe and code is a analyzed little.|
+| Creating my wiki page.   | Documentation|[See](https://github.com/bounswe/bounswe2023group7/wiki/Yunus-Emre-Altu%C4%9F) |[#1](https://github.com/bounswe/bounswe2023group7/issues/1)|30 Minutes|It is revised every week.|
 
 
 
@@ -43,11 +43,11 @@ I am a junior Computer Engineering student at Boğaziçi University. I am intere
 <details><summary>Week 2</summary>
 <br/>
 
-| Task                 | Subject        | Result   |
-| ------------------   | -------------- | -------  |
-| Attending meeting 2    | Organizational |   [See](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-Notes-%232-(10.03.2023))    |
-| Attending customer meeting.  | Organizational | [See](https://github.com/bounswe/bounswe2023group7/wiki/Customer-Meeting-%231-(09.03.2023))         |
-| Designing the README.md.   | Documentation|   [See](https://github.com/bounswe/bounswe2023group7/blob/main/README.md)       |
+| Task                 | Subject        | Result   | Issues|Duration|Description|
+| ------------------   | -------------- | -------  |-------  |-------  |-------  |
+| Attending meeting 2    | Organizational |   [See](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-Notes-%232-(10.03.2023))||40 Minutes||
+| Attending customer meeting.  | Organizational | [See](https://github.com/bounswe/bounswe2023group7/wiki/Customer-Meeting-%231-(09.03.2023))||30 Minutes||
+| Designing the README.md.   | Documentation|   [See](https://github.com/bounswe/bounswe2023group7/blob/main/README.md)|[#14](https://github.com/bounswe/bounswe2023group7/issues/14)|75 Minutes|Description, table of contents, contributors are added and some revisions are done after that.|
 
 
 
@@ -56,11 +56,27 @@ I am a junior Computer Engineering student at Boğaziçi University. I am intere
 <details><summary>Week 3</summary>
 <br/>
 
-| Task                 | Subject        | Result   |
-| ------------------   | -------------- | -------  |
-| Attending meeting 3.   | Organizational |      [See](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%233-(17.03.2023))   |
-| Creating the requirements page.   | Requirements |   [See](https://github.com/bounswe/bounswe2023group7/wiki/Requirements)         |
-| Formalizing the user requirements. | Requirements |   [See](https://github.com/bounswe/bounswe2023group7/wiki/Requirements-(Draft)#1-user-requirements)        |
-|Formalizing the non-functional requirements.   | Requirements |   [See](https://github.com/bounswe/bounswe2023group7/wiki/Requirements-(Draft)#-non-functional-requirements)      |
+| Task                 | Subject        | Result   | Issues|Duration|Description|
+| ------------------   | -------------- | -------  |-------  |-------  |-------  |
+| Attending meeting 3.   | Organizational |      [See](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%233-(17.03.2023))   ||70 Minutes||
+| Creating the requirements page.   | Requirements |   [See](https://github.com/bounswe/bounswe2023group7/wiki/Requirements)         |[#32](https://github.com/bounswe/bounswe2023group7/issues/32)|15 Minutes||
+| Formalizing the user requirements. | Requirements |   [See](https://github.com/bounswe/bounswe2023group7/wiki/Requirements-(Draft)#1-user-requirements)        |[#37](https://github.com/bounswe/bounswe2023group7/issues/37)|5 Hours|All user requirements are elicitated by me in this page.|
+|Formalizing the non-functional requirements.   | Requirements |   [See](https://github.com/bounswe/bounswe2023group7/wiki/Requirements-(Draft)#-non-functional-requirements)|[#36](https://github.com/bounswe/bounswe2023group7/issues/36)|90 Minutes|Performance and compatibility parts prapared by me.|
 </details>
+<details><summary>Week 4</summary>
+<br/>
+
+| Task                 | Subject        | Result   | Issues|Duration|Description|
+| ------------------   | -------------- | -------  |-------  |-------  |-------  |
+| Attended at Meeting #4 | Meeting |  | |90 Minutes||
+|Revising User, System and Non-Functional Requirements|Requirements|[See](https://github.com/bounswe/bounswe2023group7/wiki/Requirements)|[#45](https://github.com/bounswe/bounswe2023group7/issues/45) [#46](https://github.com/bounswe/bounswe2023group7/issues/46) [#48](https://github.com/bounswe/bounswe2023group7/issues/48) [#53](https://github.com/bounswe/bounswe2023group7/issues/53)|6 Hours|After opinions of group in the meeting, discussed with Elif Kızılkaya and Sena Alçı, made major alterations on requirements and created a new requirements page with a better design in two days. Adjusted face to face meeting on Thursday with Sena and Elif, on Friday with Elif. I am making still small revisions on the page.|
+|Written Glossary for Requirements|Requirements|[See](https://github.com/bounswe/bounswe2023group7/wiki/Requirements)|[#54](https://github.com/bounswe/bounswe2023group7/issues/54)|75 Minutes|I defined terms what we decided to explain in revision meetings.|
+</details>
+<details><summary>Week 5</summary>
+<br/>
+
+| Task                 | Subject        | Result   | Issues|Duration|Description|
+| ------------------   | -------------- | -------  |-------  |-------  |-------  |
+| Attended at Meeting #5 | Meeting |  | |90 Minutes||
+
 </details>
