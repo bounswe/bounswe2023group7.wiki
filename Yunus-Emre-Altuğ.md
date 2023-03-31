@@ -60,8 +60,8 @@ I am a junior Computer Engineering student at Boğaziçi University. I am intere
 | ------------------   | -------------- | -------  |-------  |-------  |-------  |
 | Attending meeting 3.   | Organizational |      [See](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%233-(17.03.2023))   ||70 Minutes||
 | Creating the requirements page.   | Requirements |   [See](https://github.com/bounswe/bounswe2023group7/wiki/Requirements)         |[#32](https://github.com/bounswe/bounswe2023group7/issues/32)|15 Minutes||
-| Formalizing the user requirements. | Requirements |   [See](https://github.com/bounswe/bounswe2023group7/wiki/Requirements-(Draft)#1-user-requirements)        |[#37](https://github.com/bounswe/bounswe2023group7/issues/37)|5 Hours|All user requirements are elicitated by me in this page.|
-|Formalizing the non-functional requirements.   | Requirements |   [See](https://github.com/bounswe/bounswe2023group7/wiki/Requirements-(Draft)#-non-functional-requirements)|[#36](https://github.com/bounswe/bounswe2023group7/issues/36)|90 Minutes|Performance and compatibility parts prapared by me.|
+| Formalizing the user requirements. | Requirements |   [See](https://github.com/bounswe/bounswe2023group7/wiki/Requirements-(Draft)#1-user-requirements)        |[#37](https://github.com/bounswe/bounswe2023group7/issues/37)|8 Hours|All user requirements are elicitated by me in this page.|
+|Formalizing the non-functional requirements.   | Requirements |   [See](https://github.com/bounswe/bounswe2023group7/wiki/Requirements-(Draft)#-non-functional-requirements)|[#36](https://github.com/bounswe/bounswe2023group7/issues/36)|1 Hour|Performance and compatibility parts prapared by me.|
 </details>
 <details><summary>Week 4</summary>
 <br/>
