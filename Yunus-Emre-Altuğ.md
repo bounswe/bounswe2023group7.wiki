@@ -68,7 +68,7 @@ I am a junior Computer Engineering student at Boğaziçi University. I am intere
 
 | Task                 | Subject        | Result   | Issues|Duration|Description|
 | ------------------   | -------------- | -------  |-------  |-------  |-------  |
-| Attended at Meeting #4 | Meeting |  | |90 Minutes||
+| Attended at Meeting #4 | Organizational|  | |90 Minutes||
 |Revising User, System and Non-Functional Requirements|Requirements|[See](https://github.com/bounswe/bounswe2023group7/wiki/Requirements)|[#45](https://github.com/bounswe/bounswe2023group7/issues/45) [#46](https://github.com/bounswe/bounswe2023group7/issues/46) [#48](https://github.com/bounswe/bounswe2023group7/issues/48) [#53](https://github.com/bounswe/bounswe2023group7/issues/53)|6 Hours|After opinions of group in the meeting, discussed with Elif Kızılkaya and Sena Alçı, made major alterations on requirements and created a new requirements page with a better design in two days. Adjusted face to face meeting on Thursday with Sena and Elif, on Friday with Elif. I am making still small revisions on the page.|
 |Written Glossary for Requirements|Requirements|[See](https://github.com/bounswe/bounswe2023group7/wiki/Requirements)|[#54](https://github.com/bounswe/bounswe2023group7/issues/54)|75 Minutes|I defined terms what we decided to explain in revision meetings.|
 </details>
@@ -77,6 +77,6 @@ I am a junior Computer Engineering student at Boğaziçi University. I am intere
 
 | Task                 | Subject        | Result   | Issues|Duration|Description|
 | ------------------   | -------------- | -------  |-------  |-------  |-------  |
-| Attended at Meeting #5 | Meeting |  | |90 Minutes||
+| Attended at Meeting #5 | Organizational|  | |90 Minutes||
 
 </details>
