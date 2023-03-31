@@ -42,9 +42,49 @@ I am interested in every subdomain of history. Also, getting lost in the Tolkien
 <details><summary>Week 1</summary>
 
 <!---Note the *double enter* or else Markdown won't work--->
-| Task                 | Subject        | Result   |
-| ------------------   | -------------- | -------  |
-| Attended meeting 1   | Organizational |          |
+| Task                 | Subject        | Result   |  Issues  |  Duration  |
+| ------------------   | -------------- | -------  |  ------  |  --------  |
+| Attended meeting 1   | Organizational |          |          |            |
+
+
+</details>
+
+<details><summary>Week 2</summary>
+
+<!---Note the *double enter* or else Markdown won't work--->
+| Task                 | Subject        | Result   |  Issues  |  Duration  |
+| ------------------   | -------------- | -------  |  ------  |  --------  |
+| Attended meeting 1   | Organizational |          |          |            |
+
+
+</details>
+
+<details><summary>Week 3</summary>
+
+<!---Note the *double enter* or else Markdown won't work--->
+| Task                 | Subject        | Result   |  Issues  |  Duration  |
+| ------------------   | -------------- | -------  |  ------  |  --------  |
+| Attended meeting 1   | Organizational |          |          |            |
+
+
+</details>
+
+<details><summary>Week 4</summary>
+
+<!---Note the *double enter* or else Markdown won't work--->
+| Task                 | Subject        | Result   |  Issues  |  Duration  |
+| ------------------   | -------------- | -------  |  ------  |  --------  |
+| Attended meeting 1   | Organizational |          |          |            |
+
+
+</details>
+
+<details><summary>Week 5</summary>
+
+<!---Note the *double enter* or else Markdown won't work--->
+| Task                 | Subject        | Result   |  Issues  |  Duration  |
+| ------------------   | -------------- | -------  |  ------  |  --------  |
+| Attended meeting 1   | Organizational |          |          |            |
 
 
 </details>
