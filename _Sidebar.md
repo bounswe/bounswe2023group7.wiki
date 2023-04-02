@@ -77,5 +77,8 @@
 * [Requirements (Draft)](https://github.com/bounswe/bounswe2023group7/wiki/Requirements-(Draft))
 * [Requirements](https://github.com/bounswe/bounswe2023group7/wiki/Requirements)
 
+## 📈 Diagrams
+* [Use Case Diagrams](https://github.com/bounswe/bounswe2023group7/wiki/Use-Case-Diagrams)
+
 
 ## :hammer_and_wrench: [Mock-Ups](https://github.com/bounswe/bounswe2023group7/wiki/Mock-Ups)
