@@ -56,7 +56,10 @@ I am interested in every subdomain of history. Also, getting lost in the Tolkien
 <!---Note the *double enter* or else Markdown won't work--->
 | Task                 | Subject        | Result   |  Issues  |  Duration  |
 | ------------------   | -------------- | -------  |  ------  |  --------  |
-| Attended meeting 1   | Organizational |          |          |            |
+| Attending meeting 2   | Organizational |  [Meeting #2](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-Notes-%232-(10.03.2023))        |          | 40 Minutes  |
+| Attending Customer Meeting  | Organizational | [Customer Meeting #1](https://github.com/bounswe/bounswe2023group7/wiki/Customer-Meeting-%231-(09.03.2023))  |          |  30 minutes  |
+| Adding More Labels   |  Documentation  | [See](https://github.com/bounswe/bounswe2023group7/labels)  |  [#17](https://github.com/bounswe/bounswe2023group7/issues/17) | 45 Minutes  |
+| Adding Base Requirements to Wiki Page  | Requirements | [See](https://github.com/bounswe/bounswe2023group7/wiki/Base-Requirements)  |  [#23](https://github.com/bounswe/bounswe2023group7/issues/23)  |  60 minutes  |
 
 
 </details>
