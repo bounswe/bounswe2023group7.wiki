@@ -90,7 +90,7 @@ I am interested in every subdomain of history. Also, getting lost in the Tolkien
 <!---Note the *double enter* or else Markdown won't work--->
 | Task                 | Subject        | Result   |  Issues  |  Duration  |
 | ------------------   | -------------- | -------  |  ------  |  --------  |
-| Attended meeting 5   | Organizational |  [Meeting #5](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%235-(30.03.2023))  |  |  90 minutes  |
+| Attended Meeting 5   | Organizational |  [Meeting #5](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%235-(30.03.2023))  |  |  90 minutes  |
 | Creating Use Case Diagram for Group Finding Feature   | Diagrams | -------  |  [#55](https://github.com/bounswe/bounswe2023group7/issues/55)  |  --------  |
 | Creating Class Diagram for Group   | Diagrams | -------  |  [#56](https://github.com/bounswe/bounswe2023group7/issues/56)  |  --------  |
 | Creating Class Diagram for Annotation   | Diagrams | -------  |  [#57](https://github.com/bounswe/bounswe2023group7/issues/57)  |  --------  |
@@ -98,4 +98,13 @@ I am interested in every subdomain of history. Also, getting lost in the Tolkien
 
 </details>
 
+<details><summary>Week 6</summary>
+
+<!---Note the *double enter* or else Markdown won't work--->
+| Task                 | Subject        | Result   |  Issues  |  Duration  |
+| ------------------   | -------------- | -------  |  ------  |  --------  |
+| Attended Meeting 6   | Organizational | -------  |  ------  |  --------  |
+
+
+</details>
 
