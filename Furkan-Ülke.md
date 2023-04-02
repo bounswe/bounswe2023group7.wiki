@@ -44,7 +44,9 @@ I am interested in every subdomain of history. Also, getting lost in the Tolkien
 <!---Note the *double enter* or else Markdown won't work--->
 | Task                 | Subject        | Result   |  Issues  |  Duration  |
 | ------------------   | -------------- | -------  |  ------  |  --------  |
-| Attended meeting 1   | Organizational |          |          |            |
+| Attended meeting 1   | Organizational | [Meeting1](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%231-(05.03.2023)) |          | 75 minutes         |
+| Preparing a Repository Research   | Research | [Unity ML-Agents](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Furkan-Ülke))  |  [#7](https://github.com/bounswe/bounswe2023group7/issues/7),[#3](https://github.com/bounswe/bounswe2023group7/issues/3)  |  90 minutes  |
+| Creating Personal Wiki Page   | Documentation | [See](https://github.com/bounswe/bounswe2023group7/wiki/Furkan-Ülke)  | [#1](https://github.com/bounswe/bounswe2023group7/issues/1)   |  60 minutes  |
 
 
 </details>
