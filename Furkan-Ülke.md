@@ -57,7 +57,7 @@ I am interested in every subdomain of history. Also, getting lost in the Tolkien
 | Task                 | Subject        | Result   |  Issues  |  Duration  |
 | ------------------   | -------------- | -------  |  ------  |  --------  |
 | Attending meeting 2   | Organizational |  [Meeting #2](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-Notes-%232-(10.03.2023))        |          | 40 Minutes  |
-| Attending Customer Meeting  | Organizational | [Customer Meeting #1](https://github.com/bounswe/bounswe2023group7/wiki/Customer-Meeting-%231-(09.03.2023))  |          |  30 minutes  |
+| Attending Customer Meeting 1 | Organizational | [Customer Meeting #1](https://github.com/bounswe/bounswe2023group7/wiki/Customer-Meeting-%231-(09.03.2023))  |          |  30 minutes  |
 | Adding More Labels   |  Documentation  | [See](https://github.com/bounswe/bounswe2023group7/labels)  |  [#17](https://github.com/bounswe/bounswe2023group7/issues/17) | 45 Minutes  |
 | Adding Base Requirements to Wiki Page  | Requirements | [See](https://github.com/bounswe/bounswe2023group7/wiki/Base-Requirements)  |  [#23](https://github.com/bounswe/bounswe2023group7/issues/23)  |  60 minutes  |
 
@@ -69,7 +69,8 @@ I am interested in every subdomain of history. Also, getting lost in the Tolkien
 <!---Note the *double enter* or else Markdown won't work--->
 | Task                 | Subject        | Result   |  Issues  |  Duration  |
 | ------------------   | -------------- | -------  |  ------  |  --------  |
-| Attended meeting 1   | Organizational |          |          |            |
+| Attended meeting 3   | Organizational |  [Meeting #3](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%233-(17.03.2023))  |   |  75 minutes |
+| Categorizing System Requirements   | Requirements | [See](https://github.com/bounswe/bounswe2023group7/wiki/Requirements-(Draft)#2-system-requirements)  | [#39](https://github.com/bounswe/bounswe2023group7/issues/39),[#31](https://github.com/bounswe/bounswe2023group7/issues/31)  |  120 minutes  |
 
 
 </details>
@@ -79,7 +80,7 @@ I am interested in every subdomain of history. Also, getting lost in the Tolkien
 <!---Note the *double enter* or else Markdown won't work--->
 | Task                 | Subject        | Result   |  Issues  |  Duration  |
 | ------------------   | -------------- | -------  |  ------  |  --------  |
-| Attended meeting 1   | Organizational |          |          |            |
+| Attended meeting 4   | Organizational |  [Meeting #4](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%234-(22.03.2023))  |    |  90 minutes|
 
 
 </details>
@@ -89,7 +90,10 @@ I am interested in every subdomain of history. Also, getting lost in the Tolkien
 <!---Note the *double enter* or else Markdown won't work--->
 | Task                 | Subject        | Result   |  Issues  |  Duration  |
 | ------------------   | -------------- | -------  |  ------  |  --------  |
-| Attended meeting 1   | Organizational |          |          |            |
+| Attended meeting 5   | Organizational |  [Meeting #5](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%235-(30.03.2023))  |  |  90 minutes  |
+| Creating Use Case Diagram for Group Finding Feature   | Diagrams | -------  |  [#55](https://github.com/bounswe/bounswe2023group7/issues/55)  |  --------  |
+| Creating Class Diagram for Group   | Diagrams | -------  |  [#56](https://github.com/bounswe/bounswe2023group7/issues/56)  |  --------  |
+| Creating Class Diagram for Annotation   | Diagrams | -------  |  [#57](https://github.com/bounswe/bounswe2023group7/issues/57)  |  --------  |
 
 
 </details>
