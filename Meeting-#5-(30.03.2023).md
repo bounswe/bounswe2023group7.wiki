@@ -50,5 +50,5 @@
 | Admin and Event class diagrams | Yunus Emre Altuğ | 03.04.2023 23.59 | - |
 | View game page use case diagram | Ömer Şafak Bebek | 03.04.2023 23.59 | - |
 | Game class diagram | Ömer Şafak Bebek | 03.04.2023 23.59 | - |
-| System admin use case diagram | Muhammet Tayyip Kamiloğlu | 03.04.2023 23.59 | - |
+| System admin use case diagram | Muhammet Tayyip Kamiloğlu | 03.04.2023 23.59 | [#65](https://github.com/bounswe/bounswe2023group7/issues/65)|
 | Creating group finding mock-up and revision | Melih Gezer | 07.04.2023 23.59 | [#58](https://github.com/bounswe/bounswe2023group7/issues/58) |
