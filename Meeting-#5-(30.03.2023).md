@@ -20,7 +20,7 @@
 # :clipboard: Agenda
 1. Creating class diagrams
 2. Creating usecase and sequence diagrams
-3. Revision of Mock-up's
+3. Revision of Mock-ups
 
 # :mega: Discussion Notes
 1. Promoting Upcoming Titles
