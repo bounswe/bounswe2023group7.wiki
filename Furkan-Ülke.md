@@ -91,9 +91,9 @@ I am interested in every subdomain of history. Also, getting lost in the Tolkien
 | Task                 | Subject        | Result   |  Issues  |  Duration  |
 | ------------------   | -------------- | -------  |  ------  |  --------  |
 | Attended Meeting 5   | Organizational |  [Meeting #5](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%235-(30.03.2023))  |  |  90 minutes  |
-| Creating Use Case Diagram for Group Finding Feature   | Diagrams | -------  |  [#55](https://github.com/bounswe/bounswe2023group7/issues/55)  |  --------  |
-| Creating Class Diagram for Group   | Diagrams | -------  |  [#56](https://github.com/bounswe/bounswe2023group7/issues/56)  |  --------  |
-| Creating Class Diagram for Annotation   | Diagrams | -------  |  [#57](https://github.com/bounswe/bounswe2023group7/issues/57)  |  --------  |
+| Creating Use Case Diagram for Group Finding Feature   | Diagrams | Will be published soon  |  [#55](https://github.com/bounswe/bounswe2023group7/issues/55)  |  90 minutes  |
+| Creating Class Diagram for Group   | Diagrams | Will be published soon  |  [#56](https://github.com/bounswe/bounswe2023group7/issues/56)  |  60 minutes  |
+| Creating Class Diagram for Annotation   | Diagrams | Will be published soon  |  [#57](https://github.com/bounswe/bounswe2023group7/issues/57)  | 45 minutes |
 
 
 </details>
