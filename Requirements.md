@@ -245,7 +245,7 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 
 <details><summary>1.1.5. Events </summary><blockquote>
 
-* 1.1.5.1. Users shall be able to view online or offline events.
+* 1.1.5.1. Users shall be able to view events.
 * 1.1.5.2. Users shall be able to create online or offline events.
 * 1.1.5.3. Organizers shall be able to have a title, which has less characters than 50 characters, for their events.
 * 1.1.5.4. Organizers shall be able to write a description of their events. 
