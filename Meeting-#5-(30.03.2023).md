@@ -44,8 +44,8 @@
 | Search Engine class diagram| Güney Yüksel | 03.04.2023 23.59 | - |
 | Group finding use case diagram  | Furkan Ülke | 03.04.2023 23.59 | [#55](https://github.com/bounswe/bounswe2023group7/issues/55) |
 | Group and Annotation class diagram | Furkan Ülke | 04.04.2023 23.59 | [#56](https://github.com/bounswe/bounswe2023group7/issues/56) [#57](https://github.com/bounswe/bounswe2023group7/issues/57) |
-| Manage forum use case diagram | Fatma Sena Alçı | 03.04.2023 23.59 | - |
-| Post and Tag class diagrams | Fatma Sena Alçı | 03.04.2023 23.59 | - |
+| Manage forum use case diagram | Fatma Sena Alçı | 03.04.2023 23.59 | [#66](https://github.com/bounswe/bounswe2023group7/issues/66) |
+| Post and Tag class diagrams | Fatma Sena Alçı | 03.04.2023 23.59 | [#67](https://github.com/bounswe/bounswe2023group7/issues/67) [#68](https://github.com/bounswe/bounswe2023group7/issues/68)|
 | Create event use case diagram | Yunus Emre Altuğ | 03.04.2023 23.59 | - |
 | Admin and Event class diagrams | Yunus Emre Altuğ | 03.04.2023 23.59 | - |
 | View game page use case diagram | Ömer Şafak Bebek | 03.04.2023 23.59 | - |
