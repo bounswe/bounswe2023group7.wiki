@@ -92,7 +92,7 @@ Regarding my experience, I worked at the Database Management Systems at Turkcell
 | ------------------   | -------------- | -------  |-------      |-------------------- |
 | Attended and took notes at Meeting #4 | Meeting | 1 hour 30 minutes  | | |
 | Created page for  Meeting  #4 notes | Documentation  | 30 minutes | [link](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%234-(22.03.2023)) | [#47](https://github.com/bounswe/bounswe2023group7/issues/47) |
-| Revised and organized requirements page  | Requirements | 5 hours 30 minutes | [link](https://github.com/bounswe/bounswe2023group7/wiki/Requirements)|  [#45](https://github.com/bounswe/bounswe2023group7/issues/45) [#46](https://github.com/bounswe/bounswe2023group7/issues/46) [#48](https://github.com/bounswe/bounswe2023group7/issues/48)|
+| With my teammate Yunus Emre, we divided the items on the Requirement page into necessary sub-headings, grouped them under them, and arranged them according to the SRS draft page covered in the lesson, and completed the page. | Requirements | 5 hours 30 minutes | [link](https://github.com/bounswe/bounswe2023group7/wiki/Requirements)|  [#45](https://github.com/bounswe/bounswe2023group7/issues/45) [#46](https://github.com/bounswe/bounswe2023group7/issues/46) [#48](https://github.com/bounswe/bounswe2023group7/issues/48)|
        
 
 
