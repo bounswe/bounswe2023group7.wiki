@@ -245,24 +245,26 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 
 <details><summary>1.1.5. Events </summary><blockquote>
 
-* 1.1.5.1. Users shall be able to create online or offline events.
-* 1.1.5.2. Organizers shall be able to have a title, which has less characters than 50 characters, for their events.
-* 1.1.5.3. Organizers shall be able to write a description of their events. 
-* 1.1.5.4. Organizers shall be able to edit their description of their events.
-* 1.1.5.5. Organizers shall be able to determine a date interval for an event.
-* 1.1.5.6. Organizers shall be able to edit the date interval for the event they organized.
-* 1.1.5.7. Organizers shall be able to cancel an event.
-* 1.1.5.8. Organizers shall be able to determine a place for an offline event via geotagging.
-* 1.1.5.9. Organizers shall be able to determine a communication channel for the event.
-* 1.1.5.10. Organizers shall be able to determine an attendee limit.
-* 1.1.5.11. Users shall be able to join an event if the limit is not passed.
-* 1.1.5.12. Organizers shall be able to leave notes to all users for the event.
+* 1.1.5.1. Users shall be able to view online or offline events.
+* 1.1.5.2. Users shall be able to create online or offline events.
+* 1.1.5.3. Organizers shall be able to have a title, which has less characters than 50 characters, for their events.
+* 1.1.5.4. Organizers shall be able to write a description of their events. 
+* 1.1.5.5. Organizers shall be able to edit their description of their events.
+* 1.1.5.6. Organizers shall be able to determine a date interval for an event.
+* 1.1.5.7. Organizers shall be able to edit the date interval for the event they organized.
+* 1.1.5.8. Organizers shall be able to cancel an event.
+* 1.1.5.9. Organizers shall be able to determine a place for an offline event via geotagging.
+* 1.1.5.10. Organizers shall be able to determine a communication channel for the offline event.
+* 1.1.5.11. Organizers shall be able to determine an attendee limit.
+* 1.1.5.12. Users shall be able to join an event if the limit is not passed.
 * 1.1.5.13. Organizers shall be able to exclude users from the event.
-* 1.1.5.14. Organizers shall be able to tag events.
+* 1.1.5.14. Organizers shall be able to tag events as either discussion or gaming.
 * 1.1.5.15. Users shall be able to comment on events.
 * 1.1.5.16. Users shall be able to comment on others’ comments.
 * 1.1.5.17. Users shall be able to upvote or downvote the comments of the event. 
-* 1.1.5.18. Users shall be able to filter and sort the events according to selected criterias.
+* 1.1.5.18. Users shall be able to semantically search events.
+* 1.1.5.19. Users shall be able to filter events by date, location, tag and meeting types which are online and offline.
+* 1.1.5.20. Users shall be able to sort events by date, number of attendee limit and number of comments.
 
 </blockquote></details>
 
