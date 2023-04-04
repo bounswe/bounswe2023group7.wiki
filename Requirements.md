@@ -257,14 +257,15 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 * 1.1.5.10. Organizers shall be able to determine a communication channel for the offline event.
 * 1.1.5.11. Organizers shall be able to determine an attendee limit.
 * 1.1.5.12. Users shall be able to join an event if the limit is not passed.
-* 1.1.5.13. Organizers shall be able to exclude users from the event.
-* 1.1.5.14. Organizers shall be able to tag events as either discussion or gaming.
-* 1.1.5.15. Users shall be able to comment on events.
-* 1.1.5.16. Users shall be able to comment on others’ comments.
-* 1.1.5.17. Users shall be able to upvote or downvote the comments of the event. 
-* 1.1.5.18. Users shall be able to semantically search events.
-* 1.1.5.19. Users shall be able to filter events by date, location, tag and meeting types which are online and offline.
-* 1.1.5.20. Users shall be able to sort events by date, number of attendee limit and number of comments.
+* 1.1.5.13. Users shall be able to leave an event that they joined.
+* 1.1.5.14. Organizers shall be able to exclude users from the event.
+* 1.1.5.15. Organizers shall be able to tag events as either discussion or gaming.
+* 1.1.5.16. Users shall be able to comment on events.
+* 1.1.5.17. Users shall be able to comment on others’ comments.
+* 1.1.5.18. Users shall be able to upvote or downvote the comments of the event. 
+* 1.1.5.19. Users shall be able to semantically search events.
+* 1.1.5.20. Users shall be able to filter events by date, location, tag and meeting types which are online and offline.
+* 1.1.5.21. Users shall be able to sort events by date, number of attendee limit and number of comments.
 
 </blockquote></details>
 
