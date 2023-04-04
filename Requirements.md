@@ -233,7 +233,7 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 
 
 
-<details><summary>1.1.4. Advertisements</summary><blockquote>
+<details><summary>1.1.4. Upcoming Titles</summary><blockquote>
 
 * 1.1.4.1. Developers shall be able to use the platform to promote their upcoming titles to other users.
 * 1.1.4.2. Developers shall be able to share their new developments for the game.
