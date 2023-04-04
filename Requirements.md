@@ -274,10 +274,11 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 <details><summary>1.1.6.  Administration</summary><blockquote>
 
 * 1.1.6.1. Admins shall be able to ban the users from posting, commenting, and messaging due to illegal behavior.
-* 1.1.6.2. Admins shall be able to delete a user account due to illegal behavior.
-* 1.1.6.3. Admins shall be able to delete a thread and a post.
-* 1.1.6.4. Admins shall be able to lock or unlock a thread if the problem is resolved.
-* 1.1.6.5. Admins shall be able to control the content before it becomes visible to users.
+* 1.1.6.2. Admins shall be able to unban the users.
+* 1.1.6.3. Admins shall be able to delete a user account due to illegal behavior.
+* 1.1.6.4. Admins shall be able to delete a thread and a post.
+* 1.1.6.5. Admins shall be able to lock or unlock a thread if the problem is resolved.
+* 1.1.6.6. Admins shall be able to control the content before it becomes visible to users.
 
 </details>
 
