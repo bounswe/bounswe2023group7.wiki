@@ -52,33 +52,57 @@ I love to watch films, play games and travel. Also, I love to go to the gym.
 <details><summary>Week 1</summary>
 
 <!---Note the *double enter* or else Markdown won't work--->
-| Task                 | Subject        | Result   |
-| ------------------   | -------------- | -------  |
-| Attended meeting 1   | Organizational | [link](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%231-(05.03.2023))         |
-| Created Personal Page   | Documentation| [link](https://github.com/bounswe/bounswe2023group7/wiki/Fatma-Sena-Alçı)| 
-| Done research about a good Github Repository   | Research|     [link](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Fatma-Sena-Alçı))     |
-| Design readme page | Design | [link](https://github.com/bounswe/bounswe2023group7/issues/14)|
+| Task                 | Subject        | Duration | Result| Related Issue|
+| ------------------   | -------------- | -------  |-------| --------|
+| Attended meeting 1   | Organizational |1 hour 15 minutes| [link](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%231-(05.03.2023))|
+| Created Personal Page   | Documentation|1 hour| [link](https://github.com/bounswe/bounswe2023group7/wiki/Fatma-Sena-Alçı)| [#1](https://github.com/bounswe/bounswe2023group7/issues/1)|
+| Done research about a good Github Repository   | Research|1 hour| [link](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Fatma-Sena-Alçı))  | [#12](https://github.com/bounswe/bounswe2023group7/issues/12) |
+| Design readme page | Design |30 minutes| [link](https://github.com/bounswe/bounswe2023group7/issues/14)| [#14](https://github.com/bounswe/bounswe2023group7/issues/14)|
 
 </details>
 
 <details><summary>Week 2</summary>
 
 <!---Note the *double enter* or else Markdown won't work--->
-| Task                 | Subject        | Result   |
-| ------------------   | -------------- | -------  |
-| Attended customer meeting 1   | Organizational | [link](https://github.com/bounswe/bounswe2023group7/wiki/Customer-Meeting-%231-(09.03.2023))|
-| Attended meeting 2   | Organizational | [link](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-Notes-%232-(10.03.2023))         |
-| Uploading requirements in the project description to GitHub  | Requirement| [link](https://github.com/bounswe/bounswe2023group7/issues/23)|  
-| Prepared some questions about requirements  | Requirement| [link](https://github.com/bounswe/bounswe2023group7/wiki/Questions-For-Requirements)|  
+| Task                 | Subject        |  Duration | Result| Related Issue|
+| ------------------   | -------------- | -------  |-------| --------|
+| Attended customer meeting 1   | Organizational |30 minutes| [link](https://github.com/bounswe/bounswe2023group7/wiki/Customer-Meeting-%231-(09.03.2023))|
+| Attended meeting 2   | Organizational |40 minutes| [link](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-Notes-%232-(10.03.2023))         |
+| Uploading requirements in the project description to GitHub  | Requirement |1 hour 30 minutes| [link](https://github.com/bounswe/bounswe2023group7/wiki/Base-Requirements)| [#23](https://github.com/bounswe/bounswe2023group7/issues/23)|  
+| Prepared some questions about requirements  | Requirement|30 minutes| [link](https://github.com/bounswe/bounswe2023group7/wiki/Questions-For-Requirements)|
 </details>
 
 <details><summary>Week 3</summary>
 
 <!---Note the *double enter* or else Markdown won't work--->
-| Task                 | Subject        | Result   |
-| ------------------   | -------------- | -------  |
-| Attended meeting 3   | Organizational | [link](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%233-(17.03.2023))         |
-| Taking notes at the meeting and uploading them to the wiki  |Documentation| [link](https://github.com/bounswe/bounswe2023group7/issues/35)|  
-| Collect and categorizing non-functional requirements  | Requirement| [link](https://github.com/bounswe/bounswe2023group7/issues/36)| 
-| Posting questions about requirements  | Requirement| [link](https://github.com/bounswe/bounswe2023group7/issues/30)| 
+| Task                 | Subject        | Duration | Result| Related Issue|
+| ------------------   | -------------- | -------  | -------| --------|
+| Attended meeting 3   | Organizational |1 hour 10 minutes| [link](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%233-(17.03.2023))         |
+| Taking notes at the meeting and uploading them to the wiki  |Documentation|45 minutes| [link](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%233-(17.03.2023))|[#35](https://github.com/bounswe/bounswe2023group7/issues/35)|  
+| Collect and categorizing non-functional requirements  | Requirement|1 hour|[link](https://github.com/bounswe/bounswe2023group7/wiki/Requirements-(Draft))| [#36](https://github.com/bounswe/bounswe2023group7/issues/36)| 
+| Categorizing posting questions about requirements  | Requirement| 1 hour|[link](https://github.com/bounswe/bounswe2023group7/wiki/Questions-For-Requirements) |[#30](https://github.com/bounswe/bounswe2023group7/issues/30)| 
+</details>
+
+<details><summary>Week 4</summary>
+
+<!---Note the *double enter* or else Markdown won't work--->
+| Task                 | Subject        | Duration | Result| Related Issue|
+| ------------------   | -------------- | -------  | -------| --------|
+| Attended meeting 4   | Organizational |1 hour 30 minutes| [link](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%234-(22.03.2023))         | 
+| Revision of requirements with Elif and Yunus Emre  | Requirement|3 hours|[link](https://github.com/bounswe/bounswe2023group7/wiki/Requirements)| [#45](https://github.com/bounswe/bounswe2023group7/issues/45) [#46](https://github.com/bounswe/bounswe2023group7/issues/46) [#48](https://github.com/bounswe/bounswe2023group7/issues/48) | 
+| Categorizing posting questions about requirements  | Requirement| 1 hour|[link](https://github.com/bounswe/bounswe2023group7/wiki/Questions-For-Requirements) |[#30](https://github.com/bounswe/bounswe2023group7/issues/30)| 
+</details>
+
+
+<details><summary>Week 5</summary>
+
+<!---Note the *double enter* or else Markdown won't work--->
+| Task                 | Subject        | Duration | Result| Related Issue|
+| ------------------   | -------------- | -------  | -------| --------|
+| Attended meeting 5 | Organizational | 1 hour 30 minutes | [link](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%235-(30.03.2023))| |
+| Use Case Diagram- Manage forum   | Design | 2 hours  | |  [#66](https://github.com/bounswe/bounswe2023group7/issues/66)|
+| Class Diagram- Post   | Design | 1 hour  | | [#67](https://github.com/bounswe/bounswe2023group7/issues/67)|
+| Class Diagram- Tag   | Design | 15 minutes  | | [#68](https://github.com/bounswe/bounswe2023group7/issues/68)|
+
+
 </details>
