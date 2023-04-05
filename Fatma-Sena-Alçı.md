@@ -57,7 +57,7 @@ I love to watch films, play games and travel. Also, I love to go to the gym.
 | Attended meeting 1   | Organizational |1 hour 15 minutes| [link](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%231-(05.03.2023))|
 | Created Personal Page   | Documentation|1 hour| [link](https://github.com/bounswe/bounswe2023group7/wiki/Fatma-Sena-Alçı)| [#1](https://github.com/bounswe/bounswe2023group7/issues/1)|
 | Done research about a good Github Repository   | Research|1 hour 30 minutes| [link](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Fatma-Sena-Alçı))  | [#12](https://github.com/bounswe/bounswe2023group7/issues/12) |
-| Design readme page | Design |30 minutes| [link](https://github.com/bounswe/bounswe2023group7/issues/14)| [#14](https://github.com/bounswe/bounswe2023group7/issues/14)|
+| Design readme page | Design |30 minutes| [link](https://github.com/bounswe/bounswe2023group7)| [#14](https://github.com/bounswe/bounswe2023group7/issues/14)|
 
 </details>
 
@@ -89,8 +89,7 @@ I love to watch films, play games and travel. Also, I love to go to the gym.
 | Task                 | Subject        | Duration | Result| Related Issue|
 | ------------------   | -------------- | -------  | -------| --------|
 | Attended meeting 4   | Organizational |1 hour 30 minutes| [link](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%234-(22.03.2023))         | 
-| Revision of requirements with Elif and Yunus Emre  | Requirement|3 hours|[link](https://github.com/bounswe/bounswe2023group7/wiki/Requirements)| [#45](https://github.com/bounswe/bounswe2023group7/issues/45) [#46](https://github.com/bounswe/bounswe2023group7/issues/46) [#48](https://github.com/bounswe/bounswe2023group7/issues/48) | 
-| Categorizing posting questions about requirements  | Requirement| 1 hour|[link](https://github.com/bounswe/bounswe2023group7/wiki/Questions-For-Requirements) |[#30](https://github.com/bounswe/bounswe2023group7/issues/30)| 
+| Revision of requirements with Elif and Yunus Emre  | Requirement|3 hours|[link](https://github.com/bounswe/bounswe2023group7/wiki/Requirements)| [#45](https://github.com/bounswe/bounswe2023group7/issues/45) [#46](https://github.com/bounswe/bounswe2023group7/issues/46) [#48](https://github.com/bounswe/bounswe2023group7/issues/48) |  
 </details>
 
 
