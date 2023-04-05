@@ -56,7 +56,7 @@ I love to watch films, play games and travel. Also, I love to go to the gym.
 | ------------------   | -------------- | -------  |-------| --------|
 | Attended meeting 1   | Organizational |1 hour 15 minutes| [link](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%231-(05.03.2023))|
 | Created Personal Page   | Documentation|1 hour| [link](https://github.com/bounswe/bounswe2023group7/wiki/Fatma-Sena-Alçı)| [#1](https://github.com/bounswe/bounswe2023group7/issues/1)|
-| Done research about a good Github Repository   | Research|1 hour| [link](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Fatma-Sena-Alçı))  | [#12](https://github.com/bounswe/bounswe2023group7/issues/12) |
+| Done research about a good Github Repository   | Research|1 hour 30 minutes| [link](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Fatma-Sena-Alçı))  | [#12](https://github.com/bounswe/bounswe2023group7/issues/12) |
 | Design readme page | Design |30 minutes| [link](https://github.com/bounswe/bounswe2023group7/issues/14)| [#14](https://github.com/bounswe/bounswe2023group7/issues/14)|
 
 </details>
