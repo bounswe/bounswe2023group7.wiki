@@ -292,10 +292,10 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 * 1.1.7.10. Group administrators shall be able to leave the group administrator role if there is another group administrator.
 * 1.1.7.11. Users shall be able to display the members of the group.
 * 1.1.7.12. Users shall be able to filter the groups according to games, tags, and names.
-* 1.1.7.13. Users shall be able to sort the groups according to selected criteria.
+* 1.1.7.13. Users shall be able to sort the groups by number of users, number of empty slots ascending or descending.
 * 1.1.7.14. Users shall be able to participate in the group unless it is full.
 * 1.1.7.15. Users shall be able to leave the group.
-* 1.1.7.16. Users shall be able to chat with other group members.
+* 1.1.7.16. Users should be able to chat with other group members.
 
 </details>
 
