@@ -55,7 +55,7 @@
 |    Requirement check & revision    |     everyone     |     08.04.2023     |   |
 |    Checking and revising the individual work done so far    |     everyone     |     08.04.2023     |   |
 |    Requirement sentence structure check & sort criterias    |     Yunus Emre Altuğ     |      08.04.2023     |   |
-|    Requirements table of contents, revision history, introduction    |     Güney Yüksel     |      08.04.20230     |   |
+|    Requirements table of contents, revision history, introduction    |     Güney Yüksel     |      08.04.2023     |   |
 |    Android mock-up completion    |     Tuluyhan Sözen     |     09.04.2023     |   |
 |    Mock-up revision & check    |     Muhammet Tayyip Kamiloğlu, Elif Kızılkaya, Ömer Şafak Bebek     |      08.04.2023     |   |
 |    Organize manage forum use case diagram    |     Fatma Sena Alçı     |      08.04.2023     |   |
