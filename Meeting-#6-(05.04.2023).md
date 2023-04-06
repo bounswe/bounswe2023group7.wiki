@@ -67,7 +67,7 @@
 |    Register & Sequence diagrams    |     Elif Kızılkaya     |      08.04.2023     |   |
 |    Create post & review sequence diagrams    |     Ömer Şafak Bebek     |      08.04.2023     |   |
 |    Search sequence diagram    |     Hakan Karakuş     |      08.04.2023     |   |
-|    Create evet sequence diagram    |     Yunus Emre Altuğ     |      08.04.2023     |   |
+|    Create event sequence diagram    |     Yunus Emre Altuğ     |      08.04.2023     |   |
 |    Create Group sequence diagram    |     Furkan Ülke     |      08.04.2023     |   |
 |    Admin sequence diagrams    |     Muhammet Tayyip Kamiloğlu     |      08.04.2023     |   |
 |    Edit Profile Page sequence diagram    |     Elif Kızılkaya     |     08.04.2023     |   |
