@@ -114,8 +114,6 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 
 * 1.1.2.5.1. Users should be able to share their game achievements on their profiles.
 * 1.1.2.5.2. Users should be able to get and share badges on their profiles for experiences in the platform.
-* 1.1.2.5.3. Users should be able to share their speedrunning successes on their profiles.
-
 </details>
 
 
@@ -306,7 +304,7 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 
 <details><summary>1.2.1.  Forum/Review </summary><blockquote>
 
-Users shall be able to view the average rating of the game and his/her own rating.
+
 
 * 1.2.1.1. System shall have a forum.
 * 1.2.1.2. System shall have a Reviews page.
@@ -317,8 +315,9 @@ Users shall be able to view the average rating of the game and his/her own ratin
 * 1.2.1.7. Owner of the content’s name should direct to that user’s profile page.
 * 1.2.1.8. System shall display the number of followers of the game profile.
 * 1.2.1.9. System shall display the tags on the game profile.
-* 1.2.1.10 System shall display the reviews about the game on the game profile.
-* 1.2.1.11 System should display the events of the game on the game profile.
+* 1.2.1.10. System shall display the reviews about the game on the game profile.
+* 1.2.1.11. System should display the events of the game on the game profile.
+* 1.2.1.12. System shall display the average rating of the game and users' own rating to each user.
 
 
 </blockquote></details>
@@ -358,7 +357,7 @@ Users shall be able to view the average rating of the game and his/her own ratin
 
 <details><summary>1.2.5.Recommendations </summary><blockquote>
 
-*  1.2.5.1. System shall recommend the posts or events according to the user's preferences.
+* 1.2.5.1. System shall recommend the posts or events according to the user's preferences.
 * 1.2.5.2. System shall recommend other users according to the user's preferences.
 * 1.2.5.3. System shall recommend games for users.
 
@@ -445,29 +444,28 @@ Users shall be able to view the average rating of the game and his/her own ratin
 * 5. **E-sports Player:** Tag for a spesific users who have been a member of a professional e-sports team. 
 * 6. **Post:** A forum content of a user to start a discussion about something. 
 * 7. **Experience:** Contribution of and membership duration of a user on the platform.
-* 8. **Speedrunning:** A play-through of a computer or video game in which the whole game or a select part of it, such as a single level, is played with the intent of completing it as quickly as possible, optionally with certain prerequisites. 
-* 9. **Last Activity:** An information which shows a user is online or when logged out lastly if the user is offline. 
-* 10. **Event:** A planned meeting of users to do something together. 
-* 11. **Forum Comment:** A reply of user to a post or another comment to the post 
-* 12. **Review:** A criticism of a user about a game on a game page. 
-* 13. **Reputation points:** An indicator for a user, which demonstrates how the user gets feedback about their contribution from the other users on the platform. 
-* 14. **Thread:** A discussion contains both a post and comments on the post. 
-* 15. **Like:** A user facility for supporting and showing interest on content of another user to enable content to be seen by more users. 
-* 16. **Dislike:** A user facility for not supporting and showing disinterest on content of another user to disable content from being seen by more users.
-* 17. **Subforum:** A part of a forum, which consists of various threads on same topic. 
-* 18. **Cite:** To refer an another entry on forum. 
-* 19. **Advertisement:** A notice or announcement in a public medium promoting a game. 
-* 20. **Promoting Games:** Advertisement of a game, which includes features of the game, launching date and more information developer wants to share, by its developer. 
-* 21. **Gamer:** A user type for spesific users who like playing games. 
-* 22. **Launching date:** When the game published officially for everyone. 
-* 23. **Demo Version:** The version of a game which has less and more limited content than the official game. 
-* 24. **Online Event:** A planned meeting of users to do something together online. 
-* 25. **Offline Event:** A planned meeting of users to do something together face to face. 
-* 26. **Organizer:** A creator of an event. 
-* 27. **Upvote:** A user facility for supporting and showing interest on content of another user to enable content to be seen by more users. 
-* 28. **Downvote:** A user facility for not supporting and showing disinterest on content of another user to disable content from being seen by more users.
-* 29. **Group Administrator:** Someone who has more authority than the other group members. The default group administrator of a group is who constitutes the group. 
-* 30. **Entry:** A text of a user to reach everyone who uses the platform. Each review, post, comment is an entry. 
+* 8. **Last Activity:** An information which shows a user is online or when logged out lastly if the user is offline. 
+* 9. **Event:** A planned meeting of users to do something together. 
+* 10. **Forum Comment:** A reply of user to a post or another comment to the post 
+* 11. **Review:** A criticism of a user about a game on a game page. 
+* 12. **Reputation points:** An indicator for a user, which demonstrates how the user gets feedback about their contribution from the other users on the platform. 
+* 13. **Thread:** A discussion contains both a post and comments on the post. 
+* 14. **Like:** A user facility for supporting and showing interest on content of another user to enable content to be seen by more users. 
+* 15. **Dislike:** A user facility for not supporting and showing disinterest on content of another user to disable content from being seen by more users.
+* 16. **Subforum:** A part of a forum, which consists of various threads on same topic. 
+* 17. **Cite:** To refer an another entry on forum. 
+* 18. **Advertisement:** A notice or announcement in a public medium promoting a game. 
+* 19. **Promoting Games:** Advertisement of a game, which includes features of the game, launching date and more information developer wants to share, by its developer. 
+* 20. **Gamer:** A user type for spesific users who like playing games. 
+* 21. **Launching date:** When the game published officially for everyone. 
+* 22. **Demo Version:** The version of a game which has less and more limited content than the official game. 
+* 23. **Online Event:** A planned meeting of users to do something together online. 
+* 24. **Offline Event:** A planned meeting of users to do something together face to face. 
+* 25. **Organizer:** A creator of an event. 
+* 26. **Upvote:** A user facility for supporting and showing interest on content of another user to enable content to be seen by more users. 
+* 27. **Downvote:** A user facility for not supporting and showing disinterest on content of another user to disable content from being seen by more users.
+* 28. **Group Administrator:** Someone who has more authority than the other group members. The default group administrator of a group is who constitutes the group. 
+* 29. **Entry:** A text of a user to reach everyone who uses the platform. Each review, post, comment is an entry. 
 
 
 
