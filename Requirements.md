@@ -258,7 +258,7 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 * 1.1.4.18. Users shall be able to upvote or downvote the comments of the event. 
 * 1.1.4.19. Users shall be able to semantically search events.
 * 1.1.4.20. Users shall be able to filter events by date, location, tag and meeting types which are online and offline.
-* 1.1.4.21. Users shall be able to sort events by date, number of attendee limit and number of comments.
+* 1.1.4.21. Users shall be able to sort events alphabetically, by date, number of attendee limit, number of comments ascending or descending.
 
 </blockquote></details>
 
@@ -292,7 +292,7 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 * 1.1.6.10. Group administrators shall be able to leave the group administrator role if there is another group administrator.
 * 1.1.6.11. Users shall be able to display the members of the group.
 * 1.1.6.12. Users shall be able to filter the groups according to games, tags, and names.
-* 1.1.6.13. Users shall be able to sort the groups by number of users, number of empty slots ascending or descending.
+* 1.1.6.13. Users shall be able to sort the groups alphabetically, by number of users, number of empty slots ascending or descending.
 * 1.1.6.14. Users shall be able to participate in the group unless it is full.
 * 1.1.6.15. Users shall be able to leave the group.
 * 1.1.6.16. Users should be able to chat with other group members.
