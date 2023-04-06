@@ -264,7 +264,7 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 
 
 
-<details><summary>1.1.6.  Administration</summary><blockquote>
+<details><summary>1.1.5.  Administration</summary><blockquote>
 
 * 1.1.5.1. Admins shall be able to ban the users from posting, commenting, and messaging due to illegal behavior.
 * 1.1.5.2. Admins shall be able to unban the banned users.
@@ -278,7 +278,7 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 </blockquote>
 
 
-<details><summary>1.1.7.  Group</summary><blockquote>
+<details><summary>1.1.6.  Group</summary><blockquote>
 
 * 1.1.6.1. Users shall be able to create a group.
 * 1.1.6.2. Group administrators shall be able to add a title for the group.
