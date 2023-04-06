@@ -201,6 +201,9 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 * 1.1.3.2.2.7. Users shall be able to delete their reviews.
 * 1.1.3.2.2.8. Users shall be able to follow the Game page.
 
+
+</details>
+
 <details><summary>1.1.3.2.3. Upcoming Titles</summary><blockquote>
 
 * 1.1.3.2.3.1. Developers shall be able to use the platform to promote their upcoming titles to other users.
@@ -216,9 +219,6 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 * 1.1.3.2.3.9. Users shall be able to edit their comments.
 
 </blockquote></details>
-
-</details>
-
 
 * 1.1.3.2.4. Users shall be able to see the content of the platform features that are forum, events, reviews, upcoming titles, communities, recommendations.
 
