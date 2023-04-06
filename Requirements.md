@@ -145,8 +145,7 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 <details><summary>1.1.2.9. Games</summary>
 
 * 1.1.2.9.1. Users shall be able to display their reviews of the games.
-* 1.1.2.9.2. Users shall be able to display game profiles which they created. 
-* 1.1.2.9.3. Developers shall be able to display their upcoming titles on their profile page.
+* 1.1.2.9.2. Developers shall be able to display their upcoming titles on their profile page.
 
 
 </details>
@@ -163,14 +162,12 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 
 * 1.1.3.1.1. Users shall be able to message the other users.
 * 1.1.3.1.2. Users shall be able to inhibit message receiving.
-* 1.1.3.1.3. Users should be able to delete messages which they sent.
-* 1.1.3.1.4. Users shall be able to view the other user’s profiles.
-* 1.1.3.1.5. Users should be able to give reputation points to the other users.
-* 1.1.3.1.6. Users should be able to follow the other users.
-* 1.1.3.1.7. Users should be able to unfollow the other users.
-* 1.1.3.1.8. Users shall be able to report the other users.
-* 1.1.3.1.9. Users shall be able to block some users not to receive message from them.
-* 1.1.3.1.10. Users shall be able to unblock some users which they blocked to receive messages from them.
+* 1.1.3.1.3. Users shall be able to view the other user’s profiles.
+* 1.1.3.1.4. Users should be able to give reputation points to the other users.
+* 1.1.3.1.5. Users should be able to follow the other users.
+* 1.1.3.1.6. Users should be able to unfollow the other users.
+* 1.1.3.1.7. Users shall be able to block some users not to receive message from them.
+* 1.1.3.1.8. Users shall be able to unblock some users which they blocked to receive messages from them.
 
 
 </details>
@@ -181,40 +178,46 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 <blockquote>
 <details><summary>1.1.3.2.1. Forum </summary>
 
-* 1.1.3.2.1.1 Guests shall be able to visit each page of the forum.
-* 1.1.3.2.1.2 Guests shall be able to search features like users on forum.
-* 1.1.3.2.1.3 Guests shall not be able to add anything to the platform.
-* 1.1.3.2.1.4 Users shall be able to visit and comment on each page of the forum.
-* 1.1.3.2.1.5 Users shall be able to open a thread.
-* 1.1.3.2.1.6. Users shall be able to cite and comment to post.
-* 1.1.3.2.1.7. Users shall be able to mention other users in the forum.
-* 1.1.3.2.1.8. Users shall be able to like or dislike posts and comments.
-* 1.1.3.2.1.9. Users shall be able to cite and comment on the other comments.
-* 1.1.3.2.1.10. Users shall be able to edit their comments and first posts.
-* 1.1.3.2.1.11. Users shall be able to delete their comment on the post.
-* 1.1.3.2.1.12. The post owner shall be able to edit the thread header.
-* 1.1.3.2.1.13. The post owner shall be able to tag the header.
-* 1.1.3.2.1.14. Users should be able to screen image links.
-* 1.1.3.2.1.15. Users shall be able to subscribe to some threads.
-* 1.1.3.2.1.16. Users shall be able to subscribe to subforums to reach other users who play the same game.
+* 1.1.3.2.1.1. Guests shall be able to visit forum.
+* 1.1.3.2.1.2. Guests shall not be able to add anything to the platform.
+* 1.1.3.2.1.3. Users shall be able to visit and comment on the forum.
+* 1.1.3.2.1.4. Users shall be able to open a thread.
+* 1.1.3.2.1.5. Users shall be able to cite and comment to post.
+* 1.1.3.2.1.6. Users shall be able to mention other users in the forum.
+* 1.1.3.2.1.7. Users shall be able to like or dislike posts and comments.
+* 1.1.3.2.1.8. Users shall be able to cite and comment on the other comments.
+* 1.1.3.2.1.9. Users shall be able to edit their comments and posts.
+* 1.1.3.2.1.10. Users shall be able to delete their comment on the post.
+* 1.1.3.2.1.11. The post owner shall be able to edit the thread header.
+* 1.1.3.2.1.12. The post owner shall be able to tag the header.
+* 1.1.3.2.1.13. Users should be able to screen image links.
 
 </details>
 <details><summary>1.1.3.2.2. Game Page & Reviews </summary>
 
-* 1.1.3.2.2.1. Users shall be able to create game posts if admins approve them.
+* 1.1.3.2.2.1. Users and guests shall be able to view game profiles and reviews.
 * 1.1.3.2.2.2. Users shall be able to rate a game out of 5.
 * 1.1.3.2.2.3. Users shall be able to write reviews for the game.
 * 1.1.3.2.2.4. Users shall be able to edit their reviews.
 * 1.1.3.2.2.5. Users shall be able to like or dislike the other reviews.
 * 1.1.3.2.2.6. Users shall be able to share their rating on their reviews. 
 * 1.1.3.2.2.7. Users shall be able to delete their reviews.
-* 1.1.3.2.2.8. Users shall be able to display the average rating of the game and his/her own rating.
-* 1.1.3.2.2.9. Users shall be able to display the number of followers of the game.
-* 1.1.3.2.2.10. Users shall be able to follow the Game page.
-* 1.1.3.2.2.11. Users shall be able to display the tags of the game.
-* 1.1.3.2.2.12. Users shall be able to display the entries about the game.
-* 1.1.3.2.2.13. Users shall be able to display the events of the game.
+* 1.1.3.2.2.8. Users shall be able to follow the Game page.
 
+<details><summary>1.1.3.2.3. Upcoming Titles</summary><blockquote>
+
+* 1.1.4.1. Developers shall be able to use the platform to promote their upcoming titles to other users.
+* 1.1.4.2. Developers shall be able to share their new developments for the game.
+* 1.1.4.3. Developers shall be able to share the launching date.
+* 1.1.4.4. Developers shall be able to share a demo version of the game.
+* 1.1.4.5. Developers shall be able to edit their posts.
+* 1.1.4.6. Developers shall be able to tag their promotion posts.
+* 1.1.4.7. Users and guests shall be able to view upcoming titles.
+* 1.1.4.7.
+* 1.1.4.7.
+
+
+</blockquote></details>
 
 </details>
 
@@ -233,15 +236,7 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 
 
 
-<details><summary>1.1.4. Upcoming Titles</summary><blockquote>
 
-* 1.1.4.1. Developers shall be able to use the platform to promote their upcoming titles to other users.
-* 1.1.4.2. Developers shall be able to share their new developments for the game.
-* 1.1.4.3. Developers shall be able to share the launching date.
-* 1.1.4.4. Developers shall be able to share a demo version of the game.
-
-
-</blockquote></details>
 
 <details><summary>1.1.5. Events </summary><blockquote>
 
@@ -311,7 +306,12 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 
 <details><summary>1.2.1.  Forum/Review </summary><blockquote>
 
+Users shall be able to view the average rating of the game and his/her own rating.
 
+* 1.1.3.2.2.9. Users shall be able to display the number of followers of the game.
+* 1.1.3.2.2.11. Users shall be able to display the tags of the game.
+* 1.1.3.2.2.12. Users shall be able to display the entries about the game.
+* 1.1.3.2.2.13. Users shall be able to display the events of the game.
 * 1.2.1.1. System shall have a forum.
 * 1.2.1.2. System shall have a Reviews page.
 * 1.2.1.3. The forum shall consist of subforums which are involved with game types or directly games.
