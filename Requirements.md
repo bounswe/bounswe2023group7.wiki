@@ -203,24 +203,24 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 
 <details><summary>1.1.3.2.3. Upcoming Titles</summary><blockquote>
 
-* 1.1.4.1. Developers shall be able to use the platform to promote their upcoming titles to other users.
-* 1.1.4.2. Developers shall be able to share their new developments for the game.
-* 1.1.4.3. Developers shall be able to share the launching date.
-* 1.1.4.4. Developers shall be able to share a demo version of the game.
-* 1.1.4.5. Developers shall be able to edit their posts.
-* 1.1.4.6. Developers shall be able to tag their promotion posts.
-* 1.1.4.7. Users and guests shall be able to view upcoming titles.
-* 1.1.4.8. Users shall be able to comment on the upcomimg titles.
-* 1.1.4.9. Users shall be able to like or dislike title post and comments.
-* 1.1.4.9. Users shall be able to cite and comment on the other comments.
-* 1.1.4.9. Users shall be able to edit their comments.
+* 1.1.3.2.3.1. Developers shall be able to use the platform to promote their upcoming titles to other users.
+* 1.1.3.2.3.2. Developers shall be able to share their new developments for the game.
+* 1.1.3.2.3.3. Developers shall be able to share the launching date.
+* 1.1.3.2.3.4. Developers shall be able to share a demo version of the game.
+* 1.1.3.2.3.5. Developers shall be able to edit their posts.
+* 1.1.3.2.3.6. Developers shall be able to tag their promotion posts.
+* 1.1.3.2.3.7. Users and guests shall be able to view upcoming titles.
+* 1.1.3.2.3.8. Users shall be able to comment on the upcomimg titles.
+* 1.1.3.2.3.9. Users shall be able to like or dislike title post and comments.
+* 1.1.3.2.3.9. Users shall be able to cite and comment on the other comments.
+* 1.1.3.2.3.9. Users shall be able to edit their comments.
 
 </blockquote></details>
 
 </details>
 
 
-* 1.1.3.2.3. Users shall be able to see the content of the platform features that are forum, events, reviews, upcoming titles, communities, recommendations.
+* 1.1.3.2.4. Users shall be able to see the content of the platform features that are forum, events, reviews, upcoming titles, communities, recommendations.
 
 
 
@@ -236,29 +236,29 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 
 
 
-<details><summary>1.1.5. Events </summary><blockquote>
+<details><summary>1.1.4. Events </summary><blockquote>
 
-* 1.1.5.1. Users shall be able to view events.
-* 1.1.5.2. Users shall be able to create online or offline events.
-* 1.1.5.3. Organizers shall be able to have a title, which has less characters than 50 characters, for their events.
-* 1.1.5.4. Organizers shall be able to write a description of their events. 
-* 1.1.5.5. Organizers shall be able to edit their description of their events.
-* 1.1.5.6. Organizers shall be able to determine a date for an event.
-* 1.1.5.7. Organizers shall be able to edit the date for the event they organized.
-* 1.1.5.8. Organizers shall be able to cancel an event.
-* 1.1.5.9. Organizers shall be able to determine a place for an offline event via geotagging.
-* 1.1.5.10. Organizers shall be able to determine a communication channel for the offline event.
-* 1.1.5.11. Organizers shall be able to determine an attendee limit.
-* 1.1.5.12. Users shall be able to join an event if the limit is not passed.
-* 1.1.5.13. Users shall be able to leave an event that they joined.
-* 1.1.5.14. Organizers shall be able to exclude users from the event.
-* 1.1.5.15. Organizers shall be able to tag events with either discussion or gaming, and game name.
-* 1.1.5.16. Users shall be able to comment on events.
-* 1.1.5.17. Users shall be able to comment on others’ comments.
-* 1.1.5.18. Users shall be able to upvote or downvote the comments of the event. 
-* 1.1.5.19. Users shall be able to semantically search events.
-* 1.1.5.20. Users shall be able to filter events by date, location, tag and meeting types which are online and offline.
-* 1.1.5.21. Users shall be able to sort events by date, number of attendee limit and number of comments.
+* 1.1.4.1. Users shall be able to view events.
+* 1.1.4.2. Users shall be able to create online or offline events.
+* 1.1.4.3. Organizers shall be able to have a title, which has less characters than 50 characters, for their events.
+* 1.1.4.4. Organizers shall be able to write a description of their events. 
+* 1.1.4.5. Organizers shall be able to edit their description of their events.
+* 1.1.4.6. Organizers shall be able to determine a date for an event.
+* 1.1.4.7. Organizers shall be able to edit the date for the event they organized.
+* 1.1.4.8. Organizers shall be able to cancel an event.
+* 1.1.4.9. Organizers shall be able to determine a place for an offline event via geotagging.
+* 1.1.4.10. Organizers shall be able to determine a communication channel for the offline event.
+* 1.1.4.11. Organizers shall be able to determine an attendee limit.
+* 1.1.4.12. Users shall be able to join an event if the limit is not passed.
+* 1.1.4.13. Users shall be able to leave an event that they joined.
+* 1.1.4.14. Organizers shall be able to exclude users from the event.
+* 1.1.4.15. Organizers shall be able to tag events with either discussion or gaming, and game name.
+* 1.1.4.16. Users shall be able to comment on events.
+* 1.1.4.17. Users shall be able to comment on others’ comments.
+* 1.1.4.18. Users shall be able to upvote or downvote the comments of the event. 
+* 1.1.4.19. Users shall be able to semantically search events.
+* 1.1.4.20. Users shall be able to filter events by date, location, tag and meeting types which are online and offline.
+* 1.1.4.21. Users shall be able to sort events by date, number of attendee limit and number of comments.
 
 </blockquote></details>
 
@@ -266,12 +266,12 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 
 <details><summary>1.1.6.  Administration</summary><blockquote>
 
-* 1.1.6.1. Admins shall be able to ban the users from posting, commenting, and messaging due to illegal behavior.
-* 1.1.6.2. Admins shall be able to unban the banned users.
-* 1.1.6.3. Admins shall be able to delete a user account due to illegal behavior.
-* 1.1.6.4. Admins shall be able to delete a thread and a post.
-* 1.1.6.5. Admins shall be able to lock or unlock a thread if the problem is resolved.
-* 1.1.6.6. Admins shall be able to control the content before it becomes visible to users.
+* 1.1.5.1. Admins shall be able to ban the users from posting, commenting, and messaging due to illegal behavior.
+* 1.1.5.2. Admins shall be able to unban the banned users.
+* 1.1.5.3. Admins shall be able to delete a user account due to illegal behavior.
+* 1.1.5.4. Admins shall be able to delete a thread and a post.
+* 1.1.5.5. Admins shall be able to lock or unlock a thread if the problem is resolved.
+* 1.1.5.6. Admins shall be able to control the content before it becomes visible to users.
 
 </details>
 
@@ -280,22 +280,22 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 
 <details><summary>1.1.7.  Group</summary><blockquote>
 
-* 1.1.7.1. Users shall be able to create a group.
-* 1.1.7.2. Group administrators shall be able to add a title for the group.
-* 1.1.7.3. Group administrators shall be able to specify the number of members of the group.
-* 1.1.7.4. Group administrators shall be able to add description to their groups.
-* 1.1.7.5. Group administrators shall be able to add tags to the group.
-* 1.1.7.6. Group administrators shall be able to specify the game name on their groups.
-* 1.1.7.7. Group administrators shall be able to discard a group member.
-* 1.1.7.8. Group administrators shall be able to add members to their groups.
-* 1.1.7.9. Group administrators shall be able to make other members group administrators.
-* 1.1.7.10. Group administrators shall be able to leave the group administrator role if there is another group administrator.
-* 1.1.7.11. Users shall be able to display the members of the group.
-* 1.1.7.12. Users shall be able to filter the groups according to games, tags, and names.
-* 1.1.7.13. Users shall be able to sort the groups by number of users, number of empty slots ascending or descending.
-* 1.1.7.14. Users shall be able to participate in the group unless it is full.
-* 1.1.7.15. Users shall be able to leave the group.
-* 1.1.7.16. Users should be able to chat with other group members.
+* 1.1.6.1. Users shall be able to create a group.
+* 1.1.6.2. Group administrators shall be able to add a title for the group.
+* 1.1.6.3. Group administrators shall be able to specify the number of members of the group.
+* 1.1.6.4. Group administrators shall be able to add description to their groups.
+* 1.1.6.5. Group administrators shall be able to add tags to the group.
+* 1.1.6.6. Group administrators shall be able to specify the game name on their groups.
+* 1.1.6.7. Group administrators shall be able to discard a group member.
+* 1.1.6.8. Group administrators shall be able to add members to their groups.
+* 1.1.6.9. Group administrators shall be able to make other members group administrators.
+* 1.1.6.10. Group administrators shall be able to leave the group administrator role if there is another group administrator.
+* 1.1.6.11. Users shall be able to display the members of the group.
+* 1.1.6.12. Users shall be able to filter the groups according to games, tags, and names.
+* 1.1.6.13. Users shall be able to sort the groups by number of users, number of empty slots ascending or descending.
+* 1.1.6.14. Users shall be able to participate in the group unless it is full.
+* 1.1.6.15. Users shall be able to leave the group.
+* 1.1.6.16. Users should be able to chat with other group members.
 
 </details>
 
