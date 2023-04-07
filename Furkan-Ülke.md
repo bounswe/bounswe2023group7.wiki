@@ -103,7 +103,11 @@ I am interested in every subdomain of history. Also, getting lost in the Tolkien
 <!---Note the *double enter* or else Markdown won't work--->
 | Task                 | Subject        | Result   |  Issues  |  Duration  |
 | ------------------   | -------------- | -------  |  ------  |  --------  |
-| Attended Meeting 6   | Organizational | -------  |  ------  |  --------  |
+| Attended Meeting 6   | Organizational | [Meeting #6](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%236-(05.04.2023)) |  | 105 minutes |
+| Creating Use Case Diagram for Annotation   | Diagrams | TBA  | [#82](https://github.com/bounswe/bounswe2023group7/issues/82) | 30 minutes |
+| Creating Group Sequence Diagrams | Diagrams | [See](https://github.com/bounswe/bounswe2023group7/wiki/Sequence-Diagrams)  | [#85](https://github.com/bounswe/bounswe2023group7/issues/85), [#86](https://github.com/bounswe/bounswe2023group7/issues/86) | 120 minutes |
+| Format Changing in Class Diagram | Diagrams | TBA | [#84](https://github.com/bounswe/bounswe2023group7/issues/84) | 10 minutes |
+| Use Case Diagram Revision | Diagrams | TBA | [#83](https://github.com/bounswe/bounswe2023group7/issues/83) | 20 minutes |
 
 
 </details>
