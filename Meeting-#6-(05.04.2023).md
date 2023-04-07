@@ -53,14 +53,14 @@
 |Action|Assignee|Deadline|Issue|
 | --- | --- | --- | --- |
 |    Requirement check & revision    |     everyone     |     08.04.2023     |   |
-|    Checking and revising the individual work done so far    |     everyone     |     08.04.2023     |   |
+|    Checking and revising the individual work done so far    |     everyone     |     08.04.2023     | [#83](https://github.com/bounswe/bounswe2023group7/issues/83)  |
 |    Requirement sentence structure check & sort criterias    |     Yunus Emre Altuğ     |      08.04.2023     |   |
 |    Requirements table of contents, revision history, introduction    |     Güney Yüksel     |      08.04.2023     |   |
 |    Android mock-up completion    |     Tuluyhan Sözen     |     09.04.2023     |   |
 |    Mock-up revision & check    |     Muhammet Tayyip Kamiloğlu, Elif Kızılkaya, Ömer Şafak Bebek     |      08.04.2023     |   |
 |    Organize manage forum use case diagram    |     Fatma Sena Alçı     |      08.04.2023     |   |
 |    Search use case diagram    |     Melih Gezer     |      08.04.2023     |   |
-|    Annotation use case diagram    |     Furkan Ülke     |      08.04.2023     |   |
+|    Annotation use case diagram    |     Furkan Ülke     |      08.04.2023     | [#82](https://github.com/bounswe/bounswe2023group7/issues/82)  |
 |    Review class diagram    |     Muhammet Tayyip Kamiloğlu     |      08.04.2023     |   |
 |    Comment class diagram    |     Yunus Emre Altuğ     |      08.04.2023     |   |
 |    Gamer, developer, e-sport player, promotion, activity, achievement, personalInfo, badge, and report classes organization    |     Elif Kızılkaya     |      08.04.2023     |   |
@@ -68,7 +68,7 @@
 |    Create post & review sequence diagrams    |     Ömer Şafak Bebek     |      08.04.2023     |   |
 |    Search sequence diagram    |     Hakan Karakuş     |      08.04.2023     |   |
 |    Create event sequence diagram    |     Yunus Emre Altuğ     |      08.04.2023     |   |
-|    Create Group sequence diagram    |     Furkan Ülke     |      08.04.2023     |   |
+|    Create Group sequence diagram    |     Furkan Ülke     |      08.04.2023     | [#85](https://github.com/bounswe/bounswe2023group7/issues/85), [#86](https://github.com/bounswe/bounswe2023group7/issues/86)  |
 |    Admin sequence diagrams    |     Muhammet Tayyip Kamiloğlu     |      08.04.2023     |   |
 |    Edit Profile Page sequence diagram    |     Elif Kızılkaya     |     08.04.2023     |   |
 |    Project Plan & RAM tool    |     Elif Kızılkaya     |      08.04.2023     |   |
