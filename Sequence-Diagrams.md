@@ -13,4 +13,13 @@
 
 </details>
 
+<details><summary>Search</summary>
+<br/>
+
+* Search - Hakan Karakuş
+
+![SequenceDiagram-Search](https://user-images.githubusercontent.com/68596831/230687645-f85a52d1-2885-46e5-a3b7-0973deba7192.png)
+
+</details>
+
 
