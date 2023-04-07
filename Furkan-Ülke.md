@@ -108,3 +108,43 @@ I am interested in every subdomain of history. Also, getting lost in the Tolkien
 
 </details>
 
+<details><summary>Week 7</summary>
+
+<!---Note the *double enter* or else Markdown won't work--->
+| Task                 | Subject        | Result   |  Issues  |  Duration  |
+| ------------------   | -------------- | -------  |  ------  |  --------  |
+| Attended Meeting 6   | Organizational | -------  |  ------  |  --------  |
+
+
+</details>
+
+<details><summary>Week 8</summary>
+
+<!---Note the *double enter* or else Markdown won't work--->
+| Task                 | Subject        | Result   |  Issues  |  Duration  |
+| ------------------   | -------------- | -------  |  ------  |  --------  |
+| Attended Meeting 6   | Organizational | -------  |  ------  |  --------  |
+
+
+</details>
+
+<details><summary>Week 9</summary>
+
+<!---Note the *double enter* or else Markdown won't work--->
+| Task                 | Subject        | Result   |  Issues  |  Duration  |
+| ------------------   | -------------- | -------  |  ------  |  --------  |
+| Attended Meeting 6   | Organizational | -------  |  ------  |  --------  |
+
+
+</details>
+
+<details><summary>Week 10</summary>
+
+<!---Note the *double enter* or else Markdown won't work--->
+| Task                 | Subject        | Result   |  Issues  |  Duration  |
+| ------------------   | -------------- | -------  |  ------  |  --------  |
+| Attended Meeting 6   | Organizational | -------  |  ------  |  --------  |
+
+
+</details>
+
