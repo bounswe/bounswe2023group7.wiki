@@ -2,7 +2,7 @@
 ##  👥 Who We Are <br/>
 Our group, which consists of 11 students who are students at the Computer Engineering department in Bogazici University, is working on a project for a platform that connects gamers. As a team, we are eager to contribute our combined expertise to the project and are devoted to producing a high-quality final result. Our objective is to build a platform that will let gamers connect and communicate with one another in a clean and fun way.. <br/>
 ## ℹ️ About the Project
-Briefly, this project is being developed to make gamers be able to socialize. More details can be found [here](https://github.com/bounswe/bounswe2023group7/files/10950664/Project_Description.pdf).
+Our gaming platform connects users, developers, and e-sports competitors for collaboration and socializing. It has a forum where players may discuss strategies and video game reviews, as well as tools for finding groups and organizing events. Our goal is to provide a user-friendly and alluring platform that caters to the gaming community's needs. More details can be found [here](https://github.com/bounswe/bounswe2023group7/files/10950664/Project_Description.pdf).
 ## 👤 Team Members
 - [*Elif Kızılkaya*](https://github.com/bounswe/bounswe2023group7/wiki/Elif-K%C4%B1z%C4%B1lkaya)
 - [*Fatma Sena Alçı*](https://github.com/bounswe/bounswe2023group7/wiki/Fatma-Sena-Al%C3%A7%C4%B1)
