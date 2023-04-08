@@ -1,3 +1,31 @@
+<details><summary>Authentication</summary>
+<br/>
+
+<details><summary>Register - Elif Kızılkaya </summary>
+
+![register](https://user-images.githubusercontent.com/69367633/230732537-39b3b089-be25-448c-b8d2-a1b131f8d8e9.jpeg)
+
+<br/>
+</details>
+
+<details><summary>Login - Elif Kızılkaya</summary>
+
+![login](https://user-images.githubusercontent.com/69367633/230732557-2ab0822e-e105-40f8-b13e-ae54d41901dc.jpeg)
+
+<br/>
+</details>
+
+</details>
+
+<details><summary>Profile Page</summary>
+<br/>
+
+* Edit Profile Page - Elif Kızılkaya
+![edit profile](https://user-images.githubusercontent.com/69367633/230732685-b1dfb034-26a2-4147-a7bc-9c2ab302f03e.jpeg)
+
+
+</details>
+
 <details><summary>Group</summary>
 <br/>
 
