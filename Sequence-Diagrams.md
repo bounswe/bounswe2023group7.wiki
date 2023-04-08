@@ -69,5 +69,17 @@
 
 
 </details>
+<details><summary>Review</summary>
+<br/>
+
+* Create Review - Ömer Şafak Bebek
+
+
+![Sequence diagram _ CreateReview](https://user-images.githubusercontent.com/75090441/230717667-2bf3d82f-5636-43b2-8d34-450d7e93ee41.png)
+
+<br/>
+
+
+</details>
 
 
