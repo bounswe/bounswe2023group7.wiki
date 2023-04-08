@@ -67,7 +67,12 @@
 
 <br/>
 
+* Comment on a Post - Ömer Şafak Bebek
 
+
+![Sequence diagram _ CommentPost](https://user-images.githubusercontent.com/75090441/230719585-7dd6f09d-5892-43e1-989e-1228f7aa56ec.png)
+
+<br/>
 </details>
 <details><summary>Review</summary>
 <br/>
@@ -82,7 +87,7 @@
 * Comment on a Review - Ömer Şafak Bebek
 
 
-![Sequence diagram _ CommentReview](https://user-images.githubusercontent.com/75090441/230719057-3e09034d-232b-4015-9dd5-ad24777a7cd8.png)
+![Sequence diagram _ CommentReview](https://user-images.githubusercontent.com/75090441/230719502-ae7af2a9-6c68-44dc-a218-86b190af1a3e.png)
 
 <br/>
 
