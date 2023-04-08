@@ -55,6 +55,46 @@ I am interested in backend development -espcially Java Spring and still learning
 | Task                 | Subject        | Result   |
 | ------------------   | -------------- | -------  |
 | Attended meeting 1   | Organizational |          |
+| Done research about flutter Github repo | Research | [Link](https://github.com/bounswe/bounswe2023group7/issues/6) |
+
+</details>
+<details><summary>Week 2</summary>
+
+<!---Note the *double enter* or else Markdown won't work--->
+| Task                 | Subject        | Result   |
+| ------------------   | -------------- | -------  |
+| Attended meeting 2   | Organizational |          |
+| Tracked personal and research pages | Documentation |      |
+
+</details>
+<details><summary>Week 3</summary>
+
+<!---Note the *double enter* or else Markdown won't work--->
+| Task                 | Subject        | Result   |
+| ------------------   | -------------- | -------  |
+| Attended meeting 3   | Organizational |          |
+| Edited Wiki Sidebar  | Design         | [Link](https://github.com/bounswe/bounswe2023group7/issues/22)|
+
+
+</details>
+<details><summary>Week 4</summary>
+
+<!---Note the *double enter* or else Markdown won't work--->
+| Task                 | Subject        | Result   |
+| ------------------   | -------------- | -------  |
+| Attended meeting 4   | Organizational |          |
+| Research about Geotagging | Research |           |
+
+
+</details>
+<details><summary>Week 5</summary>
+
+<!---Note the *double enter* or else Markdown won't work--->
+| Task                 | Subject        | Result   |
+| ------------------   | -------------- | -------  |
+| Attended meeting 5   | Organizational |          |
+| Took notes of the meeting 5 | Organizational |[Link](https://github.com/bounswe/bounswe2023group7/issues/59) |
+| Created use case diagram for admin | Design | [Link](https://github.com/bounswe/bounswe2023group7/issues/65) | 
 
 
 </details>
