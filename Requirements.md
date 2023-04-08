@@ -176,7 +176,7 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 <blockquote>
 <details><summary>1.1.3.2.1. Forum </summary>
 
-* 1.1.3.2.1.1. Guests and users shall be able to visit forum.
+* 1.1.3.2.1.1. Guests and users shall be able to visit the forum.
 * 1.1.3.2.1.2. Guests shall not be able to add anything to the platform.
 * 1.1.3.2.1.3. Users shall be able to open a thread.
 * 1.1.3.2.1.4. Users shall be able to cite and comment to post.
@@ -420,7 +420,7 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 <details><summary>2.4.  Compatibility </summary><blockquote>
 
 * 2.4.1 The mobile application of the platform shall run on Android 7.93.4 and above.
-* 2.4.2 The web site shall support at least one version of the following browsers: Edge, Safari, Chrome, Firefox, any browser based on Webkit / Chromium engines and Tor network.
+* 2.4.2 The web site shall support at least one of the following browsers: Edge, Safari, Chrome, Firefox, any browser based on Webkit / Chromium engines and Tor network.
 
 </details>
 
@@ -437,8 +437,8 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 <details><summary><h1> Appendix</h1></summary>
 <details><summary><h2> Glossary </h2></summary>
 
-* 1. **Guest:** Someone who has not registered or logged in to platform.
-* 2. **User:** Someone who has registered and logged in to platform.
+* 1. **Guest:** Someone who has not registered or logged in to the platform.
+* 2. **User:** Someone who has registered and logged in to the platform.
 * 3. **Certificated Account:** An account which confirms user's real identity.
 * 4. **Developer:** A user type for a spesific users who aims to publish and advertise their games on the platform. 
 * 5. **E-sports Player:** Tag for a spesific users who have been a member of a professional e-sports team. 
@@ -452,8 +452,8 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 * 13. **Thread:** A discussion contains both a post and comments on the post. 
 * 14. **Like:** A user facility for supporting and showing interest on content of another user to enable content to be seen by more users. 
 * 15. **Dislike:** A user facility for not supporting and showing disinterest on content of another user to disable content from being seen by more users.
-* 16. **Subforum:** A part of a forum, which consists of various threads on same topic. 
-* 17. **Cite:** To refer an another entry on forum. 
+* 16. **Subforum:** A part of the forum, which consists of various threads on same topic. 
+* 17. **Cite:** To refer an another entry on the forum. 
 * 18. **Advertisement:** A notice or announcement in a public medium promoting a game. 
 * 19. **Promoting Games:** Advertisement of a game, which includes features of the game, launching date and more information developer wants to share, by its developer. 
 * 20. **Gamer:** A user type for spesific users who like playing games. 
