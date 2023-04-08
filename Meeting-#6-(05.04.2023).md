@@ -64,7 +64,7 @@
 |    Review class diagram    |     Muhammet Tayyip Kamiloğlu     |      08.04.2023     |   |
 |    Comment class diagram    |     Yunus Emre Altuğ     |      08.04.2023     |   |
 |    Gamer, developer, e-sport player, promotion, activity, achievement, personalInfo, badge, and report classes organization    |     Elif Kızılkaya     |      08.04.2023     |   |
-|    Register & Sequence diagrams    |     Elif Kızılkaya     |      08.04.2023     |   |
+|    Register & login Sequence diagrams    |     Elif Kızılkaya     |      08.04.2023     |   |
 |    Create post & review sequence diagrams    |     Ömer Şafak Bebek     |      08.04.2023     |   |
 |    Search sequence diagram    |     Hakan Karakuş     |      08.04.2023     |   |
 |    Create event sequence diagram    |     Yunus Emre Altuğ     |      08.04.2023     |   |
