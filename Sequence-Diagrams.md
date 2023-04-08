@@ -79,6 +79,12 @@
 
 <br/>
 
+* Comment on a Review - Ömer Şafak Bebek
+
+
+![Sequence diagram _ CommentReview](https://user-images.githubusercontent.com/75090441/230719057-3e09034d-232b-4015-9dd5-ad24777a7cd8.png)
+
+<br/>
 
 </details>
 </details>
