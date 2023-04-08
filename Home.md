@@ -1,6 +1,6 @@
 # Welcome to the bounswe2023group7 wiki! <br/>
 ##  👥 Who We Are <br/>
-We are students at the Computer Engineering department of Bogazici University. The picture below includes our team members. <br/>
+We are students at the Computer Engineering department of Bogazici University. <br/>
 ## ℹ️ About the Project
 Briefly, this project is being developed to make gamers be able to socialize. More details can be found [here](https://github.com/bounswe/bounswe2023group7/files/10950664/Project_Description.pdf).
 ## 👤 Team Members
