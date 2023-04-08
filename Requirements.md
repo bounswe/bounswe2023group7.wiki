@@ -158,14 +158,14 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 
 <details><summary>1.1.3.1. User-User Interaction</summary>
 
-* 1.1.3.1.1. Users shall be able to message the other users.
-* 1.1.3.1.2. Users shall be able to inhibit message receiving.
+* 1.1.3.1.1. Users should be able to message the other users.
+* 1.1.3.1.2. Users should be able to inhibit message receiving.
 * 1.1.3.1.3. Users shall be able to view the other user’s profiles.
 * 1.1.3.1.4. Users should be able to give reputation points to the other users.
 * 1.1.3.1.5. Users should be able to follow the other users.
 * 1.1.3.1.6. Users should be able to unfollow the other users.
-* 1.1.3.1.7. Users shall be able to block some users not to receive message from them.
-* 1.1.3.1.8. Users shall be able to unblock some users which they blocked to receive messages from them.
+* 1.1.3.1.7. Users should be able to block some users not to receive message from them.
+* 1.1.3.1.8. Users should be able to unblock some users which they blocked to receive messages from them.
 
 
 </details>
@@ -329,7 +329,7 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 * 1.2.2.3. System shall allow users to use sorting features ascending or descending.
 * 1.2.2.4. System shall allow users to sort the threads, alphabetically, by first post date, by last post date,by number of comments in threads.
 * 1.2.2.5. System shall allow users to sort the comments by date, by number of replies for the comment.
-* 1.2.2.6. System shall allow users to sort the messages by date.
+* 1.2.2.6. System should allow users to sort the messages by date.
 * 1.2.2.7. System shall allow users to sort upcoming titles by post date or launch date.
 * 1.2.2.8. System shall allow users to sort events by date or number of participants.
 
@@ -341,6 +341,9 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 * 1.2.3.2. System shall notify the user when another user likes or comments the user's comment.
 * 1.2.3.3. System shall notify the user when another user follows the user.
 * 1.2.3.4. System shall send notifications to the user about other users' posts for which the user has previously turned on notifications.
+* 1.2.3.5. System shall send notification to user for update in game profile which user has followed.
+* 1.2.3.6. System should send notification to user when user receives message.
+* 1.2.3.7. System should send notification to user when user is given reputation point.
 
 </blockquote></details>
 
@@ -366,7 +369,7 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 
 <details><summary>1.2.6.  Delete Account</summary><blockquote>
 
-* 1.2.6.1 System shall allow users to delete their accounts.
+* 1.2.6.1. System shall allow users to delete their accounts.
 * 1.2.6.2. The data and content about the deleted accounts shall be deleted from the system.
 
 
@@ -378,16 +381,16 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 
 <details><summary>2.1. Performance & Reliability </summary><blockquote>
 
-* 2.1.1. The platform shall strive to have a Largest Contentful Paint (LCP) of 2.5 seconds or less, excluding external image and video sources, for at least 75% of page visits for both mobile application and web page.
-* 2.1.2. The platform shall strive to have a First Input Delay (FID) of 100 milliseconds or less, except external image and video sources, for at least 75% of page visits for both mobile application and web page.
-* 2.1.3.  The platform shall strive to have a Cumulative Layout Shift (CLS) score of 0.1 or less, except external image and video sources, for at least 75% of page visits for both mobile application and web page.
-* 2.1.4.  The platform shall strive to have a First Contentful Paint (FCP) of 1.8 seconds or less, except external image and video sources, for at least 75% of page visits for both mobile application and web page.
-* 2.1.5. The platform shall strive to have an Interaction to Next Paint (INP) of 200 milliseconds or less, except external image and video sources, for at least 75% of page visits for both mobile application and web page.
-* 2.1.6. The platform shall strive to have a Time to First Byte (TTFB) of 0.8 seconds or less, except external image and video sources, for at least 75% of page visits for both mobile application and web page.
-* 2.1.7. The platform shall meet these 1-6 requirements for at most 10000 users at the same time.
+* 2.1.1. The platform should strive to have a Largest Contentful Paint (LCP) of 2.5 seconds or less, excluding external image and video sources, for at least 75% of page visits for both mobile application and web page.
+* 2.1.2. The platform should strive to have a First Input Delay (FID) of 100 milliseconds or less, except external image and video sources, for at least 75% of page visits for both mobile application and web page.
+* 2.1.3.  The platform should strive to have a Cumulative Layout Shift (CLS) score of 0.1 or less, except external image and video sources, for at least 75% of page visits for both mobile application and web page.
+* 2.1.4.  The platform should strive to have a First Contentful Paint (FCP) of 1.8 seconds or less, except external image and video sources, for at least 75% of page visits for both mobile application and web page.
+* 2.1.5. The platform should strive to have an Interaction to Next Paint (INP) of 200 milliseconds or less, except external image and video sources, for at least 75% of page visits for both mobile application and web page.
+* 2.1.6. The platform should strive to have a Time to First Byte (TTFB) of 0.8 seconds or less, except external image and video sources, for at least 75% of page visits for both mobile application and web page.
+* 2.1.7. The platform should meet these 1-6 requirements for at most 10000 users at the same time.
 * 2.1.8. The platform shall have basic response time at most 4 seconds with more than 10000 users at the same time.
 * 2.1.9. The platform shall back up content every day.
-* 2.1.10 The platform shall be accessible at least %98 of the day.
+
 
 
 </details>
@@ -397,21 +400,19 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 * 2.2.1. The rules defined by GDPR/KVKK shall be followed.
 * 2.2.2. Personal information and contact information shall be protected according to GDPR.
 * 2.2.3. Privacy policy shall be accepted by the user to be registered.
-* 2.2.4. All information about users shall be encrypted.
+* 2.2.4. All information about users should be encrypted.
 * 2.2.5. Emails shall be unique and valid.
-* 2.2.6. All content shall be able to be made private or public via user’s decisions.
-* 2.2.7. Online or offline events can be organized public or private.
 
 </details>
 
 <details><summary>2.3.   Security</summary><blockquote>
 
-* 2.3.1. Bot accounts shall be eliminated.
+* 2.3.1. Bot accounts should be eliminated.
 * 2.3.2. Passwords shall contain at least one number and one capital letter.
 * 2.3.3. Verification code should be sent when logging in from a different device.
 * 2.3.4. Users should be able to enable two-factor authentication for security concerns.
 * 2.3.5. Users who disturb other users or violate the rules shall be banned for a period or permanently.
-* 2.3.6. Annotations shall be scanned to avoid any malware.
+* 2.3.6. Annotations should be scanned to avoid any malware.
 
  
 </details>
@@ -419,16 +420,15 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 <details><summary>2.4.  Compatibility </summary><blockquote>
 
 * 2.4.1 The mobile application of the platform shall run on Android 7.93.4 and above.
-* 2.4.2 The web site shall support versions of the following browsers: Edge, Safari, Chrome, Firefox, any browser based on Webkit / Chromium engines and Tor network.
+* 2.4.2 The web site shall support at least one version of the following browsers: Edge, Safari, Chrome, Firefox, any browser based on Webkit / Chromium engines and Tor network.
 
 </details>
 
 <details><summary>2.5. Availability and Accessibility </summary><blockquote>
 
-* 2.5.1. Platform shall support the English language.
-
-* 2.5.2. Platform shall support UTF-8 character encoding.
-* 2.5.3. Platform shall have web page and Android application.
+* 2.5.1. The platform shall support the English language.
+* 2.5.2. The platform shall support UTF-8 character encoding.
+* 2.5.3. The platform shall be accessible at least %98 of the day.
 
 </details>
 
