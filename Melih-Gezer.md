@@ -73,6 +73,7 @@ I have experience on web programming and a little bit on game programming. I hav
 </details>
 
 
+
 <details><summary>Week 4</summary>  
 
 <!---Note the *double enter* or else Markdown won't work--->
@@ -81,6 +82,18 @@ I have experience on web programming and a little bit on game programming. I hav
 | Attended meeting 4 | Meeting | 1 hour 30 minutes  | [meeting note](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%234-(22.03.2023)) |
 | Revision of Wiki Side Bar| Documentation | 20 minutes  | [wiki page](https://github.com/bounswe/bounswe2023group7/issues/41) |
 | Add Game Page and Events Page to mockup and Revision of the other mockup pages  | Design | 6 hours 30 minutes | [mock up](https://github.com/bounswe/bounswe2023group7/wiki/Mock-Ups) , [issue](https://github.com/bounswe/bounswe2023group7/issues/52) |
+       
+
+
+</details>
+
+<details><summary>Week 5</summary>  
+
+<!---Note the *double enter* or else Markdown won't work--->
+| Task                 | Subject        | Duration | Links | 
+| ------------------   | -------------- | -------  | ------------ |
+| Did the group finding mockup | Design | 2 hour 30 minutes  | [issue](https://github.com/bounswe/bounswe2023group7/issues/58) |
+| Revisioon oof the previous mockups| Design | 1 hour  | [mockups](https://github.com/bounswe/bounswe2023group7/wiki/Mock-Ups) |
        
 
 
