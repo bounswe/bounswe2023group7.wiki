@@ -57,4 +57,17 @@
 </details>
 
 </details>
+<details><summary>Post</summary>
+<br/>
+
+* Create Post - Ömer Şafak Bebek
+
+
+![Sequence diagram _ CreatePost](https://user-images.githubusercontent.com/75090441/230717123-d0e9998a-4cb0-4be8-b660-ff813126e972.png)
+
+<br/>
+
+
+</details>
+
 
