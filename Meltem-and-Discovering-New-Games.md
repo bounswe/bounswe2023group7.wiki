@@ -5,4 +5,4 @@ Meltem, who likes to play different games all the time, did not like the last ga
 
 Meltem enters the games page after opening the application from mobile.
 After entering the games page, it searches for the last games played. It scores games and enters comments.
-Starts reviewing popular games on the games page. Examines reviews and scores. Comments on reviews she likes. 
+Starts reviewing popular games on the games page. Examines reviews and scores.
