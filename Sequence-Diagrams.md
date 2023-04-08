@@ -22,4 +22,39 @@
 
 </details>
 
+<details><summary>Event</summary>
+<br/>
+
+<details><summary> 1. Create Event - Yunus Emre Altuğ </summary>
+
+![Sequence diagram1](https://user-images.githubusercontent.com/100098311/230694681-d7606e92-1146-407c-b8c3-67568c903deb.png)
+
+
+
+<br/>
+</details>
+
+<details><summary> 2. Join Event - Yunus Emre Altuğ </summary>
+
+![Sequence diagram2](https://user-images.githubusercontent.com/100098311/230694750-8df66d41-e37e-4417-8100-e21694476c2d.png)
+
+<br/>
+</details>
+<details><summary> 3. Leave Event - Yunus Emre Altuğ </summary>
+
+![Sequence diagram3](https://user-images.githubusercontent.com/100098311/230694762-c525ef92-5b55-4711-a171-960846ebaa7c.png)
+
+
+<br/>
+</details>
+<details><summary> 4. Comment on Event - Yunus Emre Altuğ </summary>
+
+![Sequence diagram4](https://user-images.githubusercontent.com/100098311/230695656-67992124-47f7-4ca3-b934-35df41c23862.png)
+
+
+
+<br/>
+</details>
+
+</details>
 
