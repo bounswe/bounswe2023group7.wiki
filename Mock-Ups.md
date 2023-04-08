@@ -6,3 +6,4 @@
 
 * [Mock Ups](https://github.com/bounswe/bounswe2023group7/files/11026071/mockup.pdf)
 * [Mock up](https://www.figma.com/file/ys7rBkkB4wAThXJVYEscff/Design?node-id=0%3A1&t=l7Y0IO7oOoZAybse-1)
+* [Mock up](https://github.com/bounswe/bounswe2023group7/wiki/Mock-Up-Sceniros)
