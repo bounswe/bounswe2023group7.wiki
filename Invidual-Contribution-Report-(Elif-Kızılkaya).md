@@ -16,8 +16,8 @@
 |The task of checking the requirements and the work done so far was given.|
 |The task of revising the mock-ups and organizing them if anything was missing was given.|
 |I was given the task of organizing the *gamer*, *developer*, *e-sport player*, *promotion*, *activity*, *achievement*, *personalInfo*, *badge*, and *report* classes.|
-|Register and login sequence diagram task was given.|
-|Edit profile page sequence diagram task was given.|
+|*Register* and *login* sequence diagram task was given.|
+|*Edit profile page* sequence diagram task was given.|
 |The task of finding tools for the *Project Plan* and *RAM* was given.|
 |I was given the task of preparing *Project Plan* with my teammates Yunus Emre Altuğ and Muhammet Tayyip Kamiloğlu.|
 |I was given the task of writing the TA/Customer Meeting section in the Evaluation of Processes section of the Milestone Report.|
