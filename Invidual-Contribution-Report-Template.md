@@ -2,6 +2,10 @@
 
 ## Responsibilities
 < Overall description of the responsibilities that are assigned to me >
+| Responsibilities|
+|-----------------|
+| Description     |
+
 
 ## Main Contributions
 
