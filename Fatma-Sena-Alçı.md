@@ -102,6 +102,8 @@ I love to watch films, play games and travel. Also, I love to go to the gym.
 | Use Case Diagram- Manage forum   | Design | 2 hours  | |  [#66](https://github.com/bounswe/bounswe2023group7/issues/66)|
 | Class Diagram- Post   | Design | 1 hour  | | [#67](https://github.com/bounswe/bounswe2023group7/issues/67)|
 | Class Diagram- Tag   | Design | 15 minutes  | | [#68](https://github.com/bounswe/bounswe2023group7/issues/68)|
+| Milestone Report Draft | Documentation | 3 hours 30 minutes | |[#79](https://github.com/bounswe/bounswe2023group7/issues/79) |
+| RAM Draft and filling it fully | Documentation | 3 hours | |[#90](https://github.com/bounswe/bounswe2023group7/issues/90)|
 
 
 </details>
