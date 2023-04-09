@@ -26,13 +26,6 @@
 
 Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2023
 
-
-
-# Revision History
-
-| Name| Date | Reason for Change | Version
-| -- | -- | -- | -- |
-| 1 | 2023/03/19 | Adding initial version | 0.1 |
 # Introduction
 
 <details><summary>Purpose</summary>
