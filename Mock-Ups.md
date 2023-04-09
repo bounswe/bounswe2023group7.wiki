@@ -71,7 +71,7 @@
 
 <details><summary>Web</summary>
 
-* Game Profile Page <br> 
+* Game Profile Page & Create Review <br> 
 <img width="2950" alt="Design (8)" src="https://user-images.githubusercontent.com/70536420/230781798-d76529fc-28e7-4304-9e3c-b48c87c4afb9.png">
 
 </details>
