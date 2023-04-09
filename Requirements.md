@@ -42,10 +42,6 @@ Our platform will have different parts to provide users a good experience. Users
 
 </details>
 
-<details><summary>References </summary>
-
-
-</details>
 
 
 
