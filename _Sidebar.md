@@ -91,4 +91,4 @@
 
 ## :hammer_and_wrench: User Scenarios and Mockups
 * [Mockups](https://github.com/bounswe/bounswe2023group7/wiki/Mock-Ups)
-* User Scenarios
+* [User Scenarios](https://github.com/bounswe/bounswe2023group7/wiki/User-Scenarios)
