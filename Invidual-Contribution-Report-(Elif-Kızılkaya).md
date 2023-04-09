@@ -47,8 +47,10 @@
 | I made a mock-up for the "Games" page which shows the promoted, trending, and recommended games for the user and provides a search function according to the game category to facilitate accessing game profiles and provide a compact vision for the games.  |[Mockups](https://github.com/bounswe/bounswe2023group7/wiki/Mock-Ups)| 1 hour  | [#97](https://github.com/bounswe/bounswe2023group7/issues/97)             |
 | I did Project Planning with my teammates Yunus Emre Altuğ and Muhammet Tayyip Kamiloğlu using the ProjectLibre tool. We examined all the issues and action items at the meeting notes and organize them weekly and according to assignees.  | [Project Plan](https://github.com/bounswe/bounswe2023group7/wiki/Project-Plan) | 4 hours  | [#102](https://github.com/bounswe/bounswe2023group7/issues/102)              |
 | I wrote the PS & Customer Meetings & Lectures section in the Evaluation of Processes section of the Milestone report. I examined my meeting and PS notes for this purpose.  | [Milestone 1 Report](https://github.com/bounswe/bounswe2023group7/wiki/Milestone-1-Report) | 45 minutes  | [#103](https://github.com/bounswe/bounswe2023group7/issues/103)              |
-|I prepared a draft for the Invidual report for group coherency according to milestone report requirements and shared it with my teammates.  | [Invidual Report Template](https://github.com/bounswe/bounswe2023group7/wiki/Invidual-Contribution-Report-Template)          | 30 minutes  | [#109](https://github.com/bounswe/bounswe2023group7/issues/109)              |
-| Overall Description  | link           | 1 hour 30 minutes  | #1 #2               |
+| I filled and revised my part of the RAM report which I'm a contributor or Reviewer.  | [RAM](https://github.com/bounswe/bounswe2023group7/wiki/Responsibility-Assignment-Matrix-(RAM)) |   | [#104](https://github.com/bounswe/bounswe2023group7/issues/104) |
+| I filled my invidual contributions report according to milestone requirements | Individual Contribution Report  |  | [#104](https://github.com/bounswe/bounswe2023group7/issues/104)|
+|I prepared a draft for the Individual Contribution report for group coherency according to milestone report requirements and shared it with my teammates.  | [Invidual Report Template](https://github.com/bounswe/bounswe2023group7/wiki/Invidual-Contribution-Report-Template)          | 30 minutes  | [#109](https://github.com/bounswe/bounswe2023group7/issues/109)              |
+
 
 
 ## Management Related Significant Issues
