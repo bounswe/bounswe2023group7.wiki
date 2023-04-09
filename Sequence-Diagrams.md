@@ -91,31 +91,34 @@
 * Create Post - Ömer Şafak Bebek
 
 
-![Sequence diagram _ CreatePost](https://user-images.githubusercontent.com/75090441/230717123-d0e9998a-4cb0-4be8-b660-ff813126e972.png)
+![Sequence diagram _ CreatePost](https://user-images.githubusercontent.com/75090441/230764933-fa86bdc6-a932-4528-a98b-b1423c639aa3.png)
 
 <br/>
 
 * Comment on a Post - Ömer Şafak Bebek
 
 
-![Sequence diagram _ CommentPost](https://user-images.githubusercontent.com/75090441/230719585-7dd6f09d-5892-43e1-989e-1228f7aa56ec.png)
+![Sequence diagram _ CommentPost](https://user-images.githubusercontent.com/75090441/230764840-1a510aef-cf51-48fb-b9f6-43336f2dc2c4.png)
 
 <br/>
 </details>
+
 <details><summary>Review</summary>
+
+
 <br/>
 
 * Create Review - Ömer Şafak Bebek
 
 
-![Sequence diagram _ CreateReview](https://user-images.githubusercontent.com/75090441/230717667-2bf3d82f-5636-43b2-8d34-450d7e93ee41.png)
+![Sequence diagram _ CreateReview](https://user-images.githubusercontent.com/75090441/230765518-663bf23e-2a4d-4757-9774-cadc7fefe936.png)
 
 <br/>
 
 * Comment on a Review - Ömer Şafak Bebek
 
 
-![Sequence diagram _ CommentReview](https://user-images.githubusercontent.com/75090441/230719502-ae7af2a9-6c68-44dc-a218-86b190af1a3e.png)
+![Sequence diagram _ CommentReview](https://user-images.githubusercontent.com/75090441/230765553-f7646526-b0ac-4442-ae98-b1384dab7b77.png)
 
 <br/>
 
