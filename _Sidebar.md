@@ -2,7 +2,7 @@
 ## 🏠  [Home](https://github.com/bounswe/bounswe2023group7/wiki)
 ## [📅 Project Plan](https://github.com/bounswe/bounswe2023group7/wiki/Project-Plan)
 ## :telephone_receiver: [Communication Plan](https://github.com/bounswe/bounswe2023group7/wiki/Communication-Plan)
-## 📝 RAM
+## [📝 RAM](https://github.com/bounswe/bounswe2023group7/wiki/Responsibility-Assignment-Matrix-(RAM))
 ##  📦 Deliverables
 
 * [Milestone 1 Report](https://github.com/bounswe/bounswe2023group7/wiki/Milestone-1-Report)
