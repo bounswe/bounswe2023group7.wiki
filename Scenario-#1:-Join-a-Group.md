@@ -36,3 +36,42 @@
 * 1.1.6.13. Users shall be able to sort the groups alphabetically, by number of users, number of empty slots ascending or descending.
 * 1.1.6.11. Users shall be able to display the members of the group.
 * 1.1.6.14. Users shall be able to participate in the group unless it is full.
+
+## Mock-ups
+
+<details>
+<summary>Web</summary>
+<br/>
+
+* Find Group <br>
+
+<img width="816" alt="Design (2)" src="https://user-images.githubusercontent.com/69367633/230779142-d6edbcbe-fb31-40d3-90ba-8f73f55356ff.png">
+
+<br/>
+
+* In Group <br>
+<img width="816" alt="Design (3)" src="https://user-images.githubusercontent.com/69367633/230779168-6a26c4aa-86e9-4a06-ae6e-26cf014c00e3.png">
+
+</details>
+
+
+<details>
+<summary>Mobile</summary>
+<br/>
+
+* Find Group <br>
+
+<img width="616" alt="Design (4)" src="https://user-images.githubusercontent.com/69367633/230779640-02517434-cc78-4f68-b7b4-ad777b8bba16.png">
+
+
+<br/>
+
+* In Group <br>
+<img width="616" alt="Design (5)" src="https://user-images.githubusercontent.com/69367633/230779660-3f881387-8b3a-45ec-ac49-2b25199be877.png">
+
+
+</details>
+
+
+
+
