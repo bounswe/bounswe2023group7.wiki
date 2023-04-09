@@ -63,5 +63,5 @@
 | #1         |
 
 ## Additional Information (optional)
-< Further relevant information related to my contributions >
+Before the meetings, I reviewed our given weekly assignments and grouped them so that we could assign them easily. I reviewed the past works of the given tasks and presented them to our group for discussion at the meetings. I moderated 5 of our 7 meetings. In the PS I attended, we showed our repository to the assistants and I took notes about feedback and shared them with my group.
 
