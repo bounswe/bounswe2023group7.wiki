@@ -18,6 +18,54 @@
 
 </details>
 
+## Home (Forum) Page
+
+<details><summary>Web</summary>
+
+* Home (Forum) Page <br> 
+
+
+</details>
+
+<details><summary>Mobile</summary>
+
+* Home (Forum) Page <br> 
+
+
+</details>
+
+## User Profile Page
+
+<details><summary>Web</summary>
+
+* User Profile Page <br> 
+
+
+</details>
+
+<details><summary>Mobile</summary>
+
+* User Profile Page <br> 
+
+
+</details>
+
+## Games Page
+
+<details><summary>Web</summary>
+
+* Games Page <br> 
+
+
+</details>
+
+<details><summary>Mobile</summary>
+
+* Games Page <br> 
+
+
+</details>
+
 
 ## Game Profile Page (Review)
 
@@ -37,6 +85,21 @@
 
 </details>
 
+## Events Page
+
+<details><summary>Web</summary>
+
+* Events Page <br> 
+
+
+</details>
+
+<details><summary>Mobile</summary>
+
+* Events Page <br> 
+
+
+</details>
 
 ## Group Finding
 
