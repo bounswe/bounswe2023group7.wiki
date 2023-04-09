@@ -2,7 +2,8 @@
 
 ## Requirements
 * Software Requirement Specification
-* User Scenarios & Mock-ups
+* User Scenarios
+* Mock-ups
 
 ## Diagrams
 * Use Case Diagrams
