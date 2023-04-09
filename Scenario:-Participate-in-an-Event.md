@@ -32,13 +32,8 @@
 ## Mock-ups
 
 <details>
-<summary>Register</summary>
-<img width="2988" alt="Design (6)" src="https://user-images.githubusercontent.com/70536420/230781431-247bc176-8876-465e-9461-a5512bf04c08.png">
-</details>
-
-
-<details>
 <summary>Web</summary>
+<img width="2553" alt="Design (14)" src="https://user-images.githubusercontent.com/69367633/230798269-6a0dbfae-515c-4afa-af22-16be9403b085.png">
 <img width="1710" alt="Design" src="https://user-images.githubusercontent.com/68596831/230791248-2d46d8eb-6ef3-483c-9d27-8ee7a47b20e6.png">
 
 
@@ -46,5 +41,7 @@
 
 <details>
 <summary>Mobil</summary>
+<img width="616" alt="Design (13)" src="https://user-images.githubusercontent.com/69367633/230798137-21121524-4921-453d-88dd-bf6962e3c5d0.png">
+
 <img width="616" alt="Design (2)" src="https://user-images.githubusercontent.com/68596831/230791261-c53cfef4-ae55-49d5-8a39-90160f17dece.png">
 </details>
