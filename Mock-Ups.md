@@ -1,6 +1,43 @@
 * [Mock up](https://www.figma.com/file/ys7rBkkB4wAThXJVYEscff/Design?node-id=0%3A1&t=l7Y0IO7oOoZAybse-1)
 * [User Scenarios and Mockups](https://github.com/bounswe/bounswe2023group7/wiki/Mock-Up-Sceniros)
 
+## Login & Sign Up
+
+<details><summary>Web</summary>
+
+* Login Page <br> 
+<img width="2988" alt="Design (6)" src="https://user-images.githubusercontent.com/70536420/230781431-247bc176-8876-465e-9461-a5512bf04c08.png">
+
+</details>
+
+<details><summary>Mobile</summary>
+
+* Login Page <br> 
+<img width="1016" alt="Design (7)" src="https://user-images.githubusercontent.com/70536420/230781486-92556b54-323e-4cf6-826d-3adb472ab3a0.png">
+
+
+</details>
+
+
+## Game Profile Page (Review)
+
+<details><summary>Web</summary>
+
+* Game Profile Page <br> 
+<img width="2950" alt="Design (8)" src="https://user-images.githubusercontent.com/70536420/230781798-d76529fc-28e7-4304-9e3c-b48c87c4afb9.png">
+
+</details>
+
+<details><summary>Mobile</summary>
+
+* Game Profile Page <br> 
+<img width="617" alt="Design (9)" src="https://user-images.githubusercontent.com/70536420/230781806-5ab178c9-a8c8-4674-8e16-4db597e148d6.png">
+
+
+
+</details>
+
+
 ## Group Finding
 
 <details><summary>Web</summary>
