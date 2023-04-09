@@ -32,11 +32,15 @@
 ## Mock-ups
 
 <details>
+<summary>Register</summary>
+<img width="2988" alt="Design (6)" src="https://user-images.githubusercontent.com/70536420/230781431-247bc176-8876-465e-9461-a5512bf04c08.png">
+</details>
+
+
+<details>
 <summary>Event</summary>
 <img width="1710" alt="Design" src="https://user-images.githubusercontent.com/68596831/230791248-2d46d8eb-6ef3-483c-9d27-8ee7a47b20e6.png">
 </details>
-
-<br/>
 
 <details>
 <summary>Search Event</summary>
