@@ -18,8 +18,7 @@
 |I was given the task of designing group pages mockup for mobile devices.|
 |I was given the task of designing game pages mockup for mobile devices.|
 |I was given the task of revising all mobile mockup designs.|
-
-
+|The task of preparing the Individual Contribution Report draft was given.|
 
 
 
@@ -27,7 +26,7 @@
 
 | My Contributions     | Link to Work   | Duration           | Related Issues      |
 | ------------------   | -------------- | -------            |-------------------- |
-| All Mockup for Mobile Devices   | [Mockup](https://www.figma.com/file/ys7rBkkB4wAThXJVYEscff/Design?node-id=0-1&t=rxwFZVcJiEBK6BSK-0)           | 12 hour  | #49 #50 #94 #99 #112 #117 #121               |
+| All Mockup for Mobile Devices   | [Mockup](https://www.figma.com/file/ys7rBkkB4wAThXJVYEscff/Design?node-id=0-1&t=rxwFZVcJiEBK6BSK-0)           | 16 hour  | #49 #50 #94 #99 #112 #117 #121               |
 
 ## Management Related Significant Issues
 
