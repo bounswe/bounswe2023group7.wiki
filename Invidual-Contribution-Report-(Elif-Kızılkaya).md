@@ -4,7 +4,8 @@
 
 | Responsibilities|
 |-----------------|
-| In the first week, the task of preparing a personal page template was given. I did research about using markdown language and realized the task. Additionally, I was given the task of creating a personal page and researching my favorite GitHub repository/API.|
+| In the first week, the task of preparing a personal page template was given. I did research about using markdown language and realized the task. |
+|I was given the task of creating a personal page and researching my favorite GitHub repository/API.|
 |I was given the task of researching similar projects so that we could better understand the project we had to do.|
 |Mock-up design task was given. For this, we selected the appropriate tool, determined the pages that needed to be mock-up, and made mock-ups with my teammate Melih Gezer using Figma.|
 | I was given the task of helping my teammate Mehmet Tuluyhan Sözen in creating a communication plan.|
@@ -29,7 +30,7 @@
 | ------------------   | -------------- | -------            |-------------------- |
 | I prepared the template for the personal page for group coherency. I added personal information, skills and interests, contact info, and contributions part. | [Personal Page Template](https://github.com/bounswe/bounswe2023group7/wiki/Personal-Page-Template)| 30 minutes  | [#4](https://github.com/bounswe/bounswe2023group7/issues/4)  |
 |I prepared my own personal page according to personal page template.| [Elif Kızılkaya](https://github.com/bounswe/bounswe2023group7/wiki/Elif-K%C4%B1z%C4%B1lkaya) |30 minutes|[#1](https://github.com/bounswe/bounswe2023group7/issues/1)|
-| Overall Description  | link           | 1 hour 30 minutes  | #1 #2               |
+|I examined the SpaceVim repository as a favorite GitHub repository. I described the project and then discussed the things I like and dislike.| [SpaceVim](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Elif-K%C4%B1z%C4%B1lkaya))| 1 hour 30 minutes  |[#3](https://github.com/bounswe/bounswe2023group7/issues/3) [#5](https://github.com/bounswe/bounswe2023group7/issues/5)|
 | Overall Description  | link           | 1 hour 30 minutes  | #1 #2               |
 | Overall Description  | link           | 1 hour 30 minutes  | #1 #2               |
 | Overall Description  | link           | 1 hour 30 minutes  | #1 #2               |
