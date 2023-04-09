@@ -33,3 +33,17 @@
 * 1.1.3.2.2.2. Users shall be able to rate a game out of 5.
 * 1.1.3.2.2.3. Users shall be able to write reviews for the game.
 * 1.2.2.2. System shall allow the user to filter the search for the users, games, events and tags.
+
+## Mockups
+
+<details>
+<summary> Web </summary> 
+<img width="900" alt="Design (4)" src="https://user-images.githubusercontent.com/70536420/230781798-d76529fc-28e7-4304-9e3c-b48c87c4afb9.png">
+</details>
+
+<details>
+<summary> Mobile </summary> 
+<img width="400" alt="Design (4)" src="https://user-images.githubusercontent.com/70536420/230781806-5ab178c9-a8c8-4674-8e16-4db597e148d6.png">
+</details>
+
+
