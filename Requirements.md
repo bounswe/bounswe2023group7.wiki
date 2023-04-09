@@ -29,15 +29,16 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 # Introduction
 
 <details><summary>Purpose</summary>
-
+Our purpose with this project is to create an online gaming platform where gamers can do various activites. Our algorithm will provide users to find numerous like-minded companion(s) on said activities.
 </details>
 
 <details><summary>Document conventions</summary>
+The reqiurements constructed as the format "a.b.c.d", a, b, c and d being integers. When we add a new requirement, the part corresponding to its value increments by one. For example in "1.2.3.3. System shall notify the user when another user follows the user." The main 'a' part is "1 Functional Requirements" the second 'b' part is its subtitle "1.2 System Requirements" and the 'c' part is the previous' subtitle "1.2.3 Notifications". The requirement 1.2.3.3 is the 3rd one under that specific subtitle.
 
- </details>
+</details>
 
 <details><summary>Product scope </summary>
-
+Our platform will have different parts to provide users a good experience. Users will be able to create their own profile page. They will be able to message, follow, unfollow other users. They'll be able to attend various events and create/participate in certain groups. The platform will also have admins to keep the platform in check. Further detail is explained in the Requirements part below.
 
 </details>
 
