@@ -59,8 +59,8 @@ I am a junior Computer Engineering student at Boğaziçi University. I am intere
 | Task                 | Subject        | Result   | Issues|Duration|Description|
 | ------------------   | -------------- | -------  |-------  |-------  |-------  |
 | Attending meeting 3.   | Organizational |      [See](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%233-(17.03.2023))   ||70 Minutes||
-| Creating the requirements page.   | Requirements |   [See](https://github.com/bounswe/bounswe2023group7/wiki/Requirements)         |[#32](https://github.com/bounswe/bounswe2023group7/issues/32)|15 Minutes||
-| Formalizing the user requirements. | Requirements |   [See](https://github.com/bounswe/bounswe2023group7/wiki/Requirements-(Draft)#1-user-requirements)        |[#37](https://github.com/bounswe/bounswe2023group7/issues/37)|8 Hours|All user requirements were elicitated by me in this page.|
+| Creating the requirements page.   | Requirements |   [See](https://github.com/bounswe/bounswe2023group7/wiki/Requirements-(Draft))        |[#32](https://github.com/bounswe/bounswe2023group7/issues/32)|15 Minutes||
+| Formalizing the user requirements. | Requirements |   [See](https://github.com/bounswe/bounswe2023group7/wiki/Requirements-(Draft)#1-user-requirements)        |[#37](https://github.com/bounswe/bounswe2023group7/issues/37)|6 Hours|All user requirements were elicitated by me in this page.|
 |Formalizing the non-functional requirements.   | Requirements |   [See](https://github.com/bounswe/bounswe2023group7/wiki/Requirements-(Draft)#-non-functional-requirements)|[#36](https://github.com/bounswe/bounswe2023group7/issues/36)|1 Hour|Performance and compatibility parts prapared by me.|
 </details>
 <details><summary>Week 4</summary>
@@ -90,11 +90,11 @@ I am a junior Computer Engineering student at Boğaziçi University. I am intere
 | Task                 | Subject        | Result   | Issues|Duration|Description|
 | ------------------   | -------------- | -------  |-------  |-------  |-------  |
 | Attended at Meeting #6. | Organizational| [See](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%236-(05.04.2023)) | |105 Minutes||
-| Drew the sequence diagram of 4 event actions.| Design| [See](https://github.com/bounswe/bounswe2023group7/wiki/Sequence-Diagrams) |[#87](https://github.com/bounswe/bounswe2023group7/issues/87) |90 Minutes|Created  sequence for joining, creating, leaving event sequence diagrams and adding comment to event|
-| Created Comment class and its subclasses.| Design| [See](https://github.com/bounswe/bounswe2023group7/wiki/Sequence-Diagrams) |[#88](https://github.com/bounswe/bounswe2023group7/issues/88) |90 Minutes|Drew the class diagram of Comment class and its subclasses ReviewComment, ForumComment other than EventComment which was drawn previous week.|
+| Drew the sequence diagram of 4 event actions.| Design| [See](https://github.com/bounswe/bounswe2023group7/wiki/Sequence-Diagrams) |[#87](https://github.com/bounswe/bounswe2023group7/issues/87) |60 Minutes|Created  sequence for joining, creating, leaving event sequence diagrams and adding comment to event|
+| Created Comment class and its subclasses.| Design| [See](https://github.com/bounswe/bounswe2023group7/wiki/Class-Diagrams) |[#88](https://github.com/bounswe/bounswe2023group7/issues/88) |30 Minutes|Drew the class diagram of Comment class and its subclasses ReviewComment, ForumComment other than EventComment which was drawn previous week.|
 | Attended at Meeting #7. | Organizational| [See](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%237-(08.04.2023)) | |90 Minutes||
 | Taken and published notes for Meeting #7. | Organizational| [See](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%237-(08.04.2023)) |[#105](https://github.com/bounswe/bounswe2023group7/issues/105) |45 Minutes||
-| Created project plan. | Project Plan| [See](https://github.com/bounswe/bounswe2023group7/wiki/Project-Plan) |[#102](https://github.com/bounswe/bounswe2023group7/issues/87) |240 Minutes|With Tayyip and Elif, we got together and created a project plan before milestone deadline. We reviewed all issues and meeting notes to list all tasks which are given all group members.|
+| Created project plan. | Project Plan| [See](https://github.com/bounswe/bounswe2023group7/wiki/Project-Plan) |[#102](https://github.com/bounswe/bounswe2023group7/issues/102) |240 Minutes|With Tayyip and Elif, we got together and created a project plan before milestone deadline. We reviewed all issues and meeting notes to list all tasks which are given all group members.|
 | Created individual report. | Documentation| [See]| [#123](https://github.com/bounswe/bounswe2023group7/issues/123)||I created a self report which explains all what I must have done and did in the period from beginning of the term.|
 
 </details>
