@@ -27,9 +27,28 @@
 
 | My Contributions     | Link to Work   | Duration           | Related Issues      |
 | ------------------   | -------------- | -------            |-------------------- |
+| I prepared the template for the personal page for group coherency. I added personal information, skills and interests, contact info, and contributions part. | [Personal Page Template](https://github.com/bounswe/bounswe2023group7/wiki/Personal-Page-Template)| 30 minutes  | [#4](https://github.com/bounswe/bounswe2023group7/issues/4)  |
+|I prepared my own personal page according to personal page template.| [Elif Kızılkaya](https://github.com/bounswe/bounswe2023group7/wiki/Elif-K%C4%B1z%C4%B1lkaya) |30 minutes|[#1](https://github.com/bounswe/bounswe2023group7/issues/1)|
 | Overall Description  | link           | 1 hour 30 minutes  | #1 #2               |
 | Overall Description  | link           | 1 hour 30 minutes  | #1 #2               |
 | Overall Description  | link           | 1 hour 30 minutes  | #1 #2               |
+| Overall Description  | link           | 1 hour 30 minutes  | #1 #2               |
+| Overall Description  | link           | 1 hour 30 minutes  | #1 #2               |
+| Overall Description  | link           | 1 hour 30 minutes  | #1 #2               |
+| Overall Description  | link           | 1 hour 30 minutes  | #1 #2               |
+| Overall Description  | link           | 1 hour 30 minutes  | #1 #2               |
+| Overall Description  | link           | 1 hour 30 minutes  | #1 #2               |
+| Overall Description  | link           | 1 hour 30 minutes  | #1 #2               |
+| Overall Description  | link           | 1 hour 30 minutes  | #1 #2               |
+| Overall Description  | link           | 1 hour 30 minutes  | #1 #2               |
+| Overall Description  | link           | 1 hour 30 minutes  | #1 #2               |
+| Overall Description  | link           | 1 hour 30 minutes  | #1 #2               |
+| Overall Description  | link           | 1 hour 30 minutes  | #1 #2               |
+| Overall Description  | link           | 1 hour 30 minutes  | #1 #2               |
+| Overall Description  | link           | 1 hour 30 minutes  | #1 #2               |
+| Overall Description  | link           | 1 hour 30 minutes  | #1 #2               |
+| Overall Description  | link           | 1 hour 30 minutes  | #1 #2               |
+
 
 ## Management Related Significant Issues
 
