@@ -1,0 +1,26 @@
+## Member: Güney Yüksel
+
+## Responsibilities
+| Responsibilities|
+|-----------------|
+| In the first days of the lectured I was tasked with creating a page about myself and create another page about a repository or an API that I'm interested in|
+| I was tasked with creating a research page on mockups |
+| I was tasked with making a class diagram on Search Engine |
+| I was the reviewer on the issues [#55](https://github.com/bounswe/bounswe2023group7/issues/55) [#65](https://github.com/bounswe/bounswe2023group7/issues/65) [#95](https://github.com/bounswe/bounswe2023group7/issues/95) [#111](https://github.com/bounswe/bounswe2023group7/issues/111)|
+
+
+## Main Contributions
+
+| My Contributions     | Link to Work   | Duration           | Related Issues      |
+| ------------------   | -------------- | -------            |-------------------- |
+| My Part on Who We Are Pages| [Güney Yüksel](https://github.com/bounswe/bounswe2023group7/wiki/Güney-Yüksel)| 20 minutes  | [#1](https://github.com/bounswe/bounswe2023group7/issues/1)|
+| My Research Topic| [Favorite Repository (Güney Yüksel)](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Güney-Yüksel)) | 30 minutes            | [#3](https://github.com/bounswe/bounswe2023group7/issues/3) |
+| Mock-Up Research | [Mock-Up Research](https://github.com/bounswe/bounswe2023group7/wiki/Mock-Up-Research) | 20 minutes | [#34](https://github.com/bounswe/bounswe2023group7/issues/34) |
+| Search Engine Class Diagram | [Search Engine](https://github.com/bounswe/bounswe2023group7/wiki/Class-Diagrams) | 45 minutes | [#96](https://github.com/bounswe/bounswe2023group7/issues/96) |
+
+
+## Management Related Significant Issues
+
+| Issues     |
+|------------|
+||
