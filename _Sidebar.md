@@ -85,4 +85,4 @@
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2023group7/wiki/Sequence-Diagrams)
 
 
-## :hammer_and_wrench: [Mock-Ups](https://github.com/bounswe/bounswe2023group7/wiki/Mock-Ups)
+## :hammer_and_wrench: [User Scenarios and Mockups](https://github.com/bounswe/bounswe2023group7/wiki/Mock-Ups)
