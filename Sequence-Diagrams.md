@@ -127,8 +127,7 @@
 * Ban User From Commenting - Muhammet Tayyip Kamiloğlu
 
 
-![Sequence diagram _ BanUserFromCommenting](https://user-images.githubusercontent.com/70536420/230718784-dfd6b656-5b23-49e0-95de-5f48c009a47f.png)
-
+![Sequence diagram _ BanUserFromCommenting](https://user-images.githubusercontent.com/70536420/230761857-2d837828-e49c-4800-b20e-e167e9f4ac52.jpeg)
 
 
 <br/>
