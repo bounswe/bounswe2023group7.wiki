@@ -1,0 +1,7 @@
+# Scenarios
+* User Scenario - Event
+* User Scenario - Forum
+* [User Scenario - Group](https://github.com/bounswe/bounswe2023group7/wiki/Scenario-%231:-Join-a-Group)
+* User Scenario - Game Page/Review
+
+
