@@ -22,14 +22,16 @@
 
 <details><summary>Web</summary>
 
-* Home (Forum) Page <br> 
-
+* Home (Forum) Page & Create Post <br> 
+<img width="1647" alt="Design (10)" src="https://user-images.githubusercontent.com/69367633/230782515-8aa40246-7a82-4b21-a18b-88c6c1f66659.png">
+<img width="1120" alt="Design (11)" src="https://user-images.githubusercontent.com/69367633/230782521-2e4d43f7-c7c9-4a4f-b3e4-16e3466e44c2.png">
 
 </details>
 
 <details><summary>Mobile</summary>
 
 * Home (Forum) Page <br> 
+<img width="616" alt="Design (12)" src="https://user-images.githubusercontent.com/69367633/230782578-3161faa0-e9e6-44fe-ad1e-d6b73609ef84.png">
 
 
 </details>
