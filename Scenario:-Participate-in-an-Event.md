@@ -38,11 +38,13 @@
 
 
 <details>
-<summary>Event</summary>
+<summary>Web</summary>
 <img width="1710" alt="Design" src="https://user-images.githubusercontent.com/68596831/230791248-2d46d8eb-6ef3-483c-9d27-8ee7a47b20e6.png">
+
+
 </details>
 
 <details>
-<summary>Search Event</summary>
+<summary>Mobil</summary>
 <img width="616" alt="Design (2)" src="https://user-images.githubusercontent.com/68596831/230791261-c53cfef4-ae55-49d5-8a39-90160f17dece.png">
 </details>
