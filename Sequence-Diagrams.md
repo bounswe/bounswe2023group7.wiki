@@ -111,7 +111,7 @@
 * Create Review - Ömer Şafak Bebek
 
 
-![Sequence diagram _ CreateReview](https://user-images.githubusercontent.com/75090441/230765518-663bf23e-2a4d-4757-9774-cadc7fefe936.png)
+![Sequence diagram _ CreateReview](https://user-images.githubusercontent.com/75090441/230779005-cfc0b576-53a9-43a9-beea-b6eea25c6340.png)
 
 <br/>
 
