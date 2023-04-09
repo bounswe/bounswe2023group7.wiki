@@ -4,7 +4,7 @@
 * Job: Student
 * Interests: Swimming, programming
 ## Story
-* Ali studies Mathematics in an university in Istanbul. He likes playing games in his free time. Age of Empires (AoE) is his favorite game and he enjoys AoE a lot, unlike his friends, who usually prefer other games. Ali is a very competitive player and quite easily beats his friends even when he is challenged 1vs2. His friends suggest him to join an AoE event nearby in Istanbul and they tell him about the platform.
+* Ali studies Mathematics in a university in Istanbul. He likes playing games in his free time. Age of Empires (AoE) is his favorite game and he enjoys AoE a lot, unlike his friends, who usually prefer other games. Ali is a very competitive player and quite easily beats his friends even when he is challenged 1vs2. His friends suggest him to join an AoE event nearby in Istanbul and they tell him about the platform.
 ## Goals
 * He wants to search AoE events nearby.
 * He wants to participate in an AoE event in the upcoming weeks.
@@ -28,3 +28,17 @@
 * 1.1.4.19. Users shall be able to semantically search events.
 * 1.1.4.20. Users shall be able to filter events by date, location, tag and meeting types which are online and offline.
 * 1.1.4.21. Users shall be able to sort events alphabetically, by date, number of attendee limit, number of comments ascending or descending.
+
+## Mock-ups
+
+<details>
+<summary>Event</summary>
+<img width="1710" alt="Design" src="https://user-images.githubusercontent.com/68596831/230791248-2d46d8eb-6ef3-483c-9d27-8ee7a47b20e6.png">
+</details>
+
+<br/>
+
+<details>
+<summary>Search Event</summary>
+<img width="616" alt="Design (2)" src="https://user-images.githubusercontent.com/68596831/230791261-c53cfef4-ae55-49d5-8a39-90160f17dece.png">
+</details>
