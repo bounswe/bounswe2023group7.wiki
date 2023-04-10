@@ -154,6 +154,8 @@ Our platform will have different parts to provide users a good experience. Users
 * 1.1.3.1.2. Users should be able to give reputation points to the other users.
 * 1.1.3.1.3. Users should be able to follow the other users.
 * 1.1.3.1.4. Users should be able to unfollow the other users.
+* 1.1.3.1.5. Users should be able to block some users.
+* 1.1.3.1.6. Users should be able to unblock some users which they blocked.
 
 
 </details>
