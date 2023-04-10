@@ -44,6 +44,4 @@
 |------------|
 | #1         |
 
-## Additional Information (optional)
-< Further relevant information related to my contributions >
 
