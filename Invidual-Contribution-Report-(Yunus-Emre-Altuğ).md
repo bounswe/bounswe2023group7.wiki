@@ -9,13 +9,21 @@ _To talk about my group, we are the junior and senior students of Boğaziçi Uni
 ## Responsibilities
 | Responsibilities|
 |-----------------|
-| In the first week, we required to create our wiki pages. This and below task required us to learn Markdown also. I revise the page every week to keep track of my effort.     |
-| Secondly, we required to review a Github repository to understand repository logic.      |
-||
-||
-||
-||
-
+| In the first week, we were required to create our wiki pages. This and below task required us to learn Markdown also. I revise the page every week to keep track of my effort.     |
+| Secondly, we were required to review a Github repository to understand repository logic.      |
+| We prepared the ReadMe to have an explanatory content.|
+|I elicitated user requirements, some of them is discussed in group meetings, some of them is what I added. I thought what this platform requires and recorded. |
+|We elicitated non-functional requirements, some of them is discussed in group meetings, some of them is what we added. I thought what this platform requires and recorded.|
+|After observing some redundant sentences, lack of some user requirements and good page organization, we needed to make major revision and made it|
+|Also, system requirements needed to be more detailed. We added more system requirements and change requirement types of some articles.|
+|Additionally, discussed about what non-functional requirements should be added.|
+|I prepared a glossary for requirements for explain words in our platform jargon.|
+|I was assigned to create some of the diagrams which we must do. These were, use case diagram of events, class diagrams of event actions and class diagrams of administration class.|
+|I was assigned to create some of the diagrams which we must do. These were, use case diagram of events, class diagrams of event actions and class diagrams of administration class.|
+|I was assigned to create some of the diagrams which we must do. These were, sequence diagram of events, class diagrams of comment classses.
+|We were assigned to prepare a project plan which contains past and future action of software project.|
+|I was assigned in 7th meeting to take note.|
+|I should prepare an individual report to explain what we have done.| 
 
 ## Main Contributions
 
@@ -28,6 +36,7 @@ _To talk about my group, we are the junior and senior students of Boğaziçi Uni
 | Issues     |
 |------------|
 | #1         |
+
 
 ## Additional Information (optional)
 < Further relevant information related to my contributions >
