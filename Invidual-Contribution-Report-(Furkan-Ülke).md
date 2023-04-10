@@ -33,7 +33,7 @@
 | I reviewed the use case diagrams that I created, and changed some of the relationships that I think they are erronous.  | [Use Case Diagrams](https://github.com/bounswe/bounswe2023group7/wiki/Use-Case-Diagrams) | 20 minutes | [#83](https://github.com/bounswe/bounswe2023group7/issues/83) |
 | I created a user scenario for finding and joining group actions. First, I prepared a story for the scenario. Second, I determined the goals of the user in the scenario. Third, I did set the preconditions. Then, I specified the actions. Finally, I determined the acceptance criterias according to the requirements | [Scenario #1: Join a Group](https://github.com/bounswe/bounswe2023group7/wiki/Scenario-%231:-Join-a-Group) | 90 minutes | [#111](https://github.com/bounswe/bounswe2023group7/issues/111) |
 | I prepared individual report for milestone #1. While doing this, I listed my contributions in detail  | [Invidual Contribution Report Furkan Ülke](https://github.com/bounswe/bounswe2023group7/wiki/Invidual-Contribution-Report-(Furkan-Ülke)) | 150 minutes | [#114](https://github.com/bounswe/bounswe2023group7/issues/114) |
-| ------------------   | -------------- | 15 minutes | [#114](https://github.com/bounswe/bounswe2023group7/issues/114) |
+| I filled the parts of the RAM Table that are related to me. In the table, I marked all the issues which either I am assigned to do or I am mentioned as reviewer. | [RAM Table](https://github.com/bounswe/bounswe2023group7/wiki/Responsibility-Assignment-Matrix-(RAM)) | 15 minutes | [#114](https://github.com/bounswe/bounswe2023group7/issues/114) |
 
 ## Management Related Significant Issues
 
