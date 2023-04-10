@@ -536,4 +536,4 @@ well-organized and effective for the needs of our project.
 
 ## **5.10. Furkan Ülke**<a name="furkan-ulke" />
 
-## **5.11. Güney Yüksel**<a name="guney-yuksel" />
+## **5.11. [Güney Yüksel](https://github.com/bounswe/bounswe2023group7/wiki/Individual-Contribution-Report-(Güney-Yüksel))**<a name="guney-yuksel" />
