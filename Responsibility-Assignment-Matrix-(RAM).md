@@ -1,3 +1,13 @@
+<b><br> C-Contributor </br>
+<br> R-Reviewer </br>
+<br> M-Moderator </br>
+<br> A-Attendee </br>
+<br> T-Note Taker </br>
+<br> N-No contribution </br> </b>
+
+
+
+
 | | Fatma Sena Alçı | Yunus Emre Altuğ | Ömer Şafak Bebek | Melih Gezer | Muhammet Tayyip Kamiloğlu | Hakan Karakuş | Elif Kızılkaya | Marcel Namyslo | Mehmet Tuluyhan Sözen | Furkan Ülke | Güney Yüksel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
 | 1st meeting | A | A | A | A | A | T | M | A | A | A | A | 
