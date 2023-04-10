@@ -41,6 +41,7 @@ I am [Ömer Şafak Bebek](https://github.com/bounswe/bounswe2023group7/wiki/%C3%
 | Prepared list and status of deliverables part of the Milestone1 Report.|[Milestone 1 Report](https://github.com/bounswe/bounswe2023group7/wiki/Milestone-1-Report#milestone-report)| 60 minutes|[#125](https://github.com/bounswe/bounswe2023group7/issues/125)|
 | Wrote Evaluation of Tools part of the Milestone 1 Report except Figma tool.|[Milestone 1 Report](https://github.com/bounswe/bounswe2023group7/wiki/Milestone-1-Report#milestone-report)|150 minutes| [#126](https://github.com/bounswe/bounswe2023group7/issues/126)|
 | Wrote Evaluation of Processes part of the Milestone 1 Report except PS & Customer Meetings & Lectures part.|[Milestone 1 Report](https://github.com/bounswe/bounswe2023group7/wiki/Milestone-1-Report#milestone-report)|120 minutes| [#126](https://github.com/bounswe/bounswe2023group7/issues/126)|
+| Prepared Individual Contribution Report| [Individual Contribution Report](https://github.com/bounswe/bounswe2023group7/wiki/Individual-Contribution-Report-(%C3%96mer-%C5%9Eafak-Bebek))|90 minutes|[#124](https://github.com/bounswe/bounswe2023group7/issues/124)|
 ## Management Related Significant Issues
 
 
