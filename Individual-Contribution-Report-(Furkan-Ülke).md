@@ -21,7 +21,6 @@
 
 | My Contributions     | Link to Work   | Duration           | Related Issues      |
 | ------------------   | -------------- | -------            |-------------------- |
-| Overall Description  | link           | 1 hour 30 minutes  | #1 #2               |
 | I prepared my own personal wiki page according to personal page template.   | [Furkan Ülke](https://github.com/bounswe/bounswe2023group7/wiki/Furkan-Ülke) | 60 minutes | [#1](https://github.com/bounswe/bounswe2023group7/issues/1) |
 | I analyzed the ML-Agents repository as my favorite Github repository. I scanned its issue management procedures and documentation. Then, I listed what I like and dislike about the repo. | [ML - Agents](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Furkan-Ülke)) | 90 minutes | [#3](https://github.com/bounswe/bounswe2023group7/issues/3) [#7](https://github.com/bounswe/bounswe2023group7/issues/7) |
 | I looked over some popular Github repos and inspected their issues and label. Then I added some of labels, that I encounter and think that they are useful, to our project in order to manage issues effectively. | [Labels](https://github.com/bounswe/bounswe2023group7/labels) | 45 minutes | [#17](https://github.com/bounswe/bounswe2023group7/issues/17) |
