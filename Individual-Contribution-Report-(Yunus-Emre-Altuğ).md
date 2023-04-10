@@ -50,7 +50,7 @@
 1. Requirement Draft: The first requirements page which I uploaded.
 2. Requirement: The second requirements page which I, Elif and Sena revised in two meetings and Elif uploaded.
 3. Requirement Revisions: I have made 25 revisions on the page. This amount does not mean anything by itself, because approximately half of the revisions are minor and basic. Therefore, if there is not any problem on the page you can visit history of requirements what we have done from above link:
-> - Some of the revisions are made due to adjusting again desirability of requirements. For instance, some requirements will be more difficult to handle and are not mentioned in description. After consulting them, I made changes. These can be done in two ways: Converting "shall" to "should" in the article, or removing the article.
+> - Some of the revisions were made due to adjusting again desirability of requirements. For instance, some requirements will be more difficult to handle and are not mentioned in description. After consulting them, I made changes. These can be done in two ways: Converting "shall" to "should" in the article, or removing the article.
 > - Some of the revisions were made for adding basic necessary user actions which we forgot to mention. For instance, we thought admin can ban user, but unbanning was forgotten while recording.
 > - Some of the revisions were made for eliminating bad expressions.
 > - Some of the revisions were made for preventing contradiction between articles. 
