@@ -54,13 +54,13 @@
 
 * User signs up. 
 <br>
-<img width="600" alt="SignUpMobile" src="https://user-images.githubusercontent.com/93437869/230901063-77d4a291-ca00-4335-835e-c1a63cf883ab.png">
+<img width="300" alt="SignUpMobile" src="https://user-images.githubusercontent.com/93437869/230901063-77d4a291-ca00-4335-835e-c1a63cf883ab.png">
 <br/>
 
 
 * User searches for events thaat she/he is interested.
 <br>
-<img width="600" alt="EventsMobile" src="https://user-images.githubusercontent.com/93437869/230901253-ae32c724-2f3f-4941-b209-3bda5f9198fe.png">
+<img width="300" alt="EventsMobile" src="https://user-images.githubusercontent.com/93437869/230901253-ae32c724-2f3f-4941-b209-3bda5f9198fe.png">
 <br/>
 
 
