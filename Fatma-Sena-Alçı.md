@@ -100,8 +100,8 @@ I love to watch films, play games and travel. Also, I love to go to the gym.
 | ------------------   | -------------- | -------  | -------| --------|
 | Attended meeting 5 | Organizational | 1 hour 30 minutes | [link](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%235-(30.03.2023))| |
 | Use Case Diagram- Manage forum   | Design | 2 hours  | |  [#66](https://github.com/bounswe/bounswe2023group7/issues/66)|
-| Class Diagram- Post   | Design | 1 hour  | | [#67](https://github.com/bounswe/bounswe2023group7/issues/67)|
-| Class Diagram- Tag   | Design | 15 minutes  | | [#68](https://github.com/bounswe/bounswe2023group7/issues/68)|
+| Class Diagram- Post   | Design | 1 hour 30 minutes  | | [#67](https://github.com/bounswe/bounswe2023group7/issues/67)|
+| Class Diagram- Tag   | Design | 30 minutes  | | [#68](https://github.com/bounswe/bounswe2023group7/issues/68)|
 | Milestone Report Draft | Documentation | 3 hours 30 minutes | |[#79](https://github.com/bounswe/bounswe2023group7/issues/79) |
 | RAM Draft and filling it fully | Documentation | 5 hours | |[#90](https://github.com/bounswe/bounswe2023group7/issues/90)|
 
