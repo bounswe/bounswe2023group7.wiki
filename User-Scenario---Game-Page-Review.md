@@ -39,11 +39,11 @@
 <details>
 <summary> Web </summary> 
 
-User Opened the Game Page.
+User opens the Game Page.
 
 ![GameProfileWeb](https://user-images.githubusercontent.com/93437869/230897432-9abfbd0b-c6ad-4004-82fe-4cd4f22bf8e6.png)
 
-User Added Reviews After Clicking On the "Create Review" Button.
+User adds reviews after clicking on the "Create Review" button.
 
 ![CreateReviewWeb](https://user-images.githubusercontent.com/93437869/230897352-7d35d90d-d08b-4eb7-a03d-a274f07b534c.png)
 
@@ -52,7 +52,7 @@ User Added Reviews After Clicking On the "Create Review" Button.
 <details>
 <summary> Mobile </summary> 
 
-User opened The Web Page.
+User opens The Web Page.
 
 ![GameReviewMobile](https://user-images.githubusercontent.com/93437869/230897640-d9bc5bb7-6d33-43e1-b410-2a84d452c1d6.png)
 
