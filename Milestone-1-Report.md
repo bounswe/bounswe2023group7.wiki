@@ -14,5 +14,5 @@
 You can access our work from this [link](https://github.com/bounswe/bounswe2023group7/wiki/Project-Plan).
 
 ## RAM
-## Communication plan
+## [Communication plan](https://github.com/bounswe/bounswe2023group7/wiki/Communication-Plan)
 ## Milestone report
