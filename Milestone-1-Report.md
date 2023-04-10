@@ -1,7 +1,7 @@
 # Milestone 1 Deliverables
 
 ## Requirements
-* Software Requirement Specification
+* [Software Requirement Specification](https://github.com/bounswe/bounswe2023group7/wiki/Requirements)
 * User Scenarios
 * Mock-ups
 
