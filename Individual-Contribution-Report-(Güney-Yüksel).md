@@ -6,7 +6,7 @@
 | In the first days of the lectured I was tasked with creating a page about myself and create another page about a repository or an API that I'm interested in|
 | I was tasked with creating a research page on mockups |
 | I was tasked with making a class diagram on Search Engine |
-| I was the reviewer on the issues [#55](https://github.com/bounswe/bounswe2023group7/issues/55) [#65](https://github.com/bounswe/bounswe2023group7/issues/65) [#95](https://github.com/bounswe/bounswe2023group7/issues/95) [#111](https://github.com/bounswe/bounswe2023group7/issues/111)|
+| I was the reviewer on the issues [#55](https://github.com/bounswe/bounswe2023group7/issues/55) [#65](https://github.com/bounswe/bounswe2023group7/issues/65) [#95](https://github.com/bounswe/bounswe2023group7/issues/95) [#111](https://github.com/bounswe/bounswe2023group7/issues/111) [#116](https://github.com/bounswe/bounswe2023group7/issues/116) [#120](https://github.com/bounswe/bounswe2023group7/issues/120) [#111](https://github.com/bounswe/bounswe2023group7/issues/126) |
 | I was tasked with creating a scenario on gamepage/reviews |
 | I was tasked with writing the Introduction section on Milestone Report |
 | I was tasked with writing the Introduction section on Requirements |
@@ -24,6 +24,7 @@
 | Scenario | [User Scenario Game Page Review](https://github.com/bounswe/bounswe2023group7/wiki/User-Scenario---Game-Page-Review) | 20 minutes | [#100](https://github.com/bounswe/bounswe2023group7/issues/100) |
 | Mileston Report Introduction | It's in our report | 30 minutes | [#93](https://github.com/bounswe/bounswe2023group7/issues/93) |
 | Requirement Introduction | [Requirements - Introduction](https://github.com/bounswe/bounswe2023group7/wiki/Requirements#introduction) | 20 minutes | [#115](https://github.com/bounswe/bounswe2023group7/issues/115) |
+| Individual Report | [Individual Contribution Report](https://github.com/bounswe/bounswe2023group7/wiki/Individual-Contribution-Report-(Güney-Yüksel)) | 30 minutes | [#113](https://github.com/bounswe/bounswe2023group7/issues/113) |
 
 
 ## Management Related Significant Issues
