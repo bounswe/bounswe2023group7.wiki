@@ -3,7 +3,6 @@
 ***
 
 # Software Requirements Specification for Game Community Platform
-**Version**: 0.1
 
 **Date**: 2023/03/19
 
@@ -28,17 +27,20 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 
 # Introduction
 
-<details><summary>Purpose</summary>
+<details><summary> <b> Purpose </b> </summary>
+<br>
 Our purpose with this project is to create an online gaming platform where gamers can do various activites. Our algorithm will provide users to find numerous like-minded companion(s) on said activities.
 </details>
 
-<details><summary>Document conventions</summary>
+<details><summary><b>Document conventions </b></summary>
+<br>
 The reqiurements constructed as the format "a.b.c.d", a, b, c and d being integers. When we add a new requirement, the part corresponding to its value increments by one. For example in "1.2.3.3. System shall notify the user when another user follows the user." The main 'a' part is "1 Functional Requirements" the second 'b' part is its subtitle "1.2 System Requirements" and the 'c' part is the previous' subtitle "1.2.3 Notifications". The requirement 1.2.3.3 is the 3rd one under that specific subtitle.
 
 </details>
 
-<details><summary>Product scope </summary>
-Our platform will have different parts to provide users a good experience. Users will be able to create their own profile page. They will be able to message, follow, unfollow other users. They'll be able to attend various events and create/participate in certain groups. The platform will also have admins to keep the platform in check. Further detail is explained in the Requirements part below.
+<details><summary><b>Product scope </b></summary>
+<br>
+Our platform will have different parts to provide users a good experience. Users will be able to create their own profile page. They will be able to follow, unfollow other users. They'll be able to attend various events and create/participate in certain groups. The platform will also have admins to keep the platform in check. Further detail is explained in the Requirements part below.
 
 </details>
 
@@ -67,7 +69,7 @@ Our platform will have different parts to provide users a good experience. Users
 * 1.1.1.2.2. Users shall be able to logout.
 * 1.1.1.2.3. Users should be able to keep accounts signed in for a week.
 * 1.1.1.2.4. Users shall be able to sign in without validation when they requested to be remembered with the “Remember Me” option.
-<details><summary> 1.1.1.2.5 Password</summary>
+<details><summary> 1.1.1.2.5. Password</summary>
 
 * 1.1.1.2.5.1. Users shall be able to change their password.
 * 1.1.1.2.5.2. Users shall be able to reset their password.
@@ -148,14 +150,10 @@ Our platform will have different parts to provide users a good experience. Users
 
 <details><summary>1.1.3.1. User-User Interaction</summary>
 
-* 1.1.3.1.1. Users should be able to message the other users.
-* 1.1.3.1.2. Users should be able to inhibit message receiving.
-* 1.1.3.1.3. Users shall be able to view the other user’s profiles.
-* 1.1.3.1.4. Users should be able to give reputation points to the other users.
-* 1.1.3.1.5. Users should be able to follow the other users.
-* 1.1.3.1.6. Users should be able to unfollow the other users.
-* 1.1.3.1.7. Users should be able to block some users not to receive message from them.
-* 1.1.3.1.8. Users should be able to unblock some users which they blocked to receive messages from them.
+* 1.1.3.1.1. Users shall be able to view the other user’s profiles.
+* 1.1.3.1.2. Users should be able to give reputation points to the other users.
+* 1.1.3.1.3. Users should be able to follow the other users.
+* 1.1.3.1.4. Users should be able to unfollow the other users.
 
 
 </details>
@@ -205,8 +203,8 @@ Our platform will have different parts to provide users a good experience. Users
 * 1.1.3.2.3.7. Users and guests shall be able to view upcoming titles.
 * 1.1.3.2.3.8. Users shall be able to comment on the upcomimg titles.
 * 1.1.3.2.3.9. Users shall be able to like or dislike title post and comments.
-* 1.1.3.2.3.9. Users shall be able to cite and comment on the other comments.
-* 1.1.3.2.3.9. Users shall be able to edit their comments.
+* 1.1.3.2.3.10. Users shall be able to cite and comment on the other comments.
+* 1.1.3.2.3.11. Users shall be able to edit their comments.
 
 </blockquote></details>
 
@@ -256,7 +254,7 @@ Our platform will have different parts to provide users a good experience. Users
 
 <details><summary>1.1.5.  Administration</summary><blockquote>
 
-* 1.1.5.1. Admins shall be able to ban the users from posting, commenting, and messaging due to illegal behavior.
+* 1.1.5.1. Admins shall be able to ban the users from posting, commenting, due to illegal behavior.
 * 1.1.5.2. Admins shall be able to unban the banned users.
 * 1.1.5.3. Admins shall be able to delete a user account due to illegal behavior.
 * 1.1.5.4. Admins shall be able to delete a thread and a post.
@@ -314,14 +312,13 @@ Our platform will have different parts to provide users a good experience. Users
 
 <details><summary>1.2.2. Search </summary><blockquote>
 
-*  1.2.2.1. System shall allow users to search for forum thread, subforum, forum comment, message, upcoming titles, gaming communities-groups, users, and events.
-* 1.2.2.2. System shall allow the user to filter the search for the users, games, posts, events and tags.
+* 1.2.2.1. System shall allow users to search for forum thread, subforum, forum comment, upcoming titles, gaming communities-groups, users, and events.
+* 1.2.2.2. System shall allow the user to filter the search for the users, games, events and tags.
 * 1.2.2.3. System shall allow users to use sorting features ascending or descending.
-* 1.2.2.4. System shall allow users to sort the threads, alphabetically, by first post date, by last post date,by number of comments, by number of likes in threads.
-* 1.2.2.5. System shall allow users to sort the comments by date, by number of replies for the comment.
-* 1.2.2.6. System should allow users to sort the messages by date.
-* 1.2.2.7. System shall allow users to sort upcoming titles by post date or launch date.
-* 1.2.2.8. System shall allow users to sort events by date or number of participants.
+* 1.2.2.4. System shall allow users to sort the threads, alphabetically, by first post date, by last post date,by number of comments in threads.
+* 1.2.2.5. System shall allow users to sort the comments by date, number of replies and difference of upvotes and downvotes for the comment.
+* 1.2.2.6. System shall allow users to sort upcoming titles by post date or launch date.
+* 1.2.2.7. System shall allow users to sort events by date or number of participants.
 
  </blockquote></details>
 
@@ -332,8 +329,7 @@ Our platform will have different parts to provide users a good experience. Users
 * 1.2.3.3. System shall notify the user when another user follows the user.
 * 1.2.3.4. System shall send notifications to the user about other users' posts for which the user has previously turned on notifications.
 * 1.2.3.5. System shall send notification to user for update in game profile which user has followed.
-* 1.2.3.6. System should send notification to user when user receives message.
-* 1.2.3.7. System should send notification to user when user is given reputation point.
+* 1.2.3.6. System should send notification to user when user is given reputation point.
 
 </blockquote></details>
 
@@ -409,8 +405,8 @@ Our platform will have different parts to provide users a good experience. Users
 
 <details><summary>2.4.  Compatibility </summary><blockquote>
 
-* 2.4.1 The mobile application of the platform shall run on Android 7.93.4 and above.
-* 2.4.2 The web site shall support at least one of the following browsers: Edge, Safari, Chrome, Firefox, any browser based on Webkit / Chromium engines and Tor network.
+* 2.4.1. The mobile application of the platform shall run on Android 7.93.4 and above.
+* 2.4.2. The web site shall support at least one of the following browsers: Edge, Safari, Chrome, Firefox, any browser based on Webkit / Chromium engines and Tor network.
 
 </details>
 
