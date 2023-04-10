@@ -21,7 +21,7 @@
 | I researched and documented similar projects | [GameFAQs and IGN](https://github.com/bounswe/bounswe2023group7/wiki/IGN-and-GameFAQs) | 3 hours | [#28](https://github.com/bounswe/bounswe2023group7/issues/28) |
 | I prepared sequence diagram for search | [Search Sequence Diagram](https://github.com/bounswe/bounswe2023group7/wiki/Sequence-Diagrams) | 1 hour | [#91](https://github.com/bounswe/bounswe2023group7/issues/91) |
 | I created scenario for participating in an event | [Scenario - Event](https://github.com/bounswe/bounswe2023group7/wiki/Scenario:-Participate-in-an-Event) | 90 minutes | [#118](https://github.com/bounswe/bounswe2023group7/issues/118) |
-| I created my individual report | [Individual Report](https://github.com/bounswe/bounswe2023group7/wiki/Individiual-Contribution-Report-(Hakan-Karakuş)) | 90 minutes | [#116](https://github.com/bounswe/bounswe2023group7/issues/116) |
+| I created my individual report | [Individual Report](https://github.com/bounswe/bounswe2023group7/wiki/Individual-Contribution-Report-(Hakan-Karakuş)) | 90 minutes | [#116](https://github.com/bounswe/bounswe2023group7/issues/116) |
 
 ## Management Related Significant Issues
 
