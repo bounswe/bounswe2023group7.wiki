@@ -14,6 +14,7 @@
 You can access our project plan from this [link](https://github.com/bounswe/bounswe2023group7/wiki/Project-Plan).
 
 ## RAM
+You can access our Responsibility Assignment Matrix (RAM) from this [link](https://github.com/bounswe/bounswe2023group7/wiki/Responsibility-Assignment-Matrix-(RAM)).
 ## Communication Plan
 You can access our communication plan using this [link](https://github.com/bounswe/bounswe2023group7/wiki/Communication-Plan).
 ## Milestone Report
