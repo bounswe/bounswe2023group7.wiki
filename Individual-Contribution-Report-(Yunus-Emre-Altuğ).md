@@ -1,6 +1,5 @@
 ## Member: Yunus Emre Altuğ
-
-Group 7
+## Group: Group 7
 
 ## Responsibilities
 | Responsibilities|
