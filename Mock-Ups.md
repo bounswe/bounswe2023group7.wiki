@@ -5,10 +5,10 @@
 <details><summary>Web</summary>
 
 * Login Page <br> 
-<img width="900" alt="login web" src="https://user-images.githubusercontent.com/69367633/230896745-3d5242fd-2335-4323-9591-d03f595b4155.png">
+<img width="750" alt="login web" src="https://user-images.githubusercontent.com/69367633/230896745-3d5242fd-2335-4323-9591-d03f595b4155.png">
 
 * Sign up Page <br>
-<img width="900" alt="sign up web" src="https://user-images.githubusercontent.com/69367633/230895206-9fa06a6a-9950-420d-afb3-c01cfe76c72b.png">
+<img width="750" alt="sign up web" src="https://user-images.githubusercontent.com/69367633/230895206-9fa06a6a-9950-420d-afb3-c01cfe76c72b.png">
 
 </details>
 
@@ -27,7 +27,7 @@
 <details><summary>Web</summary>
 
 * Home (Forum) Page <br> 
-<img width="900" alt="forum web" src="https://user-images.githubusercontent.com/69367633/230897135-b7b26926-a9ae-45c8-8728-3701e37191f7.png">
+<img width="750" alt="forum web" src="https://user-images.githubusercontent.com/69367633/230897135-b7b26926-a9ae-45c8-8728-3701e37191f7.png">
 
 * Create Post
 <img width="450" alt="create post" src="https://user-images.githubusercontent.com/69367633/230897171-c1fb1324-4cf8-4db7-8479-9129a4bfedc9.png">
@@ -46,7 +46,7 @@
 <details><summary>Web</summary>
 
 * User Profile Page <br> 
-<img width="900" alt="user profile web" src="https://user-images.githubusercontent.com/69367633/230898362-096200fb-c7d8-4dda-a9f2-36ce9c82f3f0.png">
+<img width="750" alt="user profile web" src="https://user-images.githubusercontent.com/69367633/230898362-096200fb-c7d8-4dda-a9f2-36ce9c82f3f0.png">
 
 
 </details>
@@ -64,7 +64,7 @@
 <details><summary>Web</summary>
 
 * Games Page <br> 
-<img width="900" alt="games web" src="https://user-images.githubusercontent.com/69367633/230898541-ce3ef667-5dc8-44a0-ace3-0dbbfb38d0b4.png">
+<img width="750" alt="games web" src="https://user-images.githubusercontent.com/69367633/230898541-ce3ef667-5dc8-44a0-ace3-0dbbfb38d0b4.png">
 
 
 
@@ -84,7 +84,7 @@
 <details><summary>Web</summary>
 
 * Game Profile Page <br> 
-<img width="900" alt="game profile web" src="https://user-images.githubusercontent.com/69367633/230899505-6eb3cf4c-f520-4e27-a402-36695650c0cd.png">
+<img width="750" alt="game profile web" src="https://user-images.githubusercontent.com/69367633/230899505-6eb3cf4c-f520-4e27-a402-36695650c0cd.png">
 
 
 * Create Review <br> 
@@ -107,7 +107,7 @@
 
 * Events Page <br> 
 
-<img width="900" alt="event web" src="https://user-images.githubusercontent.com/69367633/230900057-4f84cea6-7e8f-446e-aa3e-74c51ed3c2a6.png">
+<img width="750" alt="event web" src="https://user-images.githubusercontent.com/69367633/230900057-4f84cea6-7e8f-446e-aa3e-74c51ed3c2a6.png">
 
 * Create Event <br>
 <img width="450" alt="create event" src="https://user-images.githubusercontent.com/69367633/230900106-edb61f94-97dd-4ceb-9aea-744f00d3c8af.png">
@@ -127,8 +127,12 @@
 
 <details><summary>Web</summary>
 
-* Find Group & Create Group <br> <img width="816" alt="Design (3)" src="https://user-images.githubusercontent.com/70536420/230781109-a7f616f1-dd3b-4594-aa3f-50c65e76b627.png">
-* In group <br> <img width="816" alt="Design (2)" src="https://user-images.githubusercontent.com/70536420/230781095-8ebd9c2e-49ce-43ba-b975-f3e7e93ec613.png">
+* Find Group & Create Group <br> 
+<img width="750" alt="find group web" src="https://user-images.githubusercontent.com/69367633/230901289-06eba7d3-f030-4d90-94b8-5a6fe0f56a6a.png">
+
+* In group <br> 
+<img width="750" alt="in group web" src="https://user-images.githubusercontent.com/69367633/230901313-5a40e015-fffb-4f83-8989-389cb34281ec.png">
+
 
 
 
@@ -136,9 +140,14 @@
 </details>
 <details><summary>Mobile</summary>
 
-* Find Group & Create Group <br> <img width="616" alt="Design (4)" src="https://user-images.githubusercontent.com/70536420/230781230-9966d5f7-96e0-4816-b723-04b182572c70.png">
+* Find Group & Create Group <br> 
+<img width="240" alt="find group mobil" src="https://user-images.githubusercontent.com/69367633/230901902-236821e9-429e-4843-a3da-ed1061839317.png">
 
-* In Group <br> <img width="616" alt="Design (5)" src="https://user-images.githubusercontent.com/70536420/230781234-739a3527-e3e7-4be8-a653-e9ea744fb01d.png">
+
+
+* In Group <br> 
+<img width="240" alt="in group mobil" src="https://user-images.githubusercontent.com/69367633/230901383-1c14ae8b-116a-4a03-8b6c-258497537a20.png">
+
 
 
 <br/>
