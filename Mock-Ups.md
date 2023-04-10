@@ -5,18 +5,20 @@
 <details><summary>Web</summary>
 
 * Login Page <br> 
-<img width="900" alt="login web" src="https://user-images.githubusercontent.com/69367633/230894726-81355d96-7a11-4a9a-9cba-ff9a65c2535b.png">
+<img width="900" alt="login web" src="https://user-images.githubusercontent.com/69367633/230896745-3d5242fd-2335-4323-9591-d03f595b4155.png">
 
 * Sign up Page <br>
-<img width="1800" alt="sign up web" src="https://user-images.githubusercontent.com/69367633/230895206-9fa06a6a-9950-420d-afb3-c01cfe76c72b.png">
+<img width="900" alt="sign up web" src="https://user-images.githubusercontent.com/69367633/230895206-9fa06a6a-9950-420d-afb3-c01cfe76c72b.png">
 
 </details>
 
 <details><summary>Mobile</summary>
 
 * Login Page <br> 
-<img width="1016" alt="Design (7)" src="https://user-images.githubusercontent.com/70536420/230781486-92556b54-323e-4cf6-826d-3adb472ab3a0.png">
+<img width="240" alt="login mobil" src="https://user-images.githubusercontent.com/69367633/230896889-97259fe0-64cd-4836-bb21-0c2e1e172c3b.png">
 
+* Sign up Page
+<img width="240" alt="sign up mobil" src="https://user-images.githubusercontent.com/69367633/230897009-bb763c81-76fe-4674-8515-1f8d10fcb06a.png">
 
 </details>
 
@@ -24,17 +26,18 @@
 
 <details><summary>Web</summary>
 
-* Home (Forum) Page & Create Post <br> 
-<img width="1647" alt="Design (10)" src="https://user-images.githubusercontent.com/69367633/230782515-8aa40246-7a82-4b21-a18b-88c6c1f66659.png">
-<img width="1120" alt="Design (11)" src="https://user-images.githubusercontent.com/69367633/230782521-2e4d43f7-c7c9-4a4f-b3e4-16e3466e44c2.png">
+* Home (Forum) Page <br> 
+<img width="900" alt="forum web" src="https://user-images.githubusercontent.com/69367633/230897135-b7b26926-a9ae-45c8-8728-3701e37191f7.png">
+
+* Create Post
+<img width="450" alt="create post" src="https://user-images.githubusercontent.com/69367633/230897171-c1fb1324-4cf8-4db7-8479-9129a4bfedc9.png">
 
 </details>
 
 <details><summary>Mobile</summary>
 
-* Home (Forum) Page <br> 
-<img width="616" alt="Design (12)" src="https://user-images.githubusercontent.com/69367633/230782578-3161faa0-e9e6-44fe-ad1e-d6b73609ef84.png">
-
+* Home (Forum) Page & Create Post <br> 
+<img width="240" alt="forum mobil" src="https://user-images.githubusercontent.com/69367633/230897251-f842f9d1-c5a7-45e6-b3ca-78ef81bd5da4.png">
 
 </details>
 
@@ -43,6 +46,7 @@
 <details><summary>Web</summary>
 
 * User Profile Page <br> 
+<img width="900" alt="user profile web" src="https://user-images.githubusercontent.com/69367633/230898362-096200fb-c7d8-4dda-a9f2-36ce9c82f3f0.png">
 
 
 </details>
@@ -50,6 +54,7 @@
 <details><summary>Mobile</summary>
 
 * User Profile Page <br> 
+<img width="240" alt="user profile mobil" src="https://user-images.githubusercontent.com/69367633/230897398-040e0c5e-05e5-443a-b12a-d107f21115c4.png">
 
 
 </details>
@@ -59,6 +64,8 @@
 <details><summary>Web</summary>
 
 * Games Page <br> 
+<img width="900" alt="games web" src="https://user-images.githubusercontent.com/69367633/230898541-ce3ef667-5dc8-44a0-ace3-0dbbfb38d0b4.png">
+
 
 
 </details>
@@ -66,6 +73,7 @@
 <details><summary>Mobile</summary>
 
 * Games Page <br> 
+<img width="240" alt="games mobil" src="https://user-images.githubusercontent.com/69367633/230898684-172616b8-5ddb-49fc-a919-84a31258fc73.png">
 
 
 </details>
