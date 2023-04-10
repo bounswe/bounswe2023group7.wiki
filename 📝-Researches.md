@@ -30,7 +30,7 @@
 
 + [Mock-Up Research](https://github.com/bounswe/bounswe2023group7/wiki/Mock-Up-Research)
 + [JoyFreak (Similar Project)](https://github.com/bounswe/bounswe2023group7/wiki/JoyFreak)
-+ [Web3 Annotation Model](https://github.com/bounswe/bounswe2023group7/wiki/Web3-Annotation-Model)
-+ [Geotagging](https://github.com/bounswe/bounswe2023group7/wiki/Geotagging)
 + [IGN and GameFAQs (Similar Projects)](https://github.com/bounswe/bounswe2023group7/wiki/IGN-and-GameFAQs)
++ [Web3 Annotation Model](https://github.com/bounswe/bounswe2023group7/wiki/Web3-Annotation-Model)
 + [Semantic Search](https://github.com/bounswe/bounswe2023group7/wiki/Semantic-Search)
++ [Geotagging](https://github.com/bounswe/bounswe2023group7/wiki/Geotagging)
