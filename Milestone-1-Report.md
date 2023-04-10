@@ -11,7 +11,7 @@
 * Sequence Diagrams
 
 ## [Project Plan](https://github.com/bounswe/bounswe2023group7/wiki/Project-Plan)
-# Project Plan of Our Software Project
+### Project Plan of Our Software Project
 
 <details><summary> Week 1 and Week 2 </summary>
 <br>
