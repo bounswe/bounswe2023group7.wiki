@@ -58,7 +58,7 @@
 <br/>
 
 
-* User searches for events thaat she/he is interested.
+* User searches for events that she/he is interested.
 <br>
 <img width="300" alt="EventsMobile" src="https://user-images.githubusercontent.com/93437869/230901253-ae32c724-2f3f-4941-b209-3bda5f9198fe.png">
 <br/>
