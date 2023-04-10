@@ -111,7 +111,7 @@ I am interested in every subdomain of history. Also, getting lost in the Tolkien
 | Attended Meeting 7 | Organizational | [Meeting #7](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%237-(08.04.2023)) |  | 90 minutes |
 | Creating user scenario for finding and joining a group actions  | Design | [Scenario #1: Join a Group](https://github.com/bounswe/bounswe2023group7/wiki/Scenario-%231:-Join-a-Group) | [#111](https://github.com/bounswe/bounswe2023group7/issues/111) | 75 minutes |
 | Preparing individual report | Milestone | [Individual Report - Furkan Ülke](https://github.com/bounswe/bounswe2023group7/wiki/Individual-Contribution-Report-(Furkan-Ülke))| [#114](https://github.com/bounswe/bounswe2023group7/issues/114) | 150 minutes |
-| Filling RAM Table  | Milestone | [Individual Report - Furkan Ülke](https://github.com/bounswe/bounswe2023group7/wiki/Invidual-Contribution-Report-(Furkan-Ülke)) | [#114](https://github.com/bounswe/bounswe2023group7/issues/114) | 15 minutes |
+| Filling RAM Table  | Milestone | [RAM Table](https://github.com/bounswe/bounswe2023group7/wiki/Responsibility-Assignment-Matrix-(RAM)) | [#114](https://github.com/bounswe/bounswe2023group7/issues/114) | 15 minutes |
 
 
 </details>
