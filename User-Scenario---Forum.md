@@ -34,7 +34,7 @@
 <br/>
 
 
-* Sign up 
+* User signs up the forum. 
 <br>
 
 <img width="655" alt="SignUpWeb" src="https://user-images.githubusercontent.com/93437869/230899814-054fa77f-7d82-4e14-a889-d36724154636.png">
@@ -42,13 +42,13 @@
 <br/>
 
 
-* Log in <br>
+* User logs in. <br>
 
 <img width="655" alt="LogInWeb" src="https://user-images.githubusercontent.com/93437869/230899911-e1758af8-b0b8-41e8-8df5-7c55f582847f.png">
 
 <br/>
 
-* Home page <br>
+* User is directed to the home page and cann see the forum. <br>
 <img width="613" alt="Screenshot 2023-04-10 at 13 03 54" src="https://user-images.githubusercontent.com/75090441/230880759-190006a6-e169-4e0e-90a4-c3404c76bc6a.png">
 
 </details>
@@ -58,23 +58,18 @@
 <summary>Mobile</summary>
 <br/>
 
-* Sign up <br>
+* User signs up the forum. <br>
 <img width="196" alt="Screenshot 2023-04-10 at 13 05 03" src="https://user-images.githubusercontent.com/75090441/230880955-217443cc-7009-40e3-a048-7927ddbbcc31.png">
 <br/>
 
-* Log in <br>
+* User logs in. <br>
 <img width="196" alt="LogInMobile" src="https://user-images.githubusercontent.com/93437869/230900154-0baf7340-a195-4035-a133-a1a3731565d1.png">
 <br/>
 
 
 
-* Home Page <br>
+*  User is directed to the home page and cann see the forum. <br>
 <img width="296" alt="Screenshot 2023-04-10 at 13 06 41" src="https://user-images.githubusercontent.com/75090441/230881209-8af0b7de-814e-4c58-8f4a-49589577f102.png">
-
-
-
-
-
 
 </details>
 
