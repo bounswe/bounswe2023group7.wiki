@@ -15,6 +15,13 @@ Our gaming platform connects users, developers, and e-sports competitors for col
 - [*Muhammet Tayyip Kamiloğlu*](https://github.com/bounswe/bounswe2023group7/wiki/Muhammet-Tayyip-Kamilo%C4%9Flu)
 - [*Ömer Şafak Bebek*](https://github.com/bounswe/bounswe2023group7/wiki/%C3%96mer-%C5%9Eafak-Bebek)
 - [*Yunus Emre Altuğ*](https://github.com/bounswe/bounswe2023group7/wiki/Yunus-Emre-Altu%C4%9F)
+## [📅 Project Plan](https://github.com/bounswe/bounswe2023group7/wiki/Project-Plan)
+## :telephone_receiver: [Communication Plan](https://github.com/bounswe/bounswe2023group7/wiki/Communication-Plan)
+## [📝 Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2023group7/wiki/Responsibility-Assignment-Matrix-(RAM))
+##  📦 Deliverables
+
+* [Milestone 1 Report](https://github.com/bounswe/bounswe2023group7/wiki/Milestone-1-Report)
+
 ## 📓 Meeting Notes of 352
 * [Meeting #1 (05.03.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%231-(05.03.2023))
 * [Customer Meeting #1 (09.03.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Customer-Meeting-%231-(09.03.2023))
@@ -43,8 +50,21 @@ Our gaming platform connects users, developers, and e-sports competitors for col
 * APIs
     + [Youtube API](https://github.com/bounswe/bounswe2023group7/wiki/Youtube-Api-(Melih-Gezer))
     + [Clash of Clans API](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-API-(%C3%96mer-%C5%9Eafak-Bebek))
+* Research Topics Related to Our Project
+    + [Mock-Up Research](https://github.com/bounswe/bounswe2023group7/wiki/Mock-Up-Research)
+    + [JoyFreak (Similar Project)](https://github.com/bounswe/bounswe2023group7/wiki/JoyFreak) 
+    + [IGN and GameFAQs (Similar Projects)](https://github.com/bounswe/bounswe2023group7/wiki/IGN-and-GameFAQs)
+    + [Web3 Annotation Model](https://github.com/bounswe/bounswe2023group7/wiki/Web3-Annotation-Model)
+    + [Semantic Search](https://github.com/bounswe/bounswe2023group7/wiki/Semantic-Search)  
+    + [Geotagging](https://github.com/bounswe/bounswe2023group7/wiki/Geotagging)
+
+## 📈 Diagrams
+* [Use Case Diagrams](https://github.com/bounswe/bounswe2023group7/wiki/Use-Case-Diagrams)
+* [Class Diagrams](https://github.com/bounswe/bounswe2023group7/wiki/Class-Diagrams)
+* [Sequence Diagrams](https://github.com/bounswe/bounswe2023group7/wiki/Sequence-Diagrams)
 
 
-
-
+## :hammer_and_wrench: User Scenarios and Mockups
+* [Mockups](https://github.com/bounswe/bounswe2023group7/wiki/Mock-Ups)
+* [User Scenarios](https://github.com/bounswe/bounswe2023group7/wiki/User-Scenarios)
 
