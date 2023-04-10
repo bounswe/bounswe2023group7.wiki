@@ -45,12 +45,14 @@
 
 * Find Group <br>
 
-<img width="816" alt="Design (2)" src="https://user-images.githubusercontent.com/69367633/230779142-d6edbcbe-fb31-40d3-90ba-8f73f55356ff.png">
+<img width="816" alt="Design (2)" src="https://user-images.githubusercontent.com/93437869/230898090-94eb379e-d2cb-4e2d-902d-28a735415375.png">
+
 
 <br/>
 
 * In Group <br>
-<img width="816" alt="Design (3)" src="https://user-images.githubusercontent.com/69367633/230779168-6a26c4aa-86e9-4a06-ae6e-26cf014c00e3.png">
+
+<img width="816" alt="Design (3)" src="https://user-images.githubusercontent.com/93437869/230898146-5186b757-b57d-4bff-861a-5504167ac984.png">
 
 </details>
 
@@ -61,14 +63,14 @@
 
 * Find Group <br>
 
-<img width="616" alt="Design (4)" src="https://user-images.githubusercontent.com/69367633/230779640-02517434-cc78-4f68-b7b4-ad777b8bba16.png">
+
+<img width="616" alt="Design (4)" src="https://user-images.githubusercontent.com/93437869/230898310-653b466e-4ab5-4f3c-91e9-4c7bc86ed39b.png">
 
 
 <br/>
 
 * In Group <br>
-<img width="616" alt="Design (5)" src="https://user-images.githubusercontent.com/69367633/230779660-3f881387-8b3a-45ec-ac49-2b25199be877.png">
-
+<img width="616" alt="Design (5)" src="https://user-images.githubusercontent.com/93437869/230898413-d4750fd3-e044-479c-a355-8b045a49bff1.png">
 
 </details>
 
