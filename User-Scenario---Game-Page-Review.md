@@ -38,12 +38,25 @@
 
 <details>
 <summary> Web </summary> 
-<img width="900" alt="Design (4)" src="https://user-images.githubusercontent.com/70536420/230781798-d76529fc-28e7-4304-9e3c-b48c87c4afb9.png">
+
+User Opened the Game Page.
+
+![GameProfileWeb](https://user-images.githubusercontent.com/93437869/230897432-9abfbd0b-c6ad-4004-82fe-4cd4f22bf8e6.png)
+
+User Added Reviews After Clicking On the "Create Review" Button.
+
+![CreateReviewWeb](https://user-images.githubusercontent.com/93437869/230897352-7d35d90d-d08b-4eb7-a03d-a274f07b534c.png)
+
 </details>
 
 <details>
 <summary> Mobile </summary> 
-<img width="400" alt="Design (4)" src="https://user-images.githubusercontent.com/70536420/230781806-5ab178c9-a8c8-4674-8e16-4db597e148d6.png">
+
+User opened The Web Page.
+
+![GameReviewMobile](https://user-images.githubusercontent.com/93437869/230897640-d9bc5bb7-6d33-43e1-b410-2a84d452c1d6.png)
+
+
 </details>
 
 
