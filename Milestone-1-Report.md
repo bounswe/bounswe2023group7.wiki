@@ -100,32 +100,32 @@ The Game Forum Project
 
 [5. Individual Contribution Reports](#individual-contribution-reports)
 
-> [5.1. Fatma Sena Alçı ](#fatma-sena-alçı)
+> [5.1. Fatma Sena Alçı ](#fatma-sena-alci)
 >
-> [5.2. Yunus Emre Altuğ](#yunus-emre-altuğ)
+> [5.2. Yunus Emre Altuğ](#yunus-emre-altug)
 >
-> [5.3. Ömer Şafak Bebek ](#ömer-şafak-bebek)
+> [5.3. Ömer Şafak Bebek ](#omer-safak-bebek)
 >
 > [5.4. Melih Gezer ](#melih-gezer)
 >
-> [5.5. Muhammet Tayyip Kamiloğlu](#muhammet-tayyip-kamiloğlu)
+> [5.5. Muhammet Tayyip Kamiloğlu](#muhammet-tayyip-kamiloglu)
 >
-> [5.6. Hakan Karakuş](#hakan-karakuş)
+> [5.6. Hakan Karakuş](#hakan-karakus)
 >
-> [5.7. Elif Kızılkaya](#elif-kızılkaya)
+> [5.7. Elif Kızılkaya](#elif-kizilkaya)
 >
 > [5.8. Marcel Namyslo ](#marcel-namyslo)
 >
-> [5.9. Mehmet Tuluyhan Sözen ](#mehmet-tuluyhan-sözen)
+> [5.9. Mehmet Tuluyhan Sözen ](#mehmet-tuluyhan-sozen)
 >
-> [5.10. Furkan Ülke ](#furkan-ülke)
+> [5.10. Furkan Ülke ](#furkan-ulke)
 >
-> [5.11. Güney Yüksel](#güney-yüksel)
+> [5.11. Güney Yüksel](#guney-yuksel)
 
 
-# **1. Executive Summary**
+# **1. Executive Summary**<a name="executive-summary" />
 
-##  **1.1. Project Description**
+##  **1.1. Project Description**<a name="executive-summary" />
 
 Welcome to our project, a gaming community platform designed for gamers,
 e-sport players and developers to connect and cooperate. The objective
@@ -153,7 +153,7 @@ eSports players access to one another. We hope that users will find the
 platform informative, user-friendly, and helpful in enhancing their
 overall experience.
 
-##  **1.2. Status of Project**
+##  **1.2. Status of Project**<a name="status-of-project" />
 
 Since the initiation of the project, the team has been highly organized
 and efficient in their approach. The team\'s first step was to establish
@@ -205,7 +205,7 @@ team member filled in their respective boxes based on their progress
 thus far. Lastly, we individually documented our accomplishments in the
 Milestone-1 report.
 
-## **1.3. Forward Plan** 
+## **1.3. Forward Plan**<a name="forward-plan" />
 
 Firstly, we plan to make some important decisions regarding the
 scheduling of meetings and assigning reviewers. Our communication with
@@ -227,7 +227,7 @@ As a team that values punctuality, effective communication, and
 determination, we are confident that we will successfully execute the
 project and deliver quality results.
 
-# **2. List and Status of Deliverables**
+# **2. List and Status of Deliverables**<a name="list-and-status-of-deliverables" />
 
   |**Deliverable**        | **Status**            |  **Description**     |
   | --------------------- | --------------------- | ---------------------|
@@ -243,9 +243,9 @@ project and deliver quality results.
 
 ## 
 
-# **3. Evaluation of the Status of Deliverables**
+# **3. Evaluation of the Status of Deliverables**<a name="evaluation-of-the-status-of-deliverables" />
 
-## **3.1. Project Repository**
+## **3.1. Project Repository**<a name="project-repository" />
 
 Our team utilizes GitHub as a central hub for both project management
 and external communication regarding our ongoing project. The repository
@@ -283,7 +283,7 @@ needed, and marked them as completed after finishing the task.
 Consequently, our repository encompasses a thorough compilation of our
 work, including all relevant details.
 
-## **3.2. Requirements**
+## **3.2. Requirements**<a name="requirements" />
 
 Suzan Hoca, instructed in the lecture a strategy to divide the project
 requirements into two main categories: functional requirements and
@@ -299,7 +299,7 @@ Additionally, splitting the requirements into separate headings enabled
 us to distribute the work equitably and impartially among the team
 members.
 
-## **3.3. Scenarios**
+## **3.3. Scenarios**<a name="scenarios" />
 
 We have developed four distinct scenarios to showcase the key features
 of our website: Events, Forums, Groups, and Game Pages. Each scenario
@@ -311,7 +311,7 @@ included mock-ups of the pages where these scenarios take place. We
 believe that these scenarios will highlight the unique aspects of our
 website and demonstrate its value to potential users.
 
-## **3.4. Software Design Documents in UML**
+## **3.4. Software Design Documents in UML**<a name="software-design-documents-in-uml" />
 
 The team worked together to create three different types of diagrams -
 use case, class, and sequence diagrams - that demonstrate and summarize
@@ -321,7 +321,7 @@ features of the Lucidchart software. Although these diagrams have
 already been designed, we will keep them current by incorporating any
 changes that may emerge throughout the project\'s development.
 
-###  **3.4.1 Use Case Diagrams**
+###  **3.4.1 Use Case Diagrams**<a name="use-case-diagrams" />
 
 The use-case diagram is a graphical representation that displays how
 users interact with the system and the different pathways available for
@@ -336,7 +336,7 @@ the included use case\'s behavior is part of the base use case, and the
 at the use-case diagram, anyone can understand the steps each user type
 needs to follow to use our application\'s services.
 
-###  **3.4.2. Class Diagrams**
+###  **3.4.2. Class Diagrams**<a name="class-diagrams" />
 
 The class diagram is a visual representation that displays the structure
 of our project by providing a comprehensive list of all classes, their
@@ -360,7 +360,7 @@ arrow with an unfilled triangle head pointing to the superclass, and it
 indicates that the subclass inherits all of the attributes and methods
 of the superclass.
 
-### **3.4.3. Sequence Diagrams**
+### **3.4.3. Sequence Diagrams**<a name="sequence-diagrams" />
 
 During system operation, classes and their functions are utilized to
 carry out tasks, while sequence diagrams are employed to explain object
@@ -373,7 +373,7 @@ sufficient to cover the most crucial ones. Consistency between the class
 diagram, use case diagram, and sequence diagrams is crucial, and the
 latter are designed accordingly.
 
-## **3.5. Communication Plan**
+## **3.5. Communication Plan**<a name="communication-plan" />
 
 When our groups were initially formed, we established a WhatsApp group
 for communication. We deliberated on which communication channel to use,
@@ -394,7 +394,7 @@ Communication with the lecturer and teaching assistants was facilitated
 through lectures in class, PSs on every monday, and Discord via
 communicator.
 
-## **3.6. Project Plan & RAM**
+## **3.6. Project Plan & RAM**<a name="project-plan-ram" />
 
 When we began preparing this report, we initiated the creation of the
 Project Plan and RAM. Elif, Yunus Emre, and Muhammet Tayyip convened to
@@ -406,9 +406,9 @@ generated as we entered tasks. Similarly, Sena completed the RAM table
 by consulting the meeting notes and the issues list. Each team member
 reviewed their own work and filled in any missing information.
 
-# **4. Evaluation of Tools and Processes**
+# **4. Evaluation of Tools and Processes**<a name="evaluation-of-tools-and-processes" />
 
-## **4.1. Evaluation of Tools**
+## **4.1. Evaluation of Tools**<a name="evaluation-of-tools" />
 
 We have used various tools to accomplish different goals up to this
 milestone. When choosing a tool for a specific task, we considered
@@ -419,7 +419,7 @@ equally. Additionally, we prioritized tools that were easy to use and
 tools that had more free useful features. List and evaluation of the
 tools that we used can be found below.
 
-### **4.1.1. GitHub**
+### **4.1.1. GitHub**<a name="github" />
 
 Our team has been using GitHub for version control and collaboration
 during the development of our application. We have primarily utilized
@@ -437,7 +437,7 @@ deliverables, and easily share them with team members. This has helped
 our team to stay organized and on-track during the development process,
 as well as ensure that everyone has access to the project deliverables.
 
-###  **4.1.2. Discord**
+###  **4.1.2. Discord**<a name="discord" />
 
 Our team has been using Discord for communication during the development
 of our application. Discord has been the primary communication platform
@@ -453,7 +453,7 @@ Discord on multiple devices and operating systems has also been
 convenient for team members to stay connected and communicate regardless
 of their location.
 
-###  **4.1.3. Whatsapp**
+###  **4.1.3. Whatsapp**<a name="whatsapp" />
 
 In addition to using Discord as our primary communication tool, our team
 has also utilized WhatsApp to communicate so far. WhatsApp has primarily
@@ -466,7 +466,7 @@ easy for team members to communicate on-the-go or outside of scheduled
 meetings. This has allowed for quick updates and informal communication
 to take place without disrupting the flow of work.
 
-###  **4.1.4. Lucidchart**
+###  **4.1.4. Lucidchart**<a name="lucidchart" />
 
 Our team has used Lucidchart as a tool for creating use case, sequence,
 and class diagrams for the application. Lucidchart is a web-based
@@ -476,7 +476,7 @@ interface and pre-built templates) and collaborative capabilities. We
 have worked on the same page together to create use-case and class
 diagrams.
 
-###  **4.1.5. ProjectLibre**
+###  **4.1.5. ProjectLibre**<a name="projectlibre" />
 
 Our team used ProjectLibre, an open-source project management software,
 for creating our project plan for the development of the application.
@@ -486,7 +486,7 @@ allocation, and tracking progress.
 ProjectLibre allowed us to easily create our project plan as a Gantt
 Chart by inputting our project tasks, their durations and assignees.
 
-###  **4.1.6. Figma**
+###  **4.1.6. Figma**<a name="figma" />
 
 Our team used Figma for all the designs of the mockups. We created out
 web and android samples in Figma. Figma is a web-based interface design
@@ -501,9 +501,9 @@ making it easier for teams to work together and iterate on designs
 Figma allowed us to create higher class mockup design and work together
 effectively.
 
-## **4.2. Evaluation of Processes**
+## **4.2. Evaluation of Processes**<a name="evaluation-of-processes" />
 
-### **4.2.1. Team Meetings**
+### **4.2.1. Team Meetings**<a name="team-meetings" />
 
 Our team has held meetings once or twice a week so far. The purpose of
 these meetings was to discuss project progress, address challenges, and
@@ -524,7 +524,7 @@ responsible for each task. Additionally, the note-taker published the
 meeting notes to the GitHub wiki, which helped ensure that all team
 members were aware of what was discussed and the tasks assigned.
 
-### **4.2.2. PS & Customer Meetings & Lectures**
+### **4.2.2. PS & Customer Meetings & Lectures**<a name="ps-customer-meetings-lectures" />
 
 We had a meeting with our assistant, Büşra Oğuzoğlu, on March 9 via the
 communication channel, Discord. The meeting\'s goal was to clarify our
@@ -548,7 +548,7 @@ feedback. The discussions we had during the course and the arguments
 provided by the project groups for their work were also helpful in the
 project process.
 
-### **4.2.3. Issue Management**
+### **4.2.3. Issue Management**<a name="issue-management" />
 
 Our team has effectively utilized GitHub issues for managing the tasks
 in the project. By assigning a reviewer to each issue and labeling them
@@ -559,26 +559,26 @@ Gezer, to ensure consistency in the way issues are reported and managed.
 To sum up, the approach to issue management in GitHub appears to be
 well-organized and effective for the needs of our project.
 
-#  **5. Individual Contribution Reports**
+#  **5. Individual Contribution Reports**<a name="individual-contribution-reports" />
 
-## **5.1. Fatma Sena Alçı**
+## **5.1. Fatma Sena Alçı**<a name="fatma-sena-alci" />
 
-## **5.2. Yunus Emre Altuğ**
+## **5.2. Yunus Emre Altuğ**<a name="yunus-emre-altug" />
 
-## **5.3. Ömer Şafak Bebek**
+## **5.3. Ömer Şafak Bebek**<a name="omer-safak-bebek" />
 
-## **5.4. Melih Gezer**
+## **5.4. Melih Gezer**<a name="melih-gezer" />
 
-## **5.5. Muhammet Tayyip Kamiloğlu**
+## **5.5. Muhammet Tayyip Kamiloğlu**<a name="muhammet-tayyip-kamiloglu" />
 
-## **5.6. Hakan Karakuş**
+## **5.6. Hakan Karakuş**<a name="hakan-karakus" />
 
-## **5.7. Elif Kızılkaya**
+## **5.7. Elif Kızılkaya**<a name="elif-kizilkaya" />
 
-## **5.8. Marcel Namyslo**
+## **5.8. Marcel Namyslo**<a name="marcel-namyslo" />
 
-## **5.9. Mehmet Tuluyhan Sözen**
+## **5.9. Mehmet Tuluyhan Sözen**<a name="mehmet-tuluyhan-sozen" />
 
-## **5.10. Furkan Ülke**
+## **5.10. Furkan Ülke**<a name="furkan-ulke" />
 
-## **5.11. Güney Yüksel**
+## **5.11. Güney Yüksel**<a name="guney-yuksel" />
