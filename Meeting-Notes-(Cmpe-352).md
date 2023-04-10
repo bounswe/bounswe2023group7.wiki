@@ -7,5 +7,6 @@ _**This page only includes the meeting notes of cmpe352 class.**_
 * [Meeting #4 (22.03.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%234-(22.03.2023))
 * [Meeting #5 (30.03.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%235-(30.03.2023))
 * [Meeting #6 (05.04.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%236-(05.04.2023))
+* [Meeting #7 (08.04.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%237-(08.04.2023))
 
 
