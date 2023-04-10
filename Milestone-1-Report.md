@@ -522,7 +522,7 @@ well-organized and effective for the needs of our project.
 
  * [Ömer Şafak Bebek](https://github.com/bounswe/bounswe2023group7/wiki/Individual-Contribution-Report-(%C3%96mer-%C5%9Eafak-Bebek)) <a name="omer-safak-bebek" />
 
- * Melih Gezer<a name="melih-gezer" />
+ * [Melih Gezer](https://github.com/bounswe/bounswe2023group7/wiki/Individual-Contribution-Report-(Melih-Gezer)) <a name="melih-gezer" />
 
  * [Muhammet Tayyip Kamiloğlu](https://github.com/bounswe/bounswe2023group7/wiki/Individual-Contribution-Report-(Muhammet-Tayyip-Kamilo%C4%9Flu)) <a name="muhammet-tayyip-kamiloglu" />
 
@@ -532,8 +532,8 @@ well-organized and effective for the needs of our project.
 
  * Marcel Namyslo <a name="marcel-namyslo" />
 
- *  Mehmet Tuluyhan Sözen <a name="mehmet-tuluyhan-sozen" />
+ *  [Mehmet Tuluyhan Sözen](https://github.com/bounswe/bounswe2023group7/wiki/Individual-Contribution-Report--(Mehmet-Tuluyhan-Sözen)) <a name="mehmet-tuluyhan-sozen" />
 
- * Furkan Ülke <a name="furkan-ulke" />
+ * [Furkan Ülke](https://github.com/bounswe/bounswe2023group7/wiki/Individual-Contribution-Report-(Furkan-Ülke)) <a name="furkan-ulke" />
 
  * [Güney Yüksel](https://github.com/bounswe/bounswe2023group7/wiki/Individual-Contribution-Report-(Güney-Yüksel))<a name="guney-yuksel" />
