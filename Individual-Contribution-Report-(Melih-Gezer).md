@@ -32,11 +32,11 @@
 |I created the Group Finding and In Group Mockups and also did some revisions on the other mockups based on the feedback. | [MockUp](https://github.com/bounswe/bounswe2023group7/wiki/Mock-Ups) | 3 hour 30 minutes  | [#58](https://github.com/bounswe/bounswe2023group7/issues/58)|
 | I wrote the evolution tools Figma part of the milestone report.  | [Milestone 1 Report](https://github.com/bounswe/bounswe2023group7/wiki/Milestone-1-Report) | 45 minutes  | [#128](https://github.com/bounswe/bounswe2023group7/issues/128)  |
 | I filled and revised my part of the RAM report | [RAM](https://github.com/bounswe/bounswe2023group7/wiki/Responsibility-Assignment-Matrix-(RAM)) | 30 minutes  | [#129](https://github.com/bounswe/bounswe2023group7/issues/129) |
-| I filled my individual contributions report according to milestone requirements | [Melih Gezer](https://github.com/bounswe/bounswe2023group7/wiki/Individual-Contribution-Report-(Melih-Gezer)) |  | [#129](https://github.com/bounswe/bounswe2023group7/issues/129)|
+| I filled my individual contributions report according to milestone requirements | [Melih Gezer](https://github.com/bounswe/bounswe2023group7/wiki/Individual-Contribution-Report-(Melih-Gezer)) | 45 minutes | [#129](https://github.com/bounswe/bounswe2023group7/issues/129)|
 
 
 
-## Management Related Significant Issues
+## Management-Related Significant Issues
 
 | Issues     |
 |------------|
