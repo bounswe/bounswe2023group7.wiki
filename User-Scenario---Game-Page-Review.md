@@ -7,7 +7,7 @@
 * Interests: Playing video games, reading and writing comics, watching movies, writing small stories, and listening to music
 
 ## Story
-* Alex's jobe is a remote one therefore he has more than enough opportunity to pursue his hobbies. On a Friday night, after his friends' non-stop insistence he decides to give the game "League of Legends" a chance despite of his prejudice. From the second he opened the game he instanstly fell in love with it. He has just played League of Legends 8 hours straight and all he wants to do is express his love of this game. Because of his love of writing he decides to leave a review on our platform on League of Legends.
+* Alex's job is a remote one therefore he has more than enough opportunity to pursue his hobbies. On a Friday night, after his friends' non-stop insistence he decides to give the game "League of Legends" a chance despite his prejudice. From the second he opened the game he instantly fell in love with it. He has just played League of Legends for 8 hours straight and all he wants to do is express his love of this game. Because of his love of writing, he decides to leave a review on our platform on League of Legends.
 
 ## Goals
 * He wants to find the gamepage of "League of Legends".
@@ -16,45 +16,61 @@
 ## Preconditions
 * Alex is a registered user of the platform.
 * Alex is logged in.
-* Alex has sufficient knowledge on how to find the gamepage on the platform.
+* Alex has sufficient knowledge of how to find the game page on the platform.
 
 ## Actions
 * Alex goes into the search bar.
 * Alex searches for "League of Legends" in games
-* Alex opens the gamepage of the game by clicking on it.
+* Alex opens the game page of the game by clicking on it.
 * Alex clicks on "Create Review"
 * Alex gives his point to the game.
 * Alex writes his review of the game.
-* Alex clicks on "Rate" button.
+* Alex clicks on the "Rate" button.
 
 ## Acceptance Criteria
-* 1.1.1.2.1. Users shall be able to login the platform with email and password.
+* 1.1.1.2.1. Users shall be able to log in the platform with email and password.
 * 1.1.3.2.2.1. Users and guests shall be able to view game profiles and reviews.
 * 1.1.3.2.2.2. Users shall be able to rate a game out of 5.
 * 1.1.3.2.2.3. Users shall be able to write reviews for the game.
-* 1.2.2.2. System shall allow the user to filter the search for the users, games, events and tags.
+* 1.2.2.2. The system shall allow the user to filter the search for the users, games, events and tags.
 
 ## Mockups
 
 <details>
 <summary> Web </summary> 
 
-User opens the Game Page.
+The user opens the Game Page.
 
-![GameProfileWeb](https://user-images.githubusercontent.com/93437869/230897432-9abfbd0b-c6ad-4004-82fe-4cd4f22bf8e6.png)
+<img width="600" alt="GameProfileWeb" src="https://user-images.githubusercontent.com/93437869/230897432-9abfbd0b-c6ad-4004-82fe-4cd4f22bf8e6.png">
 
-User adds reviews after clicking on the "Create Review" button.
+<br/>
 
-![CreateReviewWeb](https://user-images.githubusercontent.com/93437869/230897352-7d35d90d-d08b-4eb7-a03d-a274f07b534c.png)
+The user adds reviews after clicking on the "Create Review" button.
+
+<img width="600" alt="CreateReviewWeb" src="https://user-images.githubusercontent.com/93437869/230897352-7d35d90d-d08b-4eb7-a03d-a274f07b534c.png">
+
+<br/>
 
 </details>
 
+
+
+
+
+
 <details>
+
 <summary> Mobile </summary> 
 
-User opens The Web Page.
+The user opens The Game Page.
 
-![GameReviewMobile](https://user-images.githubusercontent.com/93437869/230897640-d9bc5bb7-6d33-43e1-b410-2a84d452c1d6.png)
+<img width="300" alt="Design (2)" src="https://user-images.githubusercontent.com/93437869/230897640-d9bc5bb7-6d33-43e1-b410-2a84d452c1d6.png">
+
+<br/>
+
+
+
+
 
 
 </details>
