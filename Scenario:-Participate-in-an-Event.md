@@ -33,15 +33,37 @@
 
 <details>
 <summary>Web</summary>
-<img width="2553" alt="Design (14)" src="https://user-images.githubusercontent.com/69367633/230798269-6a0dbfae-515c-4afa-af22-16be9403b085.png">
-<img width="1710" alt="Design" src="https://user-images.githubusercontent.com/68596831/230791248-2d46d8eb-6ef3-483c-9d27-8ee7a47b20e6.png">
 
+* Sign up 
+<br>
+
+<img width="1225" alt="SignUpWeb" src="https://user-images.githubusercontent.com/93437869/230900760-f34adb74-3adb-4a67-b127-1b8662efb831.png">
+
+<br/>
+
+* Events 
+<br>
+
+<img width="600" alt="EventsPageWeb" src="https://user-images.githubusercontent.com/93437869/230900831-a62f49c7-f57b-476a-84aa-5ecbb954e45d.png">
+
+<br/>
 
 </details>
 
 <details>
 <summary>Mobil</summary>
-<img width="616" alt="Design (13)" src="https://user-images.githubusercontent.com/69367633/230798137-21121524-4921-453d-88dd-bf6962e3c5d0.png">
 
-<img width="616" alt="Design (2)" src="https://user-images.githubusercontent.com/68596831/230791261-c53cfef4-ae55-49d5-8a39-90160f17dece.png">
+* Sign up 
+<br>
+<img width="600" alt="SignUpMobile" src="https://user-images.githubusercontent.com/93437869/230901063-77d4a291-ca00-4335-835e-c1a63cf883ab.png">
+
+<br/>
+
+* Events 
+<br>
+<img width="600" alt="EventsMobile" src="https://user-images.githubusercontent.com/93437869/230901253-ae32c724-2f3f-4941-b209-3bda5f9198fe.png">
+
+<br/>
+
+</details>
 </details>
