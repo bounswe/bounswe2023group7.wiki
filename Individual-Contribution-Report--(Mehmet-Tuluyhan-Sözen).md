@@ -25,7 +25,7 @@
 
 | My Contributions     | Link to Work   | Duration           | Related Issues      |
 | ------------------   | -------------- | -------            |-------------------- |
-| All Mockup for Mobile Devices   | [Mockup](https://www.figma.com/file/ys7rBkkB4wAThXJVYEscff/Design?node-id=0-1&t=rxwFZVcJiEBK6BSK-0)           | 16 hour  | #49 #50 #94 #99 #112 #117 #121               |
+| All Mockup for Mobile Devices   | [Mockup](https://www.figma.com/file/ys7rBkkB4wAThXJVYEscff/Design?node-id=0-1&t=rxwFZVcJiEBK6BSK-0)           | 16 hour  | [#49](https://github.com/bounswe/bounswe2023group7/issues/49)  #50 #94 #99 #112 #117 #121               |
 
 ## Management Related Significant Issues
 
