@@ -516,19 +516,19 @@ well-organized and effective for the needs of our project.
 
 #  **5. Individual Contribution Reports**<a name="individual-contribution-reports" />
 
-## **5.1. Fatma Sena Alçı**<a name="fatma-sena-alci" />
+ * Fatma Sena Alçı <a name="fatma-sena-alci" />
 
-## **5.2. Yunus Emre Altuğ**<a name="yunus-emre-altug" />
+ * Yunus Emre Altuğ <a name="yunus-emre-altug" />
 
-## **5.3. Ömer Şafak Bebek**<a name="omer-safak-bebek" />
+ * Ömer Şafak Bebek <a name="omer-safak-bebek" />
 
-## **5.4. Melih Gezer**<a name="melih-gezer" />
+ * Melih Gezer<a name="melih-gezer" />
 
-## **5.5. Muhammet Tayyip Kamiloğlu**<a name="muhammet-tayyip-kamiloglu" />
+ * Muhammet Tayyip Kamiloğlu <a name="muhammet-tayyip-kamiloglu" />
 
-## **5.6. Hakan Karakuş**<a name="hakan-karakus" />
+ * Hakan Karakuş <a name="hakan-karakus" />
 
- * [Elif Kızılkaya](https://github.com/bounswe/bounswe2023group7/wiki/Individual-Contribution-Report-(Elif-K%C4%B1z%C4%B1lkaya))**<a name="elif-kizilkaya" />
+ * [Elif Kızılkaya](https://github.com/bounswe/bounswe2023group7/wiki/Individual-Contribution-Report-(Elif-K%C4%B1z%C4%B1lkaya))<a name="elif-kizilkaya" />
 
  * Marcel Namyslo <a name="marcel-namyslo" />
 
