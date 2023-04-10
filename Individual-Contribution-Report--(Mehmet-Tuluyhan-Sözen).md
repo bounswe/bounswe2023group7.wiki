@@ -26,6 +26,7 @@
 | My Contributions     | Link to Work   | Duration           | Related Issues      |
 | ------------------   | -------------- | -------            |-------------------- |
 | I researched and analyzed for all mobile device mockups. I learned to design with figma and studied the interfaces of popular applications.   | [Mockup](https://www.figma.com/file/ys7rBkkB4wAThXJVYEscff/Design?node-id=0-1&t=rxwFZVcJiEBK6BSK-0)           | 16 hour  | [#49](https://github.com/bounswe/bounswe2023group7/issues/49)  [#50](https://github.com/bounswe/bounswe2023group7/issues/50) [#94](https://github.com/bounswe/bounswe2023group7/issues/94) [#99](https://github.com/bounswe/bounswe2023group7/issues/99) [#112](https://github.com/bounswe/bounswe2023group7/issues/112) [#117](https://github.com/bounswe/bounswe2023group7/issues/117) [#121](https://github.com/bounswe/bounswe2023group7/issues/121)               |
+ | I added personal information, skills and interests, contact info, and contributions part. |https://github.com/bounswe/bounswe2023group7/wiki/Mehmet-Tuluyhan-S%C3%B6zen |  30 minutes  | [#4](https://github.com/bounswe/bounswe2023group7/issues/4)
 
 ## Management Related Significant Issues
 
