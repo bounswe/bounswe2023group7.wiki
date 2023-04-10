@@ -8,7 +8,7 @@
 ## Diagrams
 * [Use Case Diagrams](https://github.com/bounswe/bounswe2023group7/wiki/Use-Case-Diagrams)
 * [Class Diagrams](https://github.com/bounswe/bounswe2023group7/wiki/Class-Diagrams)
-* Sequence Diagrams
+* [Sequence Diagrams](https://github.com/bounswe/bounswe2023group7/wiki/Sequence-Diagrams)
 
 ## Project Plan
 You can access our project plan from this [link](https://github.com/bounswe/bounswe2023group7/wiki/Project-Plan).
