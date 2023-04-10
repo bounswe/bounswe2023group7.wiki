@@ -27,7 +27,7 @@
 4. He sorts the results by number of empty slot in ascending order.
 5. He views resulting groups one by one to come across with Yasin's username.
 6. He finds the group that Yasin participated.
-7. He clicks the "Participate" button.
+7. He clicks the "Join" button.
 ## Acceptance Criteria
 * 1.1.6.1. Users shall be able to create a group.
 * 1.1.1.2.1. Users shall be able to login the platform with email and password.
@@ -43,13 +43,13 @@
 <summary>Web</summary>
 <br/>
 
-* User searches for groups. <br>
+* User searches for groups and filters & sorts using the functionalities. Then looks at the people section for the participant he is looking for. <br>
 
 <img width="816" alt="Design (2)" src="https://user-images.githubusercontent.com/93437869/230898090-94eb379e-d2cb-4e2d-902d-28a735415375.png">
 
 <br/>
 
-* User enters groups as desired. <br>
+* When he finds the group, he enters the group as desired. <br>
 
 <img width="816" alt="Design (3)" src="https://user-images.githubusercontent.com/93437869/230898146-5186b757-b57d-4bff-861a-5504167ac984.png">
 
@@ -60,7 +60,7 @@
 <summary>Mobile</summary>
 <br/>
 
-*  User searches for groups. <br>
+*  User searches for groups and filters & sorts using the functionalities. Then looks at the people section for the participant he is looking for. <br>
 
 
 <img width="300" alt="Design (4)" src="https://user-images.githubusercontent.com/93437869/230898310-653b466e-4ab5-4f3c-91e9-4c7bc86ed39b.png">
@@ -68,7 +68,7 @@
 
 <br/>
 
-*  User enters groups as desired. <br>
+*  When he finds the group, he enters the group as desired. <br>
 <img width="300" alt="Design (5)" src="https://user-images.githubusercontent.com/93437869/230898413-d4750fd3-e044-479c-a355-8b045a49bff1.png">
 
 </details>
