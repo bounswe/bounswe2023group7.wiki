@@ -41,7 +41,7 @@
 <br/>
 
 
-* User searches for events thaat she/he is interested.
+* User searches for events that she/he is interested.
 <br>
 <img width="600" alt="EventsPageWeb" src="https://user-images.githubusercontent.com/93437869/230900831-a62f49c7-f57b-476a-84aa-5ecbb954e45d.png">
 
