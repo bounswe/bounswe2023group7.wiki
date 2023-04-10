@@ -107,12 +107,18 @@
 
 * Events Page <br> 
 
+<img width="900" alt="event web" src="https://user-images.githubusercontent.com/69367633/230900057-4f84cea6-7e8f-446e-aa3e-74c51ed3c2a6.png">
+
+* Create Event <br>
+<img width="450" alt="create event" src="https://user-images.githubusercontent.com/69367633/230900106-edb61f94-97dd-4ceb-9aea-744f00d3c8af.png">
 
 </details>
 
 <details><summary>Mobile</summary>
 
-* Events Page <br> 
+* Events Page & Create Event <br> 
+<img width="240" alt="even mobil 1" src="https://user-images.githubusercontent.com/69367633/230900159-979a2dd7-5d83-4de8-a7d4-8a1c7cedfdce.png">
+<img width="240" alt="event  mobil 2" src="https://user-images.githubusercontent.com/69367633/230900193-1ce155ae-6e9e-46cd-8f60-8e97ceeb7904.png">
 
 
 </details>
