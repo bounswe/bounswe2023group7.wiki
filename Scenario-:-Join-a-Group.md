@@ -64,13 +64,13 @@
 *  User searches for groups. <br>
 
 
-<img width="616" alt="Design (4)" src="https://user-images.githubusercontent.com/93437869/230898310-653b466e-4ab5-4f3c-91e9-4c7bc86ed39b.png">
+<img width="300" alt="Design (4)" src="https://user-images.githubusercontent.com/93437869/230898310-653b466e-4ab5-4f3c-91e9-4c7bc86ed39b.png">
 
 
 <br/>
 
 *  User enters groups as desired. <br>
-<img width="616" alt="Design (5)" src="https://user-images.githubusercontent.com/93437869/230898413-d4750fd3-e044-479c-a355-8b045a49bff1.png">
+<img width="300" alt="Design (5)" src="https://user-images.githubusercontent.com/93437869/230898413-d4750fd3-e044-479c-a355-8b045a49bff1.png">
 
 </details>
 
