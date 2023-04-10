@@ -1,10 +1,6 @@
 ## Member: Yunus Emre Altuğ
 
-_I am a junior Computer Engineering student at Boğaziçi University. I am interested in Machine Learning, game development and web scraping. I have worked as Machine Learning intern in Virasoft. Except computer science, I am keen on video/photo editing._
-
-_I enjoy video games and cinema like most people. Although, I like watching sports competitions, I mostly play basketball or tennis in my free time. Also, in every several days I play my electronic keyboard to relax myself._
-
-_To talk about my group, we are the junior and senior students of Boğaziçi University Computer Engineering Department. For "Fundamentals of Software Engineering" course in our university, we have come together and started to develop a game forum. At this stage we are working on project pre-planning. We prepared our requirements, mockups, scenerios and diagrams to represent our project, which we desired to finish at Autumn of 2023, to people._
+Group 7
 
 ## Responsibilities
 | Responsibilities|
