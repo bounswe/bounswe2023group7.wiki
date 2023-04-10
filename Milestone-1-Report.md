@@ -61,8 +61,7 @@ The Game Forum Project
 >
 > [3.3 Scenarios](#scenarios)
 >
-> [3.4 Software Design Documents in UML
->  ](#software-design-documents-in-uml)
+> [3.4 Software Design Documents in UML](#software-design-documents-in-uml)
 >
 >> [3.4.1 Use Case Diagrams](#use-case-diagrams)
 >
@@ -74,8 +73,7 @@ The Game Forum Project
 >
 > [3.6 Project Plan & RAM](#project-plan-ram)
 
-[4. Evaluation of Tools and Processes
-](#evaluation-of-tools-and-processes)
+[4. Evaluation of Tools and Processes](#evaluation-of-tools-and-processes)
 
 > [4.1. Evaluation of Tools](#evaluation-of-tools)
 >
@@ -100,8 +98,7 @@ The Game Forum Project
 >
 >> [4.2.3. Issue Management](#issue-management)
 
-[5. Individual Contribution Reports
-](#individual-contribution-reports)
+[5. Individual Contribution Reports](#individual-contribution-reports)
 
 > [5.1. Fatma Sena Alçı ](#fatma-sena-alçı)
 >
