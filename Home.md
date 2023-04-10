@@ -68,3 +68,9 @@ Our gaming platform connects users, developers, and e-sports competitors for col
 * [Mockups](https://github.com/bounswe/bounswe2023group7/wiki/Mock-Ups)
 * [User Scenarios](https://github.com/bounswe/bounswe2023group7/wiki/User-Scenarios)
 
+## 📃 Templates
+
+* [📓 Meeting Notes Template](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-Notes-Template-(Meeting-01.01.1970))
+* [👫 Personal Page Template](https://github.com/bounswe/bounswe2023group7/wiki/Personal-Page-Template)
+* [📎 Task Issue Template](https://github.com/bounswe/bounswe2023group7/issues/new/choose)
+* 📃 [Individual Contribution Report Template](https://github.com/bounswe/bounswe2023group7/wiki/Individual-Contribution-Report-Template)
