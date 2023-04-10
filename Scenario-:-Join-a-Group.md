@@ -47,7 +47,6 @@
 
 <img width="816" alt="Design (2)" src="https://user-images.githubusercontent.com/93437869/230898090-94eb379e-d2cb-4e2d-902d-28a735415375.png">
 
-
 <br/>
 
 * User enters groups as desired. <br>
