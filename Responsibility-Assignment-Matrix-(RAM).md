@@ -1,1 +1,109 @@
-In progress.
+| | Fatma Sena Alçı | Yunus Emre Altuğ | Ömer Şafak Bebek | Melih Gezer | Muhammet Tayyip Kamiloğlu | Hakan Karakuş | Elif Kızılkaya | Marcel Namyslo | Mehmet Tuluyhan Sözen | Furkan Ülke | Güney Yüksel |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
+| 1st meeting | A | A | A | A | A | T | M | A | A | A | A | 
+| Create template for meeting notes | N | N | N | N | N | C | N | N | N | N | N | 
+| Create template for personal page | N | N | N | N | N | N | C | N | N | N | N | 
+| Create template for issues | N | N | N | C | N | N | N | N | N | N | N | 
+| Create wiki sidebar, research pages folder | N | N | N | C | N | N | N | N | N | N | N |
+| Create issue labels | N | N | N | N | N | N | N | N | N | C | N | 
+| Discuss and suggest issue labels | C | C | C | C | C | C | C | C | C | C | C | 
+| Create research pages | C | C | C | C | C | C | C | C | C | C | C | 
+| Design repository main page readme | C | C | N | N | N | N | N | N | N | N | N | 
+| Design wiki home page | N | N | C | N | N | N | N | N | N | N | C | 
+| Track personal and research pages | N | N | N | N | C | N | N | N | N | N | N | 
+| 1st customer meeting | A | A | A | A | N | A | T | A | A | A | A | 
+| Finding more requirements and organizing them | C | C | C | C | C | C | C | C | C | C | C | 
+| 2nd meeting | A | A | A | A | A | R | M | A | T | A | A | 
+| Edit label colors | N | N | C | N | N | N | N | N | N | N | N | 
+| Uploading the requirements in the description to GitHub | C | N | N | N | N | N | N | N | N | C | N | 
+| Edit wiki sidebar | N | N | N | N | C | N | N | N | N | R | N | 
+| 3rd meeting | M-T | A | A | A | A | R | A | A | A | A | A | 
+| Revision of Meeting Template | R | N | N | N | N | C | N | N | N | N | N | 
+| Research about Mock-up | N | N | N | R | N | N | N | N | N | N | C | 
+| Research about Similar Projects | R | N | N | R | N | C | C | N | N | N | N | 
+| Research about Web3 Annotation | N | N | N | R | N | N | N | C | N | N | N | 
+| Research about Geotagging | N | N | N | N | C | N | N | N | R | N | N | 
+| Research about Semantic Search | N | N | N | R | N | N | N | N | C | N | N | 
+| Categorizing User Requirements | N | C | N | N | R | N | N | N | C | N | N | 
+| Categorizing System Requirements | N | N | C | N | N | R | N | N | N | C | N | 
+| Categorizing Non-Functional Requirements | C | C | R | N | N | N | N | N | N | N | N | 
+| Mock-Up Design | R | N | N | C | N | N | C | N | N | C | N | 
+| Posting questions about requirements | C | N | N | N | N | N | C | N | N | N | N | 
+| Communication Plan Page | N | R | N | N | N | N | C | N | C | N | N | 
+| 4th meeting | A | A | A | A | A | A | T | N | A | R | A | 
+| User requirements revision | C | C | N | N | R | N | C | N | N | N | N | 
+| System requirements revision | C | C | R | N | N | N | C | N | N | N | N | 
+| Non-functional requirements revision | C | C | N | N | N | N | C | N | R | N | N | 
+| Event page Mock-up | N | N | N | C | N | N | N | N | R | N | N | 
+| Game page Mock-up | N | N | N | C | N | N | N | N | R | N | N | 
+| Android Home Page Mock-up | N | N | N | R | N | N | N | N | C | N | N | 
+| Android Login Page Mock-up | N | N | N | N | N | N | R | N | C | N | N | 
+| Glossary part of requirements | N | C | N | N | N | R | N | N | N | N | N | 
+| Android Profile Page Mock-up | R | N | N | N | N | N | N | N | C | N | N | 
+| 5th meeting | A | A | A | A | T | N | M-R | N | N | A | N | 
+| Creating login use case diagram for unregistered user | N | N | N | N | N | C | N | N | N | N | N | 
+| Sign in use case diagram for registered user | N | N | N | N | N | N | C | N | N | R | N | 
+| Profile page - use case diagram | N | N | N | N | N | N | C | N | N | R | N | 
+| User - class diagram | R | N | N | N | N | N | C | N | N | N | N | 
+| Search - use case diagram | N | N | N | N | N | N | N | N | N | N | C | 
+| Search Engine - class diagram | N | N | N | N | N | N | R | N | N | N | C | 
+| Group finding - use case diagram | N | N | N | N | N | N | N | N | N | C | R |
+| Annotation - class diagram | R | N | N | N | N | N | N | N | N | C | N | 
+| Group - class diagram | N | N | N | N | N | R | N | N | N | C | N | 
+| Manage forum - use case diagram | C | N | N | R | N | N | N | N | N | N | N | 
+| Post - class diagram | C | N | N | N | R | N | | N | N | N | N | 
+| Tag - class diagram | C | N | N | N | N | N | N | N | N | R | N | 
+| Create event - use case diagram | N | C | N | R | N | N | N | N | N | N | N | 
+| Admin and Event - class diagrams | N | C | N | N | N | N | N | N | N | R | N | 
+| View game page - use case diagram | N | R | C | N | N | N | N | N | N | N | N | 
+| Game - class diagram | N | R | C | N | N | N | N | N | N | N | N | 
+| System admin - use case diagram | N | N | N | N | C | N | N | N | N | N | R | 
+| Creating group finding mock-up and revision | N | N | N | C | N | N | R | N | N | N | N | 
+| 6th meeting | R | A | A | N | A | N | M-T | N | A | A | N | 
+| Requirement check & revision | C | C | C | C | C | C | C | C | C | C | C | 
+| Checking and revising the individual work done so far | C | C | C | C | C | C | C | C | C | C | C | 
+| Requirement sentence structure check & sort criteria | N | C | N | N | N | N | N | N | N | N | N | 
+| Requirements table of contents, revision history, introduction | N | N | N | N | N | N | R | N | N | N | C | 
+| Android mock-up completion | N | N | N | N | N | N | R | N | C | R | N | 
+| Mock-up revision & check | N | N | C-R | C | C | N | C | N | N | N | N | 
+| Organize manage forum - use case diagram | C | N | N | N | N | N | N | N | N | N | N | 
+| Search - use case diagram | R | N | N | C | N | N | N | N | N | N | N | 
+| Annotation - use case diagram | N | R | N | N | N | N | N | N | N | C | N | 
+| Review - class diagram | N | R | N | N | C | N | N | N | N | N | N | 
+| Comment - class diagram | N | C | R | N | N | N | N | N | N | N | N | 
+| Gamer, developer, e-sport player, promotion, activity, achievement, personalInfo, badge, and report classes organization | R | N | R | N | N | N | C | N | N | N | N | 
+| Register & login - sequence diagrams | N | N | N | N | N | N | C | N | N | R | N | 
+| Create post & review - sequence diagrams | N | N | C | N | N | N | R | N | N | R | N | 
+| Create comment on a post & review | N | N | C | N | N | N | N | N | N | N | R | 
+| Ban user - sequence diagram | N | R | N | N | C | N | N | N | N | N | N | 
+| Search - sequence diagram | N | R | N | N | N | C | N | N | N | N | N | 
+| Create event - sequence diagram | N | C | N | N | N | N | R | N | N | N | N | 
+| Group - sequence diagram | N | N | N | R | N | N | N | N | N | C | N | 
+| Create, join group - sequence diagram | N | N | N | N | N | R | N | N | N | C | N | 
+| Admin - sequence diagrams | N | N | N | N | C | N | N | N | N | N | N | 
+| Edit profile page- sequence diagram | N | N | N | N | N | N | C | N | R | N | N | 
+| Format fixing of class diagram | N | N | N | N | N | N | N | N | N | C | N | 
+| Log-in and sign up pages Android mock-up | N | N | N | N | N | N | R | N | C | N | N | 
+| Event page Android mock-up | N | N | N | N | N | N | N | N | C | R | N | 
+| Creating mock-up for scenario | N | N | R | N | N | N | N | N | C | N | N |
+| Project Plan & RAM tool | N | N | N | N | N | N | C | N | N | N | N | 
+| Project Plan & RAM draft | C | N | N | N | N | N | N | N | N | R | N | 
+| Milestone Report Draft | C | N | R | N | N | N | N | N | N | N | N | 
+| 7th meeting | R | T | A | A | A | A | M | N | A | A | A | 
+| Introduction part- Milestone Report | N | R | N | N | N | N | N | N | N | N | C | 
+| Project planning | N | C | N | N | C | N | C | N | N | R | N | 
+| Game page review scenario | N | N | R | N | N | N | N | N | N | N | C | 
+| Forum scenario | N | N | C | N | N | N | R | N | N | N | N | 
+| Group scenario | N | N | N | N | N | N | N | N | N | C | R | 
+| Event scenario | N | N | R | N | N | C | N | N | N | N | N | 
+| Evaluation of processes /customer meeting - Milestone Report | N | N | N | N | R | N | C | N | N | N | N | 
+| Executive summary - Milestone Report | N | N | N | N | C | R | N | N | N | N | N | 
+| Evaluation of deliverables - Milestone Report | N | N | R | N | C | N | N | N | N | N | N | 
+| Individual report draft - Milestone Report | R | N | N | N | N | N | C | N | N | N | N | 
+| Introduction of requirements - Milestone Report | N | N | N | N | N | N | R | N | N | N | C | 
+| Filling the RAM - Milestone Report | C | N | N | N | N | N | N | N | N | N | R | 
+| List and status of deliverables - Milestone Report | N | N | C | N | N | N | N | N | N | R | N | 
+| Evaluation of tools and processes - Milestone Report | N | N | C | N | N | N | N | N | N | N | R |
+| Evaluation of tools - Figma - Milestone Report | N | N | N | C | N | N | R | N | N | N | N | 
+| Create individual reports according to the draft - Milestone Report | C | C | C | C | C | C | C | C | C | C | C |
+
