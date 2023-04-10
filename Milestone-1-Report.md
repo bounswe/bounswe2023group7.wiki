@@ -11,8 +11,9 @@
 * Sequence Diagrams
 
 ## Project Plan
-You can access our work from this [link](https://github.com/bounswe/bounswe2023group7/wiki/Project-Plan).
+You can access our project plan from this [link](https://github.com/bounswe/bounswe2023group7/wiki/Project-Plan).
 
 ## RAM
-## [Communication plan](https://github.com/bounswe/bounswe2023group7/wiki/Communication-Plan)
+## Communication plan
+You can access our communication plan using this [link](https://github.com/bounswe/bounswe2023group7/wiki/Communication-Plan).
 ## Milestone report
