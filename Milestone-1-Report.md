@@ -528,7 +528,7 @@ well-organized and effective for the needs of our project.
 
 ## **5.6. Hakan Karakuş**<a name="hakan-karakus" />
 
-## **5.7. Elif Kızılkaya**<a name="elif-kizilkaya" />
+## **5.7. [Elif Kızılkaya](https://github.com/bounswe/bounswe2023group7/wiki/Individual-Contribution-Report-(Elif-K%C4%B1z%C4%B1lkaya))**<a name="elif-kizilkaya" />
 
 ## **5.8. Marcel Namyslo**<a name="marcel-namyslo" />
 
