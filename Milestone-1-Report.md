@@ -2,11 +2,11 @@
 
 ## Requirements
 * [Software Requirement Specification](https://github.com/bounswe/bounswe2023group7/wiki/Requirements)
-* User Scenarios
+* [User Scenarios](https://github.com/bounswe/bounswe2023group7/wiki/User-Scenarios)
 * [Mock-ups](https://github.com/bounswe/bounswe2023group7/wiki/Mock-Ups)
 
 ## Diagrams
-* Use Case Diagrams
+* [Use Case Diagrams](https://github.com/bounswe/bounswe2023group7/wiki/Use-Case-Diagrams)
 * Class Diagrams
 * Sequence Diagrams
 
