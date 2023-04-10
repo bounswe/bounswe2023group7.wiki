@@ -315,9 +315,9 @@ Our platform will have different parts to provide users a good experience. Users
 <details><summary>1.2.2. Search </summary><blockquote>
 
 *  1.2.2.1. System shall allow users to search for forum thread, subforum, forum comment, message, upcoming titles, gaming communities-groups, users, and events.
-* 1.2.2.2. System shall allow the user to filter the search for the users, games, events and tags.
+* 1.2.2.2. System shall allow the user to filter the search for the users, games, posts, events and tags.
 * 1.2.2.3. System shall allow users to use sorting features ascending or descending.
-* 1.2.2.4. System shall allow users to sort the threads, alphabetically, by first post date, by last post date,by number of comments in threads.
+* 1.2.2.4. System shall allow users to sort the threads, alphabetically, by first post date, by last post date,by number of comments, by number of likes in threads.
 * 1.2.2.5. System shall allow users to sort the comments by date, by number of replies for the comment.
 * 1.2.2.6. System should allow users to sort the messages by date.
 * 1.2.2.7. System shall allow users to sort upcoming titles by post date or launch date.
