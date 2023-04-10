@@ -34,16 +34,15 @@
 <details>
 <summary>Web</summary>
 
-* Sign up 
+* User signs up.
 <br>
-
 <img width="1225" alt="SignUpWeb" src="https://user-images.githubusercontent.com/93437869/230900760-f34adb74-3adb-4a67-b127-1b8662efb831.png">
 
 <br/>
 
-* Events 
-<br>
 
+* User searches for events thaat she/he is interested.
+<br>
 <img width="600" alt="EventsPageWeb" src="https://user-images.githubusercontent.com/93437869/230900831-a62f49c7-f57b-476a-84aa-5ecbb954e45d.png">
 
 <br/>
@@ -53,17 +52,17 @@
 <details>
 <summary>Mobil</summary>
 
-* Sign up 
+* User signs up. 
 <br>
 <img width="600" alt="SignUpMobile" src="https://user-images.githubusercontent.com/93437869/230901063-77d4a291-ca00-4335-835e-c1a63cf883ab.png">
-
 <br/>
 
-* Events 
+
+* User searches for events thaat she/he is interested.
 <br>
 <img width="600" alt="EventsMobile" src="https://user-images.githubusercontent.com/93437869/230901253-ae32c724-2f3f-4941-b209-3bda5f9198fe.png">
-
 <br/>
+
 
 </details>
 </details>
