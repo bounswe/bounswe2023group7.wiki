@@ -48,7 +48,7 @@
 
 <br/>
 
-* User is directed to the home page and cann see the forum. <br>
+* User is directed to the home page and can see the forum where he can filter and sort the results using the search bar. <br>
 <img width="613" alt="Screenshot 2023-04-10 at 13 03 54" src="https://user-images.githubusercontent.com/75090441/230880759-190006a6-e169-4e0e-90a4-c3404c76bc6a.png">
 
 </details>
@@ -68,7 +68,7 @@
 
 
 
-*  User is directed to the home page and cann see the forum. <br>
+*  User is directed to the home page and can see the forum where he can filter and sort the results using the search bar.. <br>
 <img width="296" alt="Screenshot 2023-04-10 at 13 06 41" src="https://user-images.githubusercontent.com/75090441/230881209-8af0b7de-814e-4c58-8f4a-49589577f102.png">
 
 </details>
