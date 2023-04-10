@@ -1,4 +1,4 @@
-* [Mock up](https://www.figma.com/file/ys7rBkkB4wAThXJVYEscff/Design?node-id=0%3A1&t=l7Y0IO7oOoZAybse-1)
+You can access our workspace in Figma using this [link](https://www.figma.com/file/ys7rBkkB4wAThXJVYEscff/Design?node-id=0%3A1&t=UvyYpC8nQsuA4nj8-1).
 
 ## Login & Sign Up
 
@@ -152,3 +152,10 @@
 
 <br/>
 </details>
+
+
+## Conventions
+<details><summary>Android Convention</summary>
+<img width="240" alt="Design (15)" src="https://user-images.githubusercontent.com/69367633/230903302-f1bbd1f3-9683-48a3-8eda-cf4a7c381bc2.png">
+</details>
+
