@@ -229,50 +229,17 @@ project and deliver quality results.
 
 # **2. List and Status of Deliverables**
 
-  -----------------------------------------------------------------------
-  **Deliverable**         **Status**              **Description**
-  ----------------------- ----------------------- -----------------------
-  Up To Date Project      Delivered               Our works regarding the
-  Repository                                      project are added to
-                                                  the wiki pages and
-                                                  tracked with issues.
-
-  Requirements: Software  Delivered               Functional and
-  Requirement                                     non-functional
-  Specification                                   requirements are listed
-                                                  in the project wiki.
-                                                  They are updated when
-                                                  it is needed.
-
-  Scenarios               Delivered               Four different user
-                                                  scenarios are listed in
-                                                  the project wiki.
-
-  Mockups                 Delivered               Screenshots of mockups
-                                                  for web and mobile
-                                                  applications are listed
-                                                  in the project wiki.
-
-  Software Design         Delivered               Use case, class and
-  Documents in UML                                sequential diagrams are
-                                                  added to the project
-                                                  wiki.
-
-  Project Plan            Delivered               Project plan is added
-                                                  to the project wiki.
-
-  RAM                     Delivered               RAM is added to the
-                                                  project wiki.
-
-  Communication Plan      Delivered               Table of the
-                                                  communication plan is
-                                                  added to the project
-                                                  wiki.
-
-  Milestone Report        Delivered               Milestone 1 report is
-                                                  added to the project
-                                                  wiki.
-  -----------------------------------------------------------------------
+  |**Deliverable**        | **Status**            |  **Description**     |
+  | --------------------- | --------------------- | ---------------------|
+  |Up To Date Project Repository|Delivered|Our works regarding the project are added to the wiki pages and tracked with issues.|
+  |Requirements: Software Requirement Specification|Delivered|Functional and non-functional requirements are listed in the project wiki. They are updated when it is needed.|
+|Scenarios|Delivered|Four different user scenarios are listed in the project wiki.|
+|Mockups|Delivered|Screenshots of mockups for web and mobile applications  are listed in the project wiki.|
+|Software Design Documents in UML|Delivered|Use case, class and sequential diagrams are added to the project wiki.|
+|Project Plan| Delivered| Project plan is added to the project wiki.|
+|RAM| Delivered|RAM is added to the project wiki.|
+|Communication Plan|Delivered|Table of the communication plan is added to the project wiki. |
+|Milestone Report|Delivered|Milestone 1 report is added to the project wiki.|
 
 ## 
 
