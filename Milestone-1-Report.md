@@ -427,7 +427,7 @@ Our team has used Lucidchart as a tool for creating use case, sequence,
 and class diagrams for the application. Lucidchart is a web-based
 diagramming and visualization tool that allows for collaborative
 diagramming in real-time. Its ease of use (especially drag and drop
-interface and pre-built templates) and collaborative capabilities. We
+interface and pre-built templates) and collaborative capabilities encouraged us to use it. We
 have worked on the same page together to create use-case and class
 diagrams.
 
