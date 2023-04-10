@@ -1,7 +1,6 @@
 ## Member: Name Surname
 
 ## Responsibilities
-< Overall description of the responsibilities that are assigned to me >
 | Responsibilities|
 |-----------------|
 |In the first week, the task of preparing a personal page template was given. Additionally, I was given the task of creating a personal page and researching my favorite GitHub repository/API.|
