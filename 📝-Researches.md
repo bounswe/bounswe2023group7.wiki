@@ -32,3 +32,5 @@
 + [JoyFreak (Similar Project)](https://github.com/bounswe/bounswe2023group7/wiki/JoyFreak)
 + [Web3 Annotation Model](https://github.com/bounswe/bounswe2023group7/wiki/Web3-Annotation-Model)
 + [Geotagging](https://github.com/bounswe/bounswe2023group7/wiki/Geotagging)
++ [IGN and GameFAQs (Similar Projects)](https://github.com/bounswe/bounswe2023group7/wiki/IGN-and-GameFAQs)
++ [Semantic Search](https://github.com/bounswe/bounswe2023group7/wiki/Semantic-Search)
