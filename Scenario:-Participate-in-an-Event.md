@@ -36,12 +36,12 @@
 
 * User signs up.
 <br>
-<img width="1225" alt="SignUpWeb" src="https://user-images.githubusercontent.com/93437869/230900760-f34adb74-3adb-4a67-b127-1b8662efb831.png">
+<img width="600" alt="SignUpWeb" src="https://user-images.githubusercontent.com/93437869/230900760-f34adb74-3adb-4a67-b127-1b8662efb831.png">
 
 <br/>
 
 
-* User searches for events that she/he is interested.
+* User searches for events that she/he is interested in using the search, filter, and sort functionality. Then he comments using the "comment" button and upvotes the comment he likes.
 <br>
 <img width="600" alt="EventsPageWeb" src="https://user-images.githubusercontent.com/93437869/230900831-a62f49c7-f57b-476a-84aa-5ecbb954e45d.png">
 
@@ -58,7 +58,7 @@
 <br/>
 
 
-* User searches for events that she/he is interested.
+* User searches for events that she/he is interested in using the search, filter, and sort functionality. Then he comments using the "comment" button and upvotes the comment he likes.
 <br>
 <img width="300" alt="EventsMobile" src="https://user-images.githubusercontent.com/93437869/230901253-ae32c724-2f3f-4941-b209-3bda5f9198fe.png">
 <br/>
