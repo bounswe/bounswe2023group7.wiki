@@ -520,7 +520,7 @@ well-organized and effective for the needs of our project.
 
  * Yunus Emre Altuğ <a name="yunus-emre-altug" />
 
- * Ömer Şafak Bebek <a name="omer-safak-bebek" />
+ * [Ömer Şafak Bebek](https://github.com/bounswe/bounswe2023group7/wiki/Individual-Contribution-Report-(%C3%96mer-%C5%9Eafak-Bebek)) <a name="omer-safak-bebek" />
 
  * Melih Gezer<a name="melih-gezer" />
 
