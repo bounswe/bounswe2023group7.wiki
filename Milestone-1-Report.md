@@ -513,7 +513,7 @@ well-organized and effective for the needs of our project.
 
 #  **5. Individual Contribution Reports**<a name="individual-contribution-reports" />
 
- * Fatma Sena Alçı <a name="fatma-sena-alci" />
+ * [Fatma Sena Alçı](https://github.com/bounswe/bounswe2023group7/wiki/Individual-Contribution-Report-(Fatma-Sena-Alçı)) <a name="fatma-sena-alci" />
 
  * Yunus Emre Altuğ <a name="yunus-emre-altug" />
 
