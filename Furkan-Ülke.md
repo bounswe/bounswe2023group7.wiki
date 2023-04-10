@@ -46,7 +46,7 @@ I am interested in every subdomain of history. Also, getting lost in the Tolkien
 | ------------------   | -------------- | -------  |  ------  |  --------  |
 | Attended meeting 1   | Organizational | [Meeting1](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%231-(05.03.2023)) |          | 75 minutes         |
 | Preparing a Repository Research   | Research | [Unity ML-Agents](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Furkan-Ülke))  |  [#7](https://github.com/bounswe/bounswe2023group7/issues/7),[#3](https://github.com/bounswe/bounswe2023group7/issues/3)  |  90 minutes  |
-| Creating Personal Wiki Page   | Documentation | [See](https://github.com/bounswe/bounswe2023group7/wiki/Furkan-Ülke)  | [#1](https://github.com/bounswe/bounswe2023group7/issues/1)   |  60 minutes  |
+| Creating Personal Wiki Page   | Documentation | [Furkan Ülke](https://github.com/bounswe/bounswe2023group7/wiki/Furkan-Ülke)  | [#1](https://github.com/bounswe/bounswe2023group7/issues/1)   |  60 minutes  |
 
 
 </details>
@@ -58,8 +58,8 @@ I am interested in every subdomain of history. Also, getting lost in the Tolkien
 | ------------------   | -------------- | -------  |  ------  |  --------  |
 | Attending meeting 2   | Organizational |  [Meeting #2](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-Notes-%232-(10.03.2023))        |          | 40 Minutes  |
 | Attending Customer Meeting 1 | Organizational | [Customer Meeting #1](https://github.com/bounswe/bounswe2023group7/wiki/Customer-Meeting-%231-(09.03.2023))  |          |  30 minutes  |
-| Adding More Labels   |  Documentation  | [See](https://github.com/bounswe/bounswe2023group7/labels)  |  [#17](https://github.com/bounswe/bounswe2023group7/issues/17) | 45 Minutes  |
-| Adding Base Requirements to Wiki Page  | Requirements | [See](https://github.com/bounswe/bounswe2023group7/wiki/Base-Requirements)  |  [#23](https://github.com/bounswe/bounswe2023group7/issues/23)  |  60 minutes  |
+| Adding More Labels   |  Documentation  | [Issue Labels](https://github.com/bounswe/bounswe2023group7/labels)  |  [#17](https://github.com/bounswe/bounswe2023group7/issues/17) | 45 Minutes  |
+| Adding Base Requirements to Wiki Page  | Requirements | [Base Requirements](https://github.com/bounswe/bounswe2023group7/wiki/Base-Requirements)  |  [#23](https://github.com/bounswe/bounswe2023group7/issues/23)  |  60 minutes  |
 
 
 </details>
@@ -70,7 +70,7 @@ I am interested in every subdomain of history. Also, getting lost in the Tolkien
 | Task                 | Subject        | Result   |  Issues  |  Duration  |
 | ------------------   | -------------- | -------  |  ------  |  --------  |
 | Attended meeting 3   | Organizational |  [Meeting #3](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%233-(17.03.2023))  |   |  75 minutes |
-| Categorizing System Requirements   | Requirements | [See](https://github.com/bounswe/bounswe2023group7/wiki/Requirements-(Draft)#2-system-requirements)  | [#39](https://github.com/bounswe/bounswe2023group7/issues/39),[#31](https://github.com/bounswe/bounswe2023group7/issues/31)  |  120 minutes  |
+| Categorizing System Requirements   | Requirements | [System Requirements](https://github.com/bounswe/bounswe2023group7/wiki/Requirements-(Draft)#2-system-requirements)  | [#39](https://github.com/bounswe/bounswe2023group7/issues/39),[#31](https://github.com/bounswe/bounswe2023group7/issues/31)  |  120 minutes  |
 
 
 </details>
@@ -91,9 +91,9 @@ I am interested in every subdomain of history. Also, getting lost in the Tolkien
 | Task                 | Subject        | Result   |  Issues  |  Duration  |
 | ------------------   | -------------- | -------  |  ------  |  --------  |
 | Attended Meeting 5   | Organizational |  [Meeting #5](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%235-(30.03.2023))  |  |  90 minutes  |
-| Creating Use Case Diagram for Group Finding Feature   | Diagrams | Will be published soon  |  [#55](https://github.com/bounswe/bounswe2023group7/issues/55)  |  90 minutes  |
-| Creating Class Diagram for Group   | Diagrams | Will be published soon  |  [#56](https://github.com/bounswe/bounswe2023group7/issues/56)  |  60 minutes  |
-| Creating Class Diagram for Annotation   | Diagrams | Will be published soon  |  [#57](https://github.com/bounswe/bounswe2023group7/issues/57)  | 45 minutes |
+| Creating Use Case Diagram for Group Finding Feature   | Diagrams | [Use Case Diagrams](https://github.com/bounswe/bounswe2023group7/wiki/Use-Case-Diagrams) |  [#55](https://github.com/bounswe/bounswe2023group7/issues/55)  |  90 minutes  |
+| Creating Class Diagram for Group   | Diagrams | [Class Diagrams](https://github.com/bounswe/bounswe2023group7/wiki/Class-Diagrams) |  [#56](https://github.com/bounswe/bounswe2023group7/issues/56)  |  60 minutes  |
+| Creating Class Diagram for Annotation   | Diagrams | [Class Diagrams](https://github.com/bounswe/bounswe2023group7/wiki/Class-Diagrams) |  [#57](https://github.com/bounswe/bounswe2023group7/issues/57)  | 45 minutes |
 
 
 </details>
@@ -104,10 +104,14 @@ I am interested in every subdomain of history. Also, getting lost in the Tolkien
 | Task                 | Subject        | Result   |  Issues  |  Duration  |
 | ------------------   | -------------- | -------  |  ------  |  --------  |
 | Attended Meeting 6   | Organizational | [Meeting #6](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%236-(05.04.2023)) |  | 105 minutes |
-| Creating Use Case Diagram for Annotation   | Diagrams | TBA  | [#82](https://github.com/bounswe/bounswe2023group7/issues/82) | 30 minutes |
-| Creating Group Sequence Diagrams | Diagrams | [See](https://github.com/bounswe/bounswe2023group7/wiki/Sequence-Diagrams)  | [#85](https://github.com/bounswe/bounswe2023group7/issues/85), [#86](https://github.com/bounswe/bounswe2023group7/issues/86) | 120 minutes |
-| Format Changing in Class Diagram | Diagrams | TBA | [#84](https://github.com/bounswe/bounswe2023group7/issues/84) | 10 minutes |
-| Use Case Diagram Revision | Diagrams | TBA | [#83](https://github.com/bounswe/bounswe2023group7/issues/83) | 20 minutes |
+| Creating Use Case Diagram for Annotation   | Diagrams | [Use Case Diagrams](https://github.com/bounswe/bounswe2023group7/wiki/Use-Case-Diagrams) | [#82](https://github.com/bounswe/bounswe2023group7/issues/82) | 30 minutes |
+| Creating Group Sequence Diagrams | Diagrams | [Sequence Diagrams](https://github.com/bounswe/bounswe2023group7/wiki/Sequence-Diagrams)  | [#85](https://github.com/bounswe/bounswe2023group7/issues/85), [#86](https://github.com/bounswe/bounswe2023group7/issues/86) | 120 minutes |
+| Format Changing in Class Diagram | Diagrams | [Class Diagrams](https://github.com/bounswe/bounswe2023group7/wiki/Class-Diagrams) | [#84](https://github.com/bounswe/bounswe2023group7/issues/84) | 10 minutes |
+| Use Case Diagram Revision | Diagrams | [Use Case Diagrams](https://github.com/bounswe/bounswe2023group7/wiki/Use-Case-Diagrams) | [#83](https://github.com/bounswe/bounswe2023group7/issues/83) | 20 minutes |
+| Attended Meeting 7 | Organizational | [Meeting #7](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%237-(08.04.2023)) |  | 90 minutes |
+| Creating user scenario for finding and joining a group actions  | Design | [Scenario #1: Join a Group](https://github.com/bounswe/bounswe2023group7/wiki/Scenario-%231:-Join-a-Group) | [#111](https://github.com/bounswe/bounswe2023group7/issues/111) | 75 minutes |
+| Preparing individual report | Milestone | [Individual Report - Furkan Ülke](https://github.com/bounswe/bounswe2023group7/wiki/Invidual-Contribution-Report-(Furkan-Ülke))| [#114](https://github.com/bounswe/bounswe2023group7/issues/114) | 150 minutes |
+| Filling RAM Table  | Milestone | [Individual Report - Furkan Ülke](https://github.com/bounswe/bounswe2023group7/wiki/Invidual-Contribution-Report-(Furkan-Ülke)) | [#114](https://github.com/bounswe/bounswe2023group7/issues/114) | 15 minutes |
 
 
 </details>
