@@ -1,12 +1,15 @@
 * [Mock up](https://www.figma.com/file/ys7rBkkB4wAThXJVYEscff/Design?node-id=0%3A1&t=l7Y0IO7oOoZAybse-1)
-* [User Scenarios and Mockups](https://github.com/bounswe/bounswe2023group7/wiki/Mock-Up-Sceniros)
 
 ## Login & Sign Up
 
 <details><summary>Web</summary>
 
 * Login Page <br> 
-<img width="2988" alt="Design (6)" src="https://user-images.githubusercontent.com/70536420/230781431-247bc176-8876-465e-9461-a5512bf04c08.png">
+<img width="900" alt="login web" src="https://user-images.githubusercontent.com/69367633/230894726-81355d96-7a11-4a9a-9cba-ff9a65c2535b.png">
+
+* Sign up Page <br>
+<img width="900" alt="sign up web" src="https://user-images.githubusercontent.com/69367633/230894863-e5b91fde-0c84-4645-bd31-c760cf4c89f3.png">
+
 
 </details>
 
