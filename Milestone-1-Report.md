@@ -526,7 +526,7 @@ well-organized and effective for the needs of our project.
 
  * [Muhammet Tayyip Kamiloğlu](https://github.com/bounswe/bounswe2023group7/wiki/Individual-Contribution-Report-(Muhammet-Tayyip-Kamilo%C4%9Flu)) <a name="muhammet-tayyip-kamiloglu" />
 
- * Hakan Karakuş <a name="hakan-karakus" />
+ * [Hakan Karakuş](https://github.com/bounswe/bounswe2023group7/wiki/Individual-Contribution-Report-(Hakan-Karaku%C5%9F)) <a name="hakan-karakus" />
 
  * [Elif Kızılkaya](https://github.com/bounswe/bounswe2023group7/wiki/Individual-Contribution-Report-(Elif-K%C4%B1z%C4%B1lkaya))<a name="elif-kizilkaya" />
 
