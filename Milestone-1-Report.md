@@ -1,5 +1,13 @@
 # Milestone 1 Deliverables
 
+<font size="10">CMPE 352</font> 
+
+**Milestone 1 Report**
+
+**The Game Forum Project**
+
+**2023-Group 7**
+
 ## Requirements
 * [Software Requirement Specification](https://github.com/bounswe/bounswe2023group7/wiki/Requirements)
 * [User Scenarios](https://github.com/bounswe/bounswe2023group7/wiki/User-Scenarios)
@@ -17,15 +25,6 @@ You can access our project plan from this [link](https://github.com/bounswe/boun
 You can access our Responsibility Assignment Matrix (RAM) from this [link](https://github.com/bounswe/bounswe2023group7/wiki/Responsibility-Assignment-Matrix-(RAM)).
 ## Communication Plan
 You can access our communication plan using this [link](https://github.com/bounswe/bounswe2023group7/wiki/Communication-Plan).
-## Milestone Report
-
-CMPE 352
-
-**Milestone 1 Report**
-
-The Game Forum Project
-
-2023-Group 7
 
 ## 👤 Contributors
 - [*Elif Kızılkaya*](https://github.com/bounswe/bounswe2023group7/wiki/Elif-K%C4%B1z%C4%B1lkaya)
