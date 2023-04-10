@@ -63,7 +63,7 @@
 | I reviewed the past works of the given tasks and presented them to our group for discussion at the meetings. |
 | I moderated 5 of our 7 meetings. |
 | In the PS I attended, I took notes about feedback that our repository and work receive and shared them with my group. |
-| I helped finding a meeting room for the meetings 5 & 6 |
+| I helped finding a meeting room for the meetings 5 & 6. |
 
 
 
