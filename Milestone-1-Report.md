@@ -1,12 +1,10 @@
 # Milestone 1 Deliverables
 
-<font size="10">CMPE 352</font> 
+<p align="center">
+ <img width="339" alt="Design (17)" src="https://user-images.githubusercontent.com/69367633/230978779-c3f37af7-1413-48a0-9b8e-76b78100e29e.png">
+</p>
 
-**Milestone 1 Report**
 
-**The Game Forum Project**
-
-**2023-Group 7**
 
 ## Requirements
 * [Software Requirement Specification](https://github.com/bounswe/bounswe2023group7/wiki/Requirements)
