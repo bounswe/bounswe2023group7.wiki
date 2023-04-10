@@ -27,17 +27,43 @@ _To talk about my group, we are the junior and senior students of Boğaziçi Uni
 
 ## Main Contributions
 
-| My Contributions     | Link to Work   | Duration           | Related Issues      |
-| ------------------   | -------------- | -------            |-------------------- |
-| Overall Description  | link           | 1 hour 30 minutes  | #1 #2               |
+| My Contributions                 | Subject        | Link to Work  | Related Issues |Duration|Description|
+| ------------------   | -------------- | -------  |-------  |-------  |-------  |
+| Prepared a repository research. | Research| [See](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(Yunus-Emre-Altu%C4%9F))|[#9](https://github.com/bounswe/bounswe2023group7/issues/9),[#3](https://github.com/bounswe/bounswe2023group7/issues/3)|90 Minutes|Repo structure, ReadMe and code of DS4Windows was analyzed.|
+| Created my wiki page.   | Documentation|[See](https://github.com/bounswe/bounswe2023group7/wiki/Yunus-Emre-Altu%C4%9F) |[#1](https://github.com/bounswe/bounswe2023group7/issues/1)|30 Minutes|It is revised every week.|
+| Designed the README.md.   | Documentation|   [See](https://github.com/bounswe/bounswe2023group7/blob/main/README.md)|[#14](https://github.com/bounswe/bounswe2023group7/issues/14)|75 Minutes|Description, table of contents, contributors were added and some revisions were done after that.|
+| Created the requirements page.   | Requirements |   [See](https://github.com/bounswe/bounswe2023group7/wiki/Requirements-(Draft))        |[#32](https://github.com/bounswe/bounswe2023group7/issues/32)|15 Minutes|The content we created are collected and indexed by me.|
+|Formalized the user requirements. | Requirements |   [See](https://github.com/bounswe/bounswe2023group7/wiki/Requirements-(Draft)#1-user-requirements)        |[#37](https://github.com/bounswe/bounswe2023group7/issues/37)|6 Hours|All user requirements were elicitated by me in this page.|
+|Formalized the non-functional requirements.   | Requirements |   [See](https://github.com/bounswe/bounswe2023group7/wiki/Requirements-(Draft)#-non-functional-requirements)|[#36](https://github.com/bounswe/bounswe2023group7/issues/36)|1 Hour|Performance and compatibility parts prapared by me.|
+|Revised User, System and Non-Functional Requirements|Requirements|[See](https://github.com/bounswe/bounswe2023group7/wiki/Requirements)|[#45](https://github.com/bounswe/bounswe2023group7/issues/45) [#46](https://github.com/bounswe/bounswe2023group7/issues/46) [#48](https://github.com/bounswe/bounswe2023group7/issues/48) [#53](https://github.com/bounswe/bounswe2023group7/issues/53)|6 Hours|After opinions of group in the meeting, discussed with Elif Kızılkaya and Sena Alçı, made major alterations on requirements and created a new requirements page with a better design in two days. Adjusted face to face meeting on Thursday with Sena and Elif and on Friday with Elif. I am making still small revisions on the page.|
+|Wrote Glossary for Requirements|Requirements|[See](https://github.com/bounswe/bounswe2023group7/wiki/Requirements)|[#54](https://github.com/bounswe/bounswe2023group7/issues/54)|75 Minutes|I defined terms what we decided to explain in revision meetings.|
+|Drew the use case diagram of event actions. | Design|[See](https://github.com/bounswe/bounswe2023group7/wiki/Use-Case-Diagrams)  | [#63](https://github.com/bounswe/bounswe2023group7/issues/63)|75 Minutes|Checked the requirements, listed actions and connected them with the user based on diagram rules.|
+|Drew the class diagram of Event class and EventComment. | Design|[See](https://github.com/bounswe/bounswe2023group7/wiki/Class-Diagrams)  | [#64](https://github.com/bounswe/bounswe2023group7/issues/64)|75 Minutes|Checked the requirements, thought how class can be implemented and connected these two classes with the other classes based on uml rules. |
+|Drew the class diagram of administration class. | Design|[See](https://github.com/bounswe/bounswe2023group7/wiki/Class-Diagrams)   |[#64](https://github.com/bounswe/bounswe2023group7/issues/64) |25 Minutes|Created admin subclass of user and functions were delivered. |
+|Drew the sequence diagram of 4 event actions.| Design| [See](https://github.com/bounswe/bounswe2023group7/wiki/Sequence-Diagrams) |[#87](https://github.com/bounswe/bounswe2023group7/issues/87) |60 Minutes|Created  sequence for joining, creating, leaving event sequence diagrams and adding comment to event|
+|Created Comment class and its subclasses.| Design| [See](https://github.com/bounswe/bounswe2023group7/wiki/Class-Diagrams) |[#88](https://github.com/bounswe/bounswe2023group7/issues/88) |30 Minutes|Drew the class diagram of Comment class and its subclasses ReviewComment, ForumComment other than EventComment which was drawn previous week.|
+|Taken and published notes for Meeting #7. | Organizational| [See](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%237-(08.04.2023)) |[#105](https://github.com/bounswe/bounswe2023group7/issues/105) |45 Minutes|I published our notes to Github.|
+| Created project plan. | Project Plan| [See](https://github.com/bounswe/bounswe2023group7/wiki/Project-Plan) |[#102](https://github.com/bounswe/bounswe2023group7/issues/102) |240 Minutes|With Tayyip and Elif, we got together and created a project plan before milestone deadline. We reviewed all issues and meeting notes to list all tasks which are given all group members.|
+| Created individual report. | Documentation| [See]| [#123](https://github.com/bounswe/bounswe2023group7/issues/123)||I created a self report which explains all what I must have done and did in the period from beginning of the term.|
 
 ## Management Related Significant Issues
 
-| Issues     |
-|------------|
-| #1         |
+| Issues     |Description|Link to Work|Issues|
+|------------|--|--|--|
+| Requirements |Before elicitating, I had thought much about what this platform requires, and then we were assigned to elicitate user requirements and non-functional requirements. Additionally, we should create a descriptive content to help mockup designers in the team on two days. I wrote almost all user requirements and half of the non-functional requirements. After lecture, I understood, I needed to rewrite game page requirements. Also group finding was much simpler in requirements which I had written. I wanted review them with some group members to eliminate mistakes and prepare a content which does not need a major revision in a short term. In revision meetings, I explained what I had denoted in the articles. Thus, I realised which quotes are clear someone to understand and we changed some sentences. We made some organizational alterations in page, we reindexed articles, added requirements for group finding and review. Shortly, we formalized the requirements. Then I added a glossary. Until today, I made some minor revisions and major revisions with confering on my teammates. |[1. Requirements Draft](https://github.com/bounswe/bounswe2023group7/wiki/Requirements-(Draft)) <br><br>[2. Requirements](https://github.com/bounswe/bounswe2023group7/wiki/Requirements)<br><br>[3. Requirement Revisions](https://github.com/bounswe/bounswe2023group7/wiki/Requirements/_history)|sas|
 
+
+1. Requirement Draft: The first requirements page which I uploaded.
+2. Requirement: The second requirements page which I, Elif and Sena revised in two meetings and Elif uploaded.
+3. Requirement Revisions: I made 23 revisions on the page:
+> - Some of the revisions are made due to adjusting again desirability of requirements. For instance, some requirements will be more difficult to handle and are not mentioned in description. After consulting them, I made changes. These can be done in two ways: Converting "shall" to "should" in the article, or removing the article.
+> - Some of the revisions made for eliminating bad expressions.
+> - Some of the revisions made for preventing contradiction between articles.
+> - Some of the revisions made for correcting typos and grammar failures.
+> - Some of the revisions made due to Markdown mistakes which I realized after revising requirements.
+> - Some of the revisions made for adding glossary.
+> - Some of the revisions made for reindexing the articles.
 
 ## Additional Information (optional)
-< Further relevant information related to my contributions >
+I attended all weekly team meetings, customer meeting, all problem sessions and lectures to gain a perspective in this project management.
 
