@@ -25,7 +25,18 @@
 
 | My Contributions     | Link to Work   | Duration           | Related Issues      |
 | ------------------   | -------------- | -------            |-------------------- |
-| Overall Description  | link           | 1 hour 30 minutes  | #1 #2               |
+| I prepared my personal page by following the template. | [Muhammet Tayyip Kamiloğlu](https://github.com/bounswe/bounswe2023group7/wiki/Muhammet-Tayyip-Kamilo%C4%9Flu) | 1 hour  | [#1](https://github.com/bounswe/bounswe2023group7/issues/1) |
+| I created research page for GitHub repo of Flutter | [Flutter](https://github.com/bounswe/bounswe2023group7/wiki/Favorite-Repository-(M.-Tayyip-Kamilo%C4%9Flu)) | 45 minutes | [#3](https://github.com/bounswe/bounswe2023group7/issues/3) [#6](https://github.com/bounswe/bounswe2023group7/issues/6) |
+| Editing wiki sidebar| | 15 minutes | [#22](https://github.com/bounswe/bounswe2023group7/issues/22) | 
+| Research about GeoTagging| [Geotaggging](https://github.com/bounswe/bounswe2023group7/wiki/Geotagging) | 30 minutes | [#38](https://github.com/bounswe/bounswe2023group7/issues/38) | 
+| Meeting 5 Notes| [Meeting #5 Notes](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%235-(30.03.2023)) | 30 minutes | [#59](https://github.com/bounswe/bounswe2023group7/issues/59) | 
+| Admin use case diagram| [Use Case Diagrams](https://github.com/bounswe/bounswe2023group7/wiki/Use-Case-Diagrams) | 90 minutes | [#65](https://github.com/bounswe/bounswe2023group7/issues/65) | 
+| Banning user from commenting sequence diagram| [Sequence Diagrams](https://github.com/bounswe/bounswe2023group7/wiki/Sequence-Diagrams) | 1 hour | [#80](https://github.com/bounswe/bounswe2023group7/issues/80) | 
+| Review Class Diagram | [Class Diagrams](https://github.com/bounswe/bounswe2023group7/wiki/Class-Diagrams) | 30 minutes |[#81](https://github.com/bounswe/bounswe2023group7/issues/81) | 
+| Milestone Report - Evaluation of Deliverables| [Milestone 1 Report](https://github.com/bounswe/bounswe2023group7/wiki/Milestone-1-Report) | 90 minutes | [#108](https://github.com/bounswe/bounswe2023group7/issues/108) | 
+| Milestone Report - Executive Summary | [Milestone 1 Report](https://github.com/bounswe/bounswe2023group7/wiki/Milestone-1-Report)| 90 minutes  | [#107](https://github.com/bounswe/bounswe2023group7/issues/107) | 
+| Project Planning | [Milestone 1 Report](https://github.com/bounswe/bounswe2023group7/wiki/Milestone-1-Report)| 6 hours | [#102](https://github.com/bounswe/bounswe2023group7/issues/102)| 
+| Milestone Report - Individual Contribution Report | [Individual Report](https://github.com/bounswe/bounswe2023group7/wiki/Individual-Contribution-Report-(Muhammet-Tayyip-Kamilo%C4%9Flu)) | 2 Hours | [#106](https://github.com/bounswe/bounswe2023group7/issues/106) | 
 
 ## Management Related Significant Issues
 
