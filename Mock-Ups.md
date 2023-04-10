@@ -8,7 +8,7 @@
 <img width="900" alt="login web" src="https://user-images.githubusercontent.com/69367633/230894726-81355d96-7a11-4a9a-9cba-ff9a65c2535b.png">
 
 * Sign up Page <br>
-<img width="900" alt="sign up web" src="https://user-images.githubusercontent.com/69367633/230894863-e5b91fde-0c84-4645-bd31-c760cf4c89f3.png">
+
 
 
 </details>
