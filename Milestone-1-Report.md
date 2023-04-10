@@ -53,13 +53,13 @@ The Game Forum Project
 ](#evaluation-of-the-status-of-deliverables)
 
     * [3.1 Project Repository](#project-repository)
-    * [3.2 Requirements](#requirements)
+    * [3.2 Requirements](#project-requirements)
     * [3.3 Scenarios](#scenarios)
     * [3.4 Software Design Documents in UML](#software-design-documents-in-uml)
         * [3.4.1 Use Case Diagrams](#use-case-diagrams)
         * [3.4.2 Class Diagrams](#class-diagrams)
         * [3.4.3 Sequence Diagrams](#sequence-diagrams)
-    * [3.5 Communication Plan](#communication-plan)
+    * [3.5 Communication Plan](#communication-plan-three)
     * [3.6 Project Plan & RAM](#project-plan-ram)
 
 * [4. Evaluation of Tools and Processes](#evaluation-of-tools-and-processes)
@@ -80,7 +80,7 @@ The Game Forum Project
 
 # **1. Executive Summary**<a name="executive-summary" />
 
-##  **1.1. Project Description**<a name="executive-summary" />
+##  **1.1. Project Description**<a name="project-description" />
 
 Welcome to our project, a gaming community platform designed for gamers,
 e-sport players and developers to connect and cooperate. The objective
@@ -238,7 +238,7 @@ needed, and marked them as completed after finishing the task.
 Consequently, our repository encompasses a thorough compilation of our
 work, including all relevant details.
 
-## **3.2. Requirements**<a name="requirements" />
+## **3.2. Requirements**<a name="project-requirements" />
 
 Suzan Hoca, instructed in the lecture a strategy to divide the project
 requirements into two main categories: functional requirements and
@@ -328,7 +328,7 @@ sufficient to cover the most crucial ones. Consistency between the class
 diagram, use case diagram, and sequence diagrams is crucial, and the
 latter are designed accordingly.
 
-## **3.5. Communication Plan**<a name="communication-plan" />
+## **3.5. Communication Plan**<a name="communication-plan-three" />
 
 When our groups were initially formed, we established a WhatsApp group
 for communication. We deliberated on which communication channel to use,
@@ -524,7 +524,7 @@ well-organized and effective for the needs of our project.
 
  * Melih Gezer<a name="melih-gezer" />
 
- * Muhammet Tayyip Kamiloğlu <a name="muhammet-tayyip-kamiloglu" />
+ * [Muhammet Tayyip Kamiloğlu](https://github.com/bounswe/bounswe2023group7/wiki/Individual-Contribution-Report-(Muhammet-Tayyip-Kamilo%C4%9Flu)) <a name="muhammet-tayyip-kamiloglu" />
 
  * Hakan Karakuş <a name="hakan-karakus" />
 
