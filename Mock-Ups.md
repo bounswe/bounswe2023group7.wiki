@@ -83,16 +83,20 @@
 
 <details><summary>Web</summary>
 
-* Game Profile Page & Create Review <br> 
-<img width="2950" alt="Design (8)" src="https://user-images.githubusercontent.com/70536420/230781798-d76529fc-28e7-4304-9e3c-b48c87c4afb9.png">
+* Game Profile Page <br> 
+<img width="900" alt="game profile web" src="https://user-images.githubusercontent.com/69367633/230899505-6eb3cf4c-f520-4e27-a402-36695650c0cd.png">
+
+
+* Create Review <br> 
+<img width="450" alt="create review" src="https://user-images.githubusercontent.com/69367633/230899448-0317fbaf-5162-40b2-897f-e48640220bd6.png">
+
 
 </details>
 
 <details><summary>Mobile</summary>
 
 * Game Profile Page <br> 
-<img width="617" alt="Design (9)" src="https://user-images.githubusercontent.com/70536420/230781806-5ab178c9-a8c8-4674-8e16-4db597e148d6.png">
-
+<img width="240" alt="game page mobil" src="https://user-images.githubusercontent.com/69367633/230899025-0b9722c7-4b09-41bf-9dfb-b500abbd8cc7.png">
 
 
 </details>
