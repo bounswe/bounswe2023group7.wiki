@@ -48,22 +48,7 @@ _To talk about my group, we are the junior and senior students of Boğaziçi Uni
 
 ## Management Related Significant Issues
 
-| Issues     |Description|Link to Work|Issues|
-|------------|--|--|--|
-| Requirements |Before elicitating, I had thought much about what this platform requires, and then we were assigned to elicitate user requirements and non-functional requirements. Additionally, we should create a descriptive content to help mockup designers in the team on two days. I wrote almost all user requirements and half of the non-functional requirements. After lecture, I understood, I needed to rewrite game page requirements. Also group finding was much simpler in requirements which I had written. I wanted review them with some group members to eliminate mistakes and prepare a content which does not need a major revision in a short term. In revision meetings, I explained what I had denoted in the articles. Thus, I realised which quotes are clear someone to understand and we changed some sentences. We made some organizational alterations in page, we reindexed articles, added requirements for group finding and review. Shortly, we formalized the requirements. Then I added a glossary. Until today, I made some minor revisions and major revisions with confering on my teammates. |[1. Requirements Draft](https://github.com/bounswe/bounswe2023group7/wiki/Requirements-(Draft)) <br><br>[2. Requirements](https://github.com/bounswe/bounswe2023group7/wiki/Requirements)<br><br>[3. Requirement Revisions](https://github.com/bounswe/bounswe2023group7/wiki/Requirements/_history)|[#32](https://github.com/bounswe/bounswe2023group7/issues/32)<br>[#36](https://github.com/bounswe/bounswe2023group7/issues/36)<br>[#37](https://github.com/bounswe/bounswe2023group7/issues/37)<br>[#45](https://github.com/bounswe/bounswe2023group7/issues/45)<br> [#46](https://github.com/bounswe/bounswe2023group7/issues/46)<br> [#48](https://github.com/bounswe/bounswe2023group7/issues/48) <br>[#53](https://github.com/bounswe/bounswe2023group7/issues/53)<br>[#54](https://github.com/bounswe/bounswe2023group7/issues/54)|
 
-
-1. Requirement Draft: The first requirements page which I uploaded.
-2. Requirement: The second requirements page which I, Elif and Sena revised in two meetings and Elif uploaded.
-3. Requirement Revisions: I made 23 revisions on the page:
-> - Some of the revisions are made due to adjusting again desirability of requirements. For instance, some requirements will be more difficult to handle and are not mentioned in description. After consulting them, I made changes. These can be done in two ways: Converting "shall" to "should" in the article, or removing the article.
-> - Some of the revisions made for adding basic user actions which we forgot to mention.
-> - Some of the revisions made for eliminating bad expressions.
-> - Some of the revisions made for preventing contradiction between articles.
-> - Some of the revisions made for correcting typos and grammar failures.
-> - Some of the revisions made due to Markdown mistakes which I realized after revising requirements.
-> - Some of the revisions made for adding glossary.
-> - Some of the revisions made for reindexing the articles.
 
 ## Additional Information 
 I attended all weekly team meetings, customer meeting, all problem sessions and lectures to gain a perspective in this project management.
