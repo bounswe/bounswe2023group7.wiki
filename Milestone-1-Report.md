@@ -27,120 +27,108 @@ The Game Forum Project
 
 2023-Group 7
 
-[Contributors]{.underline}
+## 👤 Contributors
+- [*Elif Kızılkaya*](https://github.com/bounswe/bounswe2023group7/wiki/Elif-K%C4%B1z%C4%B1lkaya)
+- [*Fatma Sena Alçı*](https://github.com/bounswe/bounswe2023group7/wiki/Fatma-Sena-Al%C3%A7%C4%B1)
+- [*Furkan Ülke*](https://github.com/bounswe/bounswe2023group7/wiki/Furkan-%C3%9Clke)
+- [*Güney Yüksel*](https://github.com/bounswe/bounswe2023group7/wiki/G%C3%BCney-Y%C3%BCksel)
+- [*Hakan Karakuş*](https://github.com/bounswe/bounswe2023group7/wiki/Hakan-Karaku%C5%9F)
+- [*Marcel Namyslo*](https://github.com/bounswe/bounswe2023group7/wiki/Marcel)
+- [*Mehmet Tuluyhan Sözen*](https://github.com/bounswe/bounswe2023group7/wiki/Mehmet-Tuluyhan-S%C3%B6zen)
+- [*Melih Gezer*](https://github.com/bounswe/bounswe2023group7/wiki/Melih-Gezer)
+- [*Muhammet Tayyip Kamiloğlu*](https://github.com/bounswe/bounswe2023group7/wiki/Muhammet-Tayyip-Kamilo%C4%9Flu)
+- [*Ömer Şafak Bebek*](https://github.com/bounswe/bounswe2023group7/wiki/%C3%96mer-%C5%9Eafak-Bebek)
+- [*Yunus Emre Altuğ*](https://github.com/bounswe/bounswe2023group7/wiki/Yunus-Emre-Altu%C4%9F)
 
-Elif Kızılkaya
+## Table of Contents
 
-Fatma Sena Alçı
+[1. Executive Summary](#executive-summary)
 
-Furkan Ülke
-
-Güney Yüksel
-
-Hakan Karakuş
-
-Marcel Namyslo
-
-Mehmet Tuluyhan Sözen
-
-Melih Gezer
-
-Muhammet Tayyip Kamiloğlu
-
-Ömer Şafak Bebek
-
-Yunus Emre Altuğ
-
-Table of Contents
-
-[**1. Executive Summary 2**](#executive-summary)
-
-> [1.1 Project Description 2](#project-description)
+> [1.1 Project Description](#project-description)
 >
-> [1.2 Status of Project 3](#status-of-project)
+> [1.2 Status of Project](#status-of-project)
 >
-> [1.3 Forward Plan 4](#forward-plan)
+> [1.3 Forward Plan](#forward-plan)
 
-[**2. List and Status of Deliverables
-5**](#list-and-status-of-deliverables)
+[2. List and Status of Deliverables ](#list-and-status-of-deliverables)
 
-[**3. Evaluation of the Status of Deliverables
-6**](#evaluation-of-the-status-of-deliverables)
+[3. Evaluation of the Status of Deliverables
+](#evaluation-of-the-status-of-deliverables)
 
-> [3.1 Project Repository 6](#project-repository)
+> [3.1 Project Repository](#project-repository)
 >
-> [3.2 Requirements 6](#requirements)
+> [3.2 Requirements](#requirements)
 >
-> [3.3 Scenarios 7](#scenarios)
+> [3.3 Scenarios](#scenarios)
 >
 > [3.4 Software Design Documents in UML
-> 7](#software-design-documents-in-uml)
+>  ](#software-design-documents-in-uml)
 >
-> [3.4.1 Use Case Diagrams 7](#use-case-diagrams)
+>> [3.4.1 Use Case Diagrams](#use-case-diagrams)
 >
-> [3.4.2 Class Diagrams 7](#class-diagrams)
+>> [3.4.2 Class Diagrams](#class-diagrams)
 >
-> [3.4.3 Sequence Diagrams 8](#sequence-diagrams)
+>> [3.4.3 Sequence Diagrams](#sequence-diagrams)
 >
-> [3.5 Communication Plan 8](#communication-plan)
+> [3.5 Communication Plan](#communication-plan)
 >
-> [3.6 Project Plan & RAM 8](#project-plan-ram)
+> [3.6 Project Plan & RAM](#project-plan-ram)
 
-[**4. Evaluation of Tools and Processes
-9**](#evaluation-of-tools-and-processes)
+[4. Evaluation of Tools and Processes
+](#evaluation-of-tools-and-processes)
 
-> [4.1. Evaluation of Tools 9](#evaluation-of-tools)
+> [4.1. Evaluation of Tools](#evaluation-of-tools)
 >
-> [4.1.1. GitHub 9](#github)
+>> [4.1.1. GitHub](#github)
 >
-> [4.1.2. Discord 9](#discord)
+>> [4.1.2. Discord ](#discord)
 >
-> [4.1.3. Whatsapp 9](#whatsapp)
+>> [4.1.3. Whatsapp ](#whatsapp)
 >
-> [4.1.4. Lucidchart 10](#lucidchart)
+>> [4.1.4. Lucidchart ](#lucidchart)
 >
-> [4.1.5. ProjectLibre 10](#projectlibre)
+>> [4.1.5. ProjectLibre](#projectlibre)
 >
-> [4.1.6. Figma 10](#figma)
+>> [4.1.6. Figma ](#figma)
 >
-> [4.2. Evaluation of Processes 10](#evaluation-of-processes)
+> [4.2. Evaluation of Processes ](#evaluation-of-processes)
 >
-> [4.2.1. Team Meetings 10](#team-meetings)
+>> [4.2.1. Team Meetings ](#team-meetings)
 >
-> [4.2.2. PS & Customer Meetings & Lectures
-> 11](#ps-customer-meetings-lectures)
+>> [4.2.2. PS & Customer Meetings & Lectures
+> ](#ps-customer-meetings-lectures)
 >
-> [4.2.3. Issue Management 11](#issue-management)
+>> [4.2.3. Issue Management](#issue-management)
 
-[**5. Individual Contribution Reports
-12**](#individual-contribution-reports)
+[5. Individual Contribution Reports
+](#individual-contribution-reports)
 
-> [5.1. Fatma Sena Alçı 12](#fatma-sena-alçı)
+> [5.1. Fatma Sena Alçı ](#fatma-sena-alçı)
 >
-> [5.2. Yunus Emre Altuğ 12](#yunus-emre-altuğ)
+> [5.2. Yunus Emre Altuğ](#yunus-emre-altuğ)
 >
-> [5.3. Ömer Şafak Bebek 12](#ömer-şafak-bebek)
+> [5.3. Ömer Şafak Bebek ](#ömer-şafak-bebek)
 >
-> [5.4. Melih Gezer 12](#melih-gezer)
+> [5.4. Melih Gezer ](#melih-gezer)
 >
-> [5.5. Muhammet Tayyip Kamiloğlu 12](#muhammet-tayyip-kamiloğlu)
+> [5.5. Muhammet Tayyip Kamiloğlu](#muhammet-tayyip-kamiloğlu)
 >
-> [5.6. Hakan Karakuş 12](#hakan-karakuş)
+> [5.6. Hakan Karakuş](#hakan-karakuş)
 >
-> [5.7. Elif Kızılkaya 12](#elif-kızılkaya)
+> [5.7. Elif Kızılkaya](#elif-kızılkaya)
 >
-> [5.8. Marcel Namyslo 12](#marcel-namyslo)
+> [5.8. Marcel Namyslo ](#marcel-namyslo)
 >
-> [5.9. Mehmet Tuluyhan Sözen 12](#mehmet-tuluyhan-sözen)
+> [5.9. Mehmet Tuluyhan Sözen ](#mehmet-tuluyhan-sözen)
 >
-> [5.10. Furkan Ülke 12](#furkan-ülke)
+> [5.10. Furkan Ülke ](#furkan-ülke)
 >
 > [5.11. Güney Yüksel](#güney-yüksel)
-> [12](#httpsgithub.combounswebounswe2023group7wikiindividual-contribution-report-güney-yüksel)
 
-1.  # **Executive Summary**
 
-    1.  ##  **Project Description**
+# **1. Executive Summary**
+
+##  **1.1. Project Description**
 
 Welcome to our project, a gaming community platform designed for gamers,
 e-sport players and developers to connect and cooperate. The objective
@@ -168,7 +156,7 @@ eSports players access to one another. We hope that users will find the
 platform informative, user-friendly, and helpful in enhancing their
 overall experience.
 
-##  **Status of Project**
+##  **1.2. Status of Project**
 
 Since the initiation of the project, the team has been highly organized
 and efficient in their approach. The team\'s first step was to establish
@@ -220,7 +208,7 @@ team member filled in their respective boxes based on their progress
 thus far. Lastly, we individually documented our accomplishments in the
 Milestone-1 report.
 
-## **Forward Plan** 
+## **1.3. Forward Plan** 
 
 Firstly, we plan to make some important decisions regarding the
 scheduling of meetings and assigning reviewers. Our communication with
@@ -242,7 +230,7 @@ As a team that values punctuality, effective communication, and
 determination, we are confident that we will successfully execute the
 project and deliver quality results.
 
-# **List and Status of Deliverables**
+# **2. List and Status of Deliverables**
 
   -----------------------------------------------------------------------
   **Deliverable**         **Status**              **Description**
@@ -291,9 +279,9 @@ project and deliver quality results.
 
 ## 
 
-3.  # **Evaluation of the Status of Deliverables**
+# **3. Evaluation of the Status of Deliverables**
 
-    1.  ## Project Repository
+## **3.1. Project Repository**
 
 Our team utilizes GitHub as a central hub for both project management
 and external communication regarding our ongoing project. The repository
@@ -331,7 +319,7 @@ needed, and marked them as completed after finishing the task.
 Consequently, our repository encompasses a thorough compilation of our
 work, including all relevant details.
 
-## Requirements
+## **3.2. Requirements**
 
 Suzan Hoca, instructed in the lecture a strategy to divide the project
 requirements into two main categories: functional requirements and
@@ -347,7 +335,7 @@ Additionally, splitting the requirements into separate headings enabled
 us to distribute the work equitably and impartially among the team
 members.
 
-## Scenarios
+## **3.3. Scenarios**
 
 We have developed four distinct scenarios to showcase the key features
 of our website: Events, Forums, Groups, and Game Pages. Each scenario
@@ -359,7 +347,7 @@ included mock-ups of the pages where these scenarios take place. We
 believe that these scenarios will highlight the unique aspects of our
 website and demonstrate its value to potential users.
 
-## Software Design Documents in UML
+## **3.4. Software Design Documents in UML**
 
 The team worked together to create three different types of diagrams -
 use case, class, and sequence diagrams - that demonstrate and summarize
@@ -369,7 +357,7 @@ features of the Lucidchart software. Although these diagrams have
 already been designed, we will keep them current by incorporating any
 changes that may emerge throughout the project\'s development.
 
-##  Use Case Diagrams
+###  **3.4.1 Use Case Diagrams**
 
 The use-case diagram is a graphical representation that displays how
 users interact with the system and the different pathways available for
@@ -384,7 +372,7 @@ the included use case\'s behavior is part of the base use case, and the
 at the use-case diagram, anyone can understand the steps each user type
 needs to follow to use our application\'s services.
 
-##  Class Diagrams
+###  **3.4.2. Class Diagrams**
 
 The class diagram is a visual representation that displays the structure
 of our project by providing a comprehensive list of all classes, their
@@ -408,7 +396,7 @@ arrow with an unfilled triangle head pointing to the superclass, and it
 indicates that the subclass inherits all of the attributes and methods
 of the superclass.
 
-##  Sequence Diagrams
+### **3.4.3. Sequence Diagrams**
 
 During system operation, classes and their functions are utilized to
 carry out tasks, while sequence diagrams are employed to explain object
@@ -421,7 +409,7 @@ sufficient to cover the most crucial ones. Consistency between the class
 diagram, use case diagram, and sequence diagrams is crucial, and the
 latter are designed accordingly.
 
-## Communication Plan
+## **3.5. Communication Plan**
 
 When our groups were initially formed, we established a WhatsApp group
 for communication. We deliberated on which communication channel to use,
@@ -442,7 +430,7 @@ Communication with the lecturer and teaching assistants was facilitated
 through lectures in class, PSs on every monday, and Discord via
 communicator.
 
-## Project Plan & RAM
+## **3.6. Project Plan & RAM**
 
 When we began preparing this report, we initiated the creation of the
 Project Plan and RAM. Elif, Yunus Emre, and Muhammet Tayyip convened to
@@ -454,9 +442,9 @@ generated as we entered tasks. Similarly, Sena completed the RAM table
 by consulting the meeting notes and the issues list. Each team member
 reviewed their own work and filled in any missing information.
 
-# **Evaluation of Tools and Processes**
+# **4. Evaluation of Tools and Processes**
 
-## 4.1. Evaluation of Tools
+## **4.1. Evaluation of Tools**
 
 We have used various tools to accomplish different goals up to this
 milestone. When choosing a tool for a specific task, we considered
@@ -549,7 +537,7 @@ making it easier for teams to work together and iterate on designs
 Figma allowed us to create higher class mockup design and work together
 effectively.
 
-## 4.2. Evaluation of Processes
+## **4.2. Evaluation of Processes**
 
 ### **4.2.1. Team Meetings**
 
@@ -607,7 +595,7 @@ Gezer, to ensure consistency in the way issues are reported and managed.
 To sum up, the approach to issue management in GitHub appears to be
 well-organized and effective for the needs of our project.
 
-#  **Individual Contribution Reports**
+#  **5. Individual Contribution Reports**
 
 ## **5.1. Fatma Sena Alçı**
 
@@ -629,8 +617,4 @@ well-organized and effective for the needs of our project.
 
 ## **5.10. Furkan Ülke**
 
-https://github.com/bounswe/bounswe2023group7/wiki/Individual-Contribution-Report-(Furkan-Ülke)
-
 ## **5.11. Güney Yüksel**
-
-## [[https://github.com/bounswe/bounswe2023group7/wiki/Individual-Contribution-Report-(Güney-Yüksel)]{.underline}](https://github.com/bounswe/bounswe2023group7/wiki/Individual-Contribution-Report-(G%C3%BCney-Y%C3%BCksel))
