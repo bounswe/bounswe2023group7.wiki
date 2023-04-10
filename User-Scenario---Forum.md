@@ -33,9 +33,18 @@
 <summary>Web</summary>
 <br/>
 
-* Sign up <br>
 
-<img width="655" alt="Screenshot 2023-04-10 at 13 02 20" src="https://user-images.githubusercontent.com/75090441/230880560-8914fffd-2d44-4ecb-b9a2-f3ec87ad0ac2.png">
+* Sign up 
+<br>
+
+<img width="655" alt="SignUpWeb" src="https://user-images.githubusercontent.com/93437869/230899814-054fa77f-7d82-4e14-a889-d36724154636.png">
+
+<br/>
+
+
+* Log in <br>
+
+<img width="655" alt="LogInWeb" src="https://user-images.githubusercontent.com/93437869/230899911-e1758af8-b0b8-41e8-8df5-7c55f582847f.png">
 
 <br/>
 
@@ -53,9 +62,13 @@
 <img width="196" alt="Screenshot 2023-04-10 at 13 05 03" src="https://user-images.githubusercontent.com/75090441/230880955-217443cc-7009-40e3-a048-7927ddbbcc31.png">
 <br/>
 
+* Log in <br>
+<img width="196" alt="LogInMobile" src="https://user-images.githubusercontent.com/93437869/230900154-0baf7340-a195-4035-a133-a1a3731565d1.png">
+<br/>
+
+
+
 * Home Page <br>
-
-
 <img width="296" alt="Screenshot 2023-04-10 at 13 06 41" src="https://user-images.githubusercontent.com/75090441/230881209-8af0b7de-814e-4c58-8f4a-49589577f102.png">
 
 
