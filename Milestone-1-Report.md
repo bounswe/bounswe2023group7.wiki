@@ -1,7 +1,7 @@
 # Milestone 1 Deliverables
 
 <p align="center">
-<img width="430" alt="Design (18)" src="https://user-images.githubusercontent.com/69367633/230979623-d3eb1792-6f6c-4528-840e-9ca2003e9397.png">
+<img width="426" alt="Design (18)" src="https://user-images.githubusercontent.com/69367633/230982209-420a23b6-1bd5-470c-9574-3142629cfd30.png">
 
 </p>
 
