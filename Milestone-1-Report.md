@@ -42,85 +42,40 @@ The Game Forum Project
 
 ## Table of Contents
 
-[1. Executive Summary](#executive-summary)
+* [1. Executive Summary](#executive-summary)
+    * [1.1 Project Description](#project-description)
+    * [1.2 Status of Project](#status-of-project)
+    * [1.3 Forward Plan](#forward-plan)
 
-> [1.1 Project Description](#project-description)
->
-> [1.2 Status of Project](#status-of-project)
->
-> [1.3 Forward Plan](#forward-plan)
+* [2. List and Status of Deliverables ](#list-and-status-of-deliverables)
 
-[2. List and Status of Deliverables ](#list-and-status-of-deliverables)
-
-[3. Evaluation of the Status of Deliverables
+* [3. Evaluation of the Status of Deliverables
 ](#evaluation-of-the-status-of-deliverables)
 
-> [3.1 Project Repository](#project-repository)
->
-> [3.2 Requirements](#requirements)
->
-> [3.3 Scenarios](#scenarios)
->
-> [3.4 Software Design Documents in UML](#software-design-documents-in-uml)
->
->> [3.4.1 Use Case Diagrams](#use-case-diagrams)
->
->> [3.4.2 Class Diagrams](#class-diagrams)
->
->> [3.4.3 Sequence Diagrams](#sequence-diagrams)
->
-> [3.5 Communication Plan](#communication-plan)
->
-> [3.6 Project Plan & RAM](#project-plan-ram)
+    * [3.1 Project Repository](#project-repository)
+    * [3.2 Requirements](#requirements)
+    * [3.3 Scenarios](#scenarios)
+    * [3.4 Software Design Documents in UML](#software-design-documents-in-uml)
+        * [3.4.1 Use Case Diagrams](#use-case-diagrams)
+        * [3.4.2 Class Diagrams](#class-diagrams)
+        * [3.4.3 Sequence Diagrams](#sequence-diagrams)
+    * [3.5 Communication Plan](#communication-plan)
+    * [3.6 Project Plan & RAM](#project-plan-ram)
 
-[4. Evaluation of Tools and Processes](#evaluation-of-tools-and-processes)
-
-> [4.1. Evaluation of Tools](#evaluation-of-tools)
->
->> [4.1.1. GitHub](#github)
->
->> [4.1.2. Discord ](#discord)
->
->> [4.1.3. Whatsapp ](#whatsapp)
->
->> [4.1.4. Lucidchart ](#lucidchart)
->
->> [4.1.5. ProjectLibre](#projectlibre)
->
->> [4.1.6. Figma ](#figma)
->
-> [4.2. Evaluation of Processes ](#evaluation-of-processes)
->
->> [4.2.1. Team Meetings ](#team-meetings)
->
->> [4.2.2. PS & Customer Meetings & Lectures
-> ](#ps-customer-meetings-lectures)
->
->> [4.2.3. Issue Management](#issue-management)
+* [4. Evaluation of Tools and Processes](#evaluation-of-tools-and-processes)
+    * [4.1. Evaluation of Tools](#evaluation-of-tools)
+        * [4.1.1. GitHub](#github)
+        * [4.1.2. Discord ](#discord)
+        * [4.1.3. Whatsapp ](#whatsapp)
+        * [4.1.4. Lucidchart ](#lucidchart)
+        * [4.1.5. ProjectLibre](#projectlibre)
+        * [4.1.6. Figma ](#figma)
+    * [4.2. Evaluation of Processes ](#evaluation-of-processes)
+        * [4.2.1. Team Meetings ](#team-meetings)
+        * [4.2.2. PS & Customer Meetings & Lectures ](#ps-customer-meetings-lectures)
+        * [4.2.3. Issue Management](#issue-management)
 
 [5. Individual Contribution Reports](#individual-contribution-reports)
-
-> [5.1. Fatma Sena Alçı ](#fatma-sena-alci)
->
-> [5.2. Yunus Emre Altuğ](#yunus-emre-altug)
->
-> [5.3. Ömer Şafak Bebek ](#omer-safak-bebek)
->
-> [5.4. Melih Gezer ](#melih-gezer)
->
-> [5.5. Muhammet Tayyip Kamiloğlu](#muhammet-tayyip-kamiloglu)
->
-> [5.6. Hakan Karakuş](#hakan-karakus)
->
-> [5.7. Elif Kızılkaya](#elif-kizilkaya)
->
-> [5.8. Marcel Namyslo ](#marcel-namyslo)
->
-> [5.9. Mehmet Tuluyhan Sözen ](#mehmet-tuluyhan-sozen)
->
-> [5.10. Furkan Ülke ](#furkan-ulke)
->
-> [5.11. Güney Yüksel](#guney-yuksel)
 
 
 # **1. Executive Summary**<a name="executive-summary" />
@@ -472,7 +427,7 @@ Our team has used Lucidchart as a tool for creating use case, sequence,
 and class diagrams for the application. Lucidchart is a web-based
 diagramming and visualization tool that allows for collaborative
 diagramming in real-time. Its ease of use (especially drag and drop
-interface and pre-built templates) and collaborative capabilities encouraged us to use it. We
+interface and pre-built templates) and collaborative capabilities. We
 have worked on the same page together to create use-case and class
 diagrams.
 
