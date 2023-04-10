@@ -4,8 +4,6 @@
 
 # Software Requirements Specification for Game Community Platform
 
-**Date**: 2023/03/19
-
 **Prepared by** : [**Group 7**](https://github.com/bounswe/bounswe2023group7)
 
 * [Melih Gezer](https://github.com/bounswe/bounswe2023group7/wiki/Melih-Gezer)
