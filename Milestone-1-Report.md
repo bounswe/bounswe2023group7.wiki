@@ -75,7 +75,7 @@ The Game Forum Project
         * [4.2.2. PS & Customer Meetings & Lectures ](#ps-customer-meetings-lectures)
         * [4.2.3. Issue Management](#issue-management)
 
-[5. Individual Contribution Reports](#individual-contribution-reports)
+* [5. Individual Contribution Reports](#individual-contribution-reports)
 
 
 # **1. Executive Summary**<a name="executive-summary" />
