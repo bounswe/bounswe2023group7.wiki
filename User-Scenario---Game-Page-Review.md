@@ -45,7 +45,7 @@ The user opens the Game Page.
 
 <br/>
 
-The user adds reviews after clicking on the "Create Review" button.
+The user adds a review after clicking on the "Create Review" button.
 
 <img width="600" alt="CreateReviewWeb" src="https://user-images.githubusercontent.com/93437869/230897352-7d35d90d-d08b-4eb7-a03d-a274f07b534c.png">
 
@@ -62,7 +62,7 @@ The user adds reviews after clicking on the "Create Review" button.
 
 <summary> Mobile </summary> 
 
-The user opens The Game Page.
+The user opens The Game Page and adds his review after clicking on the "Create Review" button.
 
 <img width="300" alt="Design (2)" src="https://user-images.githubusercontent.com/93437869/230897640-d9bc5bb7-6d33-43e1-b410-2a84d452c1d6.png">
 
