@@ -77,6 +77,7 @@
 + [Meeting #6 (05.04.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%236-(05.04.2023))
 + [Meeting #7 (08.04.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%237-(08.04.2023))
 + [Meeting #8 (28.04.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%238-(28.04.2023))
++ [Meeting #9 (04.05.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%239-(04.05.2023))
 
 </details>
 
