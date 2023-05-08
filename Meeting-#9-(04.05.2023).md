@@ -23,7 +23,7 @@
 2. Learning GitHub and commit, push, pull requests etc.
 3. Deciding which API function to use.
 
-# 📣 : Discussion Notes
+# 📣 Discussion Notes
 1. Branch creation naming convention will be like practice-app/feature/<feature-name>.
 2. Frontend template for our website will be talked on the next meeting.
 3. We talked about project folder structure.
