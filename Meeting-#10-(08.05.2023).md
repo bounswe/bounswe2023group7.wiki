@@ -1,6 +1,6 @@
 # Meeting Details
 
-:date: **Date**: 5 May 2023 \
+:date: **Date**: 8 May 2023 \
 :world_map: **Platform**: Face-to-face/Discord \
 :alarm_clock: **Time**: 21.00 - 22.00 \
 :pencil2: **Note Taker**: Elif Kızılkaya/Melih Gezer
