@@ -6,6 +6,7 @@
 ##  📦 Deliverables
 
 * [Milestone 1 Report](https://github.com/bounswe/bounswe2023group7/wiki/Milestone-1-Report)
+* [Milestone 2 Report](https://github.com/bounswe/bounswe2023group7/wiki/Milestone-2-Report)
 
 ## 👥 Who We Are
 
