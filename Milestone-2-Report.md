@@ -23,24 +23,24 @@ evaluation of tools and processes utilized to manage the team project, Challenge
 
 #  **2. Individual Contribution Reports**<a name="individual-contribution-reports" />
 
- * Fatma Sena Alçı
+##  Fatma Sena Alçı
 
- * Yunus Emre Altuğ
+## Yunus Emre Altuğ
 
- * Ömer Şafak Bebek
+## Ömer Şafak Bebek
 
- * Melih Gezer
+## Melih Gezer
 
- * Muhammet Tayyip Kamiloğlu
+## Muhammet Tayyip Kamiloğlu
 
- * Hakan Karakuş
+## Hakan Karakuş
 
- * Elif Kızılkaya
+## Elif Kızılkaya
 
- * Marcel Namyslo
+## Marcel Namyslo
 
- *  Mehmet Tuluyhan Sözen
+##  Mehmet Tuluyhan Sözen
 
- * Furkan Ülke
+## Furkan Ülke
 
- * Güney Yüksel
+## Güney Yüksel
