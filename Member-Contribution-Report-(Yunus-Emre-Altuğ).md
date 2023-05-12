@@ -43,6 +43,8 @@ The value array only have "Prince of Persia the Sands of Time" game information.
 
 The request sends a json with one key named "platforms" and value array. These array has all platforms some of which are description, alternate titles, genres, platforms. This format is very descriptive. To get response, user should enter the game id what he or she wants to find. I used platforms here in the function. If request has success, the json will have games array which has only one element. The request has no parameter. The value array of platforms, has platform objects which have platform id and platform name.
 
+To be informed more you can visit the official documentation [Moby Games API](https://www.mobygames.com/info/api/)
+
 ### The Information About Created API Functions
 
 * `searchGame` - **GET**:
