@@ -118,7 +118,7 @@ In general, we encountered these issues because the subject matter and tools wer
 
 * Yunus Emre Altuğ
 
-* Ömer Şafak Bebek
+* [Ömer Şafak Bebek](https://github.com/bounswe/bounswe2023group7/wiki/Member-Contribution-Report-(%C3%96mer-%C5%9Eafak-Bebek))
 
 * [Melih Gezer](https://github.com/bounswe/bounswe2023group7/wiki/Member-Contribution-Report-(Melih-Gezer)) 
 
