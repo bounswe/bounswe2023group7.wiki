@@ -19,28 +19,28 @@ I have created six functions. Four of them are used for favorite games feature a
   * Search Games - GET
   > Route: /api/favorite-games/search?searchValue={searchValue} <br/>
   Description: This api function takes a search key as a query parameter and gives a response with a list of games. This api function uses Search Apps api function that I mentioned above. <br/>
-  > Example api URI: http://localhost:8080/api/favorite-games/search?searchValue=Counter
+  > Example api URI: http://18.185.125.88:8080/api/favorite-games/search?searchValue=Counter
   * Add a game to favorites - POST
   > Route: /api/favorite-games?appId={appId} <br/>
   Description: This api function takes an appId from the user add the game with that appId to the user's favorites. This function requires an access token in the authorization header to verify the user. This api function uses Get App Detail api function that I mentioned above to get the details of the game with the given appId. <br/>
-  Example api URI: http://localhost:8080/api/favorite-games?appId=730
+  Example api URI: http://18.185.125.88:8080/api/favorite-games?appId=730
    * Remove a game from favorites - DELETE
    > Route: /api/favorite-games?appId={appId} <br/>
    Description: This api function takes an appId from the user and removes the game with that appId from the user's favorites. This function requires an access token in the authorization header to verify the user. <br/>
-   Example api URI: http://localhost:8080/api/favorite-games?appId=730
+   Example api URI: http://18.185.125.88:8080/api/favorite-games?appId=730
    * Get the user's favorite games - GET
    > Route: /api/favorite-games <br/>
    Description: This api function takes an appId from the user and removes the game with that appId from the user's favorites. This function requires an access token in the authorization header to verify the user. <br/>
-   Example api URI: http://localhost:8080/api/favorite-games
+   Example api URI: http://18.185.125.88:8080/api/favorite-games
 * Authentication routes
   * Signup Route
   > Route: /api/users/signup <br/>
     Description: This api function is used to register a user to our database. This function takes a request body which includes email, username and password of the user. <br/>
-    Example api URI: http://localhost:8080/api/users/signup
+    Example api URI: http://18.185.125.88:8080/api/users/signup
   * Login Route
   > Route: /api/users/login <br/>
     Description: This api function is used to login our application This function takes a request body which includes identifier (email or username) and password of the user. This function returns an accessToken to user to use it in our api functions which needs authentication <br/>
-    Example api URI: http://localhost:8080/api/users/login
+    Example api URI: http://18.185.125.88:8080/api/users/login
 ### Unit Tests
 I created 19 unit tests in total. 13 of them are for favorite games functions and 6 of them are for authentication functions.
 For favorite games functions, I create a user with signup function and get the access token for that user as below.  
@@ -64,7 +64,7 @@ I created unit test for all of four api functions. These unit tests includes all
 ### Sample Calls
 `/favorite-games/search` <br/>
 > Method: GET <br/>
-> URI: http://localhost:8080/api/favorite-games/search?searchValue=counter <br/>
+> URI: http://18.185.125.88:8080/api/favorite-games/search?searchValue=counter <br/>
 > Request Headers: <br/>
 <img width="820" alt="Screenshot 2023-05-12 at 17 18 47" src="https://github.com/bounswe/bounswe2023group7/assets/75090441/5490a8b9-23c3-456c-9893-d68777affb27"> <br/>
 > Response: <br/>
@@ -136,7 +136,7 @@ I created unit test for all of four api functions. These unit tests includes all
 ```
 `/favorite-games` <br/>
 > Method: POST <br/>
-> URI: http://localhost:8080/api/favorite-games?appId=730 <br/>
+> URI: http://18.185.125.88:8080/api/favorite-games?appId=730 <br/>
 > Request Headers: <br/>
 <img width="820" alt="Screenshot 2023-05-12 at 17 25 02" src="https://github.com/bounswe/bounswe2023group7/assets/75090441/51cbc8a6-8664-4401-a09f-a05004620eb7"> <br/>
 > Response: <br/>
@@ -157,7 +157,7 @@ I created unit test for all of four api functions. These unit tests includes all
 ```
 `/favorite-games` <br/>
 > Method: DELETE <br/>
-> URI: http://localhost:8080/api/favorite-games?appId=730 <br/>
+> URI: http://18.185.125.88:8080/api/favorite-games?appId=730 <br/>
 > Request Headers: <br/>
 <img width="820" alt="Screenshot 2023-05-12 at 17 29 49" src="https://github.com/bounswe/bounswe2023group7/assets/75090441/c37e2c59-4e45-478a-be31-1dec153b4a55"> <br/>
 > Response: <br/>
@@ -170,7 +170,7 @@ I created unit test for all of four api functions. These unit tests includes all
 ```
 `/favorite-games` <br/>
 > Method: GET <br/>
-> URI: http://localhost:8080/api/favorite-games <br/>
+> URI: http://18.185.125.88:8080/api/favorite-games <br/>
 > Request Headers: <br/>
 <img width="820" alt="Screenshot 2023-05-12 at 17 32 00" src="https://github.com/bounswe/bounswe2023group7/assets/75090441/58048e8f-a655-452c-93d0-edbbcc1755eb"> <br/>
 > Response: <br/>
@@ -582,7 +582,7 @@ I created unit test for all of four api functions. These unit tests includes all
 ```
 `/users/signup` <br/>
 > Method: POST <br/>
-> URI: http://localhost:8080/api/users/signup <br/>
+> URI: http://18.185.125.88:8080/api/users/signup <br/>
 > Request Headers: <br/>
 <img width="820" alt="Screenshot 2023-05-12 at 19 13 02" src="https://github.com/bounswe/bounswe2023group7/assets/75090441/cd7ec45d-2054-4c13-b359-3aaf341d4839"><br/>
 > Request Body: <br/>
@@ -604,7 +604,7 @@ I created unit test for all of four api functions. These unit tests includes all
 ```
 `/users/login` <br/>
 > Method: POST <br/>
-> URI: http://localhost:8080/api/users/login <br/>
+> URI: http://18.185.125.88:8080/api/users/login <br/>
 > Request Headers: <br/>
 <img width="820" alt="Screenshot 2023-05-12 at 19 17 25" src="https://github.com/bounswe/bounswe2023group7/assets/75090441/7316e307-a179-4402-af92-db15350cd669"><br/>
 > Request Body: <br/>
