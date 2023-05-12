@@ -96,4 +96,9 @@ For successful calls to `/addLocation` and `/history`, I give an access token fi
 
 
 ### Other Significant Work
+
+I made the frontend (client) folder structure and prepared the landing page which includes 10 buttons navigating to my teammates' pages. 
+
 ### Challenges
+
+I don't have any experience on the backend and frontend, therefore almost any of them were a new experience for me. I struggled a lot but tried to do my best.
