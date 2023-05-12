@@ -60,19 +60,21 @@ The user is logged in and therefore there is email data. Thus, it returns status
 
 ### Sample Calls
 
-* Find Location successful call
-<img src="https://github.com/elifkizilky/Cmpe-352-Work-Environment/assets/69367633/8693e8a3-6ff3-43f2-af24-6dddbc03bfe4" height = "600" width = "450" >!
+* `/findLocation` successful call
 
-* Find location bad request
 
-![find location bad](https://github.com/elifkizilky/Cmpe-352-Work-Environment/assets/69367633/ec57903c-9a31-4af2-a9a3-5a267977adf0)
+* `/findLocation` no ip_address
+* `/findLocation` with unvalid ip_address
 
-* Add Location successful call
-![add location](https://github.com/elifkizilky/Cmpe-352-Work-Environment/assets/69367633/bbb1bcd5-1c76-41b0-ae6c-05c612aebbcf)
 
-* Add location without authorization (no login)
+* `/addLocation` successful call
 
-![add location 401](https://github.com/elifkizilky/Cmpe-352-Work-Environment/assets/69367633/96cb9ee1-2dfc-48e1-a662-cb3df8d40c4f)
+
+* `/addLocation` without authorization
+
+
+* `/history` of successful call
+* `/history` without authorization
 
 
 ### Other Significant Work
