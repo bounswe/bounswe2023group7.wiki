@@ -66,7 +66,9 @@ Our team has successfully employed GitHub issues as a robust task management sys
 
 As our project became more focused on code implementation, pull requests played a significant role in our project management approach. To maintain a systematic structure, each team member created their own branch with a predetermined name format, such as "practice-app/feature/<name>." This practice of creating separate branches for each feature and enhancement proved invaluable in organizing our work and minimizing conflicts. Additionally, we linked issues with pull requests to further enhance our project's organization. We found GitHub's pull request system to be highly beneficial for version control and particularly effective in managing a project with multiple contributors working on overlapping areas.
 
-#  **4. Individual Contribution Reports**<a name="individual-contribution-reports" />
+## **4. Challenges**
+
+#  **5. Individual Contribution Reports**<a name="individual-contribution-reports" />
 
 *  Fatma Sena Alçı
 
