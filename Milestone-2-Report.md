@@ -94,7 +94,8 @@ Developed using technologies such as the Steam API and MongoDB, this API has a m
 
 # **2. Practice App**<a name="practice-app" />
 
-* URL of practice app code and the tag 
+* URL of practice app code: https://github.com/bounswe/bounswe2023group7/releases/tag/Group7-Practice-App-Release-v.0.1
+* The tag: Group7-Practice-App-Release-v.0.1
 * URL of the deployed application: http://52.59.238.73:3000
 * Any information that you may need to test our application:
   * You can test our application simply by going to the URL that is provided above. Some of the api functions can be used only by authenticated users. You can use signup and login pages to authenticate yourself. If you want to run our application in your environment, you can follow the instructions below.
