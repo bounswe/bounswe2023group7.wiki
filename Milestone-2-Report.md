@@ -25,21 +25,29 @@
          * [1.3.1. Practice App](#practice-app)
          * [1.3.2. Meeting Notes Related to Practice App](#meeting-notes)
 
-* [2. List and Status of Deliverables ](#list-and-status-of-deliverables)
+* [2. Practice App ](#practice-app)
+    * [2.1. Meeting Notes Related to Practice App](#meeting-notes)
 
 * [3. Lessons Learned](#lessons-learned)
 
-    * [3.1 Evaluation of Tools](#project-repository)
-    * [3.2 Evalıation of Processes](#project-requirements)
-    * [3.3 Challenges](#scenarios)
-    * [3.4 Software Design Documents in UML](#software-design-documents-in-uml)
-        * [3.4.1 Use Case Diagrams](#use-case-diagrams)
-        * [3.4.2 Class Diagrams](#class-diagrams)
-        * [3.4.3 Sequence Diagrams](#sequence-diagrams)
-    * [3.5 Communication Plan](#communication-plan-three)
-    * [3.6 Project Plan & RAM](#project-plan-ram)
+    * [3.1 Evaluation of Tools](#evaluation-of-tools)
+        * [3.1.1 Discord](#discord)
+        * [3.1.2 GitHub](#github)
+        * [3.1.3 Google Docs](#google-docs)
+        * [3.1.4 Node.js & Express.js](#node)
+        * [3.1.5 React.js](#react)
+        * [3.1.6 Postman](#postman)
+        * [3.1.7 MongoDB](#mongo)
+        * [3.1.8 Docker](#docker)
+        * [3.1.9 AWS](#aws)
+    * [3.2 Evalıation of Processes](#evaluation-of-processes)
+        * [3.2.1 Team Meetings](#team-meetings)
+        * [3.2.2 TA Meetings](#ta-meetings)
+        * [3.2.3 Issue Creation and Management](#issue)
+        * [3.2.4 Pull Request Creation and Managementt](#pull)
+    * [3.3 Challenges](#challenges)
 
-* [4. Individual Contribution Reports](#evaluation-of-tools-and-processes)
+* [4. Individual Contribution Reports](#individual)
     
 
 
