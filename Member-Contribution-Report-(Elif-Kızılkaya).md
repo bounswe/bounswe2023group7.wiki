@@ -1,11 +1,13 @@
 ### Important Issues Related to the Practice Application
 
 * [#131](https://github.com/bounswe/bounswe2023group7/issues/131): Learning NodeJs framework
+* [#132](https://github.com/bounswe/bounswe2023group7/issues/132): Search for API
 * [#133](https://github.com/bounswe/bounswe2023group7/issues/133): Learning Docker, Swagger, Testing
 * [#158](https://github.com/bounswe/bounswe2023group7/issues/158): Described the functionalities I'm going to implement, their views, endpoints, model and steps to my overall task.
 * [#161](https://github.com/bounswe/bounswe2023group7/issues/161): Described my database model for API with its indexes and functions.
 * [#162](https://github.com/bounswe/bounswe2023group7/issues/162): Described my endpoints separately and divide my overall task into steps
 * [#163](https://github.com/bounswe/bounswe2023group7/issues/163): Related to Unit test
+* [#165](https://github.com/bounswe/bounswe2023group7/issues/165): Swagger API documentation
 * [#173](https://github.com/bounswe/bounswe2023group7/issues/173): Constructing the frontend project (aka. client folder) & learning React
 * [#185](https://github.com/bounswe/bounswe2023group7/issues/185): Frontend for Landing page - Home Page
 * [#198](https://github.com/bounswe/bounswe2023group7/issues/198): Described my frontend views for my functions
