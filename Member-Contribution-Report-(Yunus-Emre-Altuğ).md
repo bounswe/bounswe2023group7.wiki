@@ -7,7 +7,6 @@ Section Name: bounswe2023group7
 - [#159](https://github.com/bounswe/bounswe2023group7/issues/159)
 - [#189](https://github.com/bounswe/bounswe2023group7/issues/189)
 - [#204](https://github.com/bounswe/bounswe2023group7/issues/204)
-- [wiki documentation]()
 
 ### The Information About Utilized Third Party URI
 
