@@ -58,7 +58,7 @@ The request sends a json with one key named "platforms" and value array. These a
 <br>This function posts database username, platform id and platform name. The request takes parameter as title. Title does not distinguish lower or uppercase letters, and able to take " ". The request sends a message. If keyword is empty, the request will send 400 as bad request. If keyword does not help to find the searched platform, request sends 404. Also due to external api, request may send 429 as I described above. The game name is used in frontend. The title parameter is required not to take 400 error. If any error happens except them, request directly sends 500.
 
 ### Unit Tests
-I have 16 tests for these requests. 6 tests for searchGame request, 4 tests for getPlatforms and 6 tests for postMyPlatform. The first five tests have authentication key.
+I have 16 tests for these requests. 6 tests for searchGame request, 4 tests for getPlatforms and 6 tests for postMyPlatform. The first five tests have authentication key. Not to get 429, I put between tests waiting function. Therefore, the test may take time.
 - First test searchs title with lowercased letters. I give title as "god of war". The response status should be 200 and have games proporty.
 - Second test searchs title with no title. I give title as "". The response status should be 400.
 - Third test searchs title with uppercased and lowercased. I give title as "gOD OF WAr Ii". The response status should be 200 and have games proporty.
@@ -83,16 +83,20 @@ I have 16 tests for these requests. 6 tests for searchGame request, 4 tests for 
 
 ### Example Responses
 
-One example for searchGame.
-[<br>
-  {<br>
-    "game_id": 78,<br>
-    "moby_url": "https://www.mobygames.com/game/78/prince-of-persia-2-the-shadow-the-flame/",<br>
-    "title": "Prince of Persia 2: The Shadow & The Flame"<br>
-  }<br>
-  {....<br>
-  }<br>
+![image](https://github.com/bounswe/bounswe2023group7/assets/100098311/bfb82d62-11ce-451b-a948-6cbc7494cb81)
+![image](https://github.com/bounswe/bounswe2023group7/assets/100098311/6ec9f366-cbe1-4522-8d90-9e901d1efcee)
+![image](https://github.com/bounswe/bounswe2023group7/assets/100098311/6faef901-be0c-43b8-b4b0-bc0b74845b3c)
+![image](https://github.com/bounswe/bounswe2023group7/assets/100098311/7f6821d6-98ba-4be2-9224-4088dd5113ad)
+![image](https://github.com/bounswe/bounswe2023group7/assets/100098311/a386e0ae-c8d2-41bd-af65-5f3d7bc550be)
+![image](https://github.com/bounswe/bounswe2023group7/assets/100098311/d657c347-e45b-48a8-a1e4-fe5686c55669)
+![image](https://github.com/bounswe/bounswe2023group7/assets/100098311/7fd93b01-8ebb-460e-a4fb-242ce40d5d83)
+![image](https://github.com/bounswe/bounswe2023group7/assets/100098311/5f358ba4-1426-4241-993f-bf39091ba9dd)
+![image](https://github.com/bounswe/bounswe2023group7/assets/100098311/216f5da4-06d2-4a74-a3a2-9179271fa28a)
+![image](https://github.com/bounswe/bounswe2023group7/assets/100098311/b9c873fb-2842-4750-9273-b4dd24668ee2)
+![image](https://github.com/bounswe/bounswe2023group7/assets/100098311/93b8b369-542e-4e0c-bd98-14131e246aa6)
+![image](https://github.com/bounswe/bounswe2023group7/assets/100098311/159ed4db-0c13-4687-b661-f47c2e30798e)
 
-]
+### Challenges
 
+I have not dealt backend and frontend until the project. Therefore learning Node and React took my time much. However this enabled mu gain many experiences. Learning causes most of us to start project late. However I believe we have sufficient project.
 
