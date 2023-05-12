@@ -64,6 +64,6 @@ evaluation of tools and processes utilized to manage the team project, Challenge
 
 *  Mehmet Tuluyhan Sözen
 
-* Furkan Ülke
+* [Furkan Ülke](https://github.com/bounswe/bounswe2023group7/wiki/Member-Contribution-Report-(Furkan-Ülke))
 
 * Güney Yüksel
