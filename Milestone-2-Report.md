@@ -47,7 +47,13 @@ API URL (the URL should take us to a documented API)
 # **3. Lessons Learned**
 
 ## **3.1. Evaluation of Tools**
+
 ## **3.2. Evaluation of Processes**
+
+### **3.2.1. Team Meetings**
+
+We kept to our regular communication strategy for the planning and development of our practice project throughout the semester. After spring break, we met once a week in person or on our Discord channel to go through the project's status and impending duties. We created an agenda defining the subjects to be covered before each meeting, creating a formal meeting schedule. We started off by going through the work from the previous week and assessing where the project was at that time. We frequently used the screen-sharing function in Discord to improve communication and visualization. We worked well together during these sessions to complete objectives that required teamwork. One team member recorded meeting notes to guarantee thorough documentation, which was then posted to our GitHub repository for convenient access. 
+
 
 evaluation of tools and processes utilized to manage the team project, Challenges you met as a group
 
