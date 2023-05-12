@@ -55,18 +55,18 @@ Fonctions do not have parameters. I'm using Swagger to display requests and resp
 
 * `/getMostViewedGame` successful call
 
-![getMostViewedGame successful](<img width="709" alt="Screenshot_3" src="https://github.com/bounswe/bounswe2023group7/assets/108105123/a21c42a3-4a1c-4303-87cc-3c78023e2d49">)
+[getMostViewedGame successful](<img width="709" alt="Screenshot_3" src="https://github.com/bounswe/bounswe2023group7/assets/108105123/a21c42a3-4a1c-4303-87cc-3c78023e2d49">)
 
 
 * `/saveMostViewedGame` successful call
 
-![saveMostViewedGame successful](<img width="737" alt="Screenshot_1" src="https://github.com/bounswe/bounswe2023group7/assets/108105123/98bf8f04-29d4-499c-b794-b673da9c6044">)
+[saveMostViewedGame successful](<img width="737" alt="Screenshot_1" src="https://github.com/bounswe/bounswe2023group7/assets/108105123/98bf8f04-29d4-499c-b794-b673da9c6044">)
 
 
 * `getSavedGames` successful call
 
 
-![getSavedGames](<img width="752" alt="Screenshot_2" src="https://github.com/bounswe/bounswe2023group7/assets/108105123/54a8492f-91c8-47e4-81c9-c13c5f0e843f">)
+[getSavedGames](<img width="752" alt="Screenshot_2" src="https://github.com/bounswe/bounswe2023group7/assets/108105123/54a8492f-91c8-47e4-81c9-c13c5f0e843f">)
 
 
 ### Frontend
