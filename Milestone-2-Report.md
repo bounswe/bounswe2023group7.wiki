@@ -126,7 +126,7 @@ In general, we encountered these issues because the subject matter and tools wer
 
 *  Fatma Sena Alçı
 
-* [Yunus Emre Altuğ] (https://github.com/bounswe/bounswe2023group7/wiki/Member-Contribution-Report-(Yunus-Emre-Altu%C4%9F))
+* [Yunus Emre Altuğ](https://github.com/bounswe/bounswe2023group7/wiki/Member-Contribution-Report-(Yunus-Emre-Altu%C4%9F))
 
 * [Ömer Şafak Bebek](https://github.com/bounswe/bounswe2023group7/wiki/Member-Contribution-Report-(%C3%96mer-%C5%9Eafak-Bebek))
 
