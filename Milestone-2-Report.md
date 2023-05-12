@@ -48,7 +48,7 @@ evaluation of tools and processes utilized to manage the team project, Challenge
 
 * Ömer Şafak Bebek
 
-* Melih Gezer
+* [Melih Gezer](https://github.com/bounswe/bounswe2023group7/wiki/Member-Contribution-Report-(Melih-Gezer)) 
 
 * Muhammet Tayyip Kamiloğlu
 
