@@ -6,29 +6,27 @@
 * [#190](https://github.com/bounswe/bounswe2023group7/issues/190): Includes my steps while I was implementing the frontend part of the project. Also, it includes merging to the main branch.
 
 ## Third-Party URIs
-I utilized the RAWG Video Database API. The RAWG Video Database API is a service that includes a lot of information about games. I implement the API which GETs genres of video games. I was planned to use another APIs, but one of them has too high price, other one did not work properly at Postman. The API which I used has three query parameters. They are genre name, number of games for each genre and id. To make the API call, you need to register to the website and get an API key. Also its documentation can be accessed [here](https://api.rawg.io/docs/)
+I utilized the RAWG Video Database API. The RAWG Video Database API is a service that includes a lot of information about games. I implement the API which GETs genres of video games. I was planned to use another APIs, but one of them has too high price, other one did not work properly at Postman. The API which gives three response. They are genre name, number of games for each genre and id. To make the API call, you need to register to the website and get an API key. Also its documentation can be accessed [here](https://api.rawg.io/docs/)
 
 ## API Functions
 - I implemented 2 GET and 1 POST function. First GET function takes API url and takes the data from them. To keep all data, I mapped all of them. POST function also uses API url. It takes the data from API and takes email of user; email is not unique, but it is mandatory. Only genre names are unique. After taking values, I inserted all of them into the database. Second GET function retrieves data from database system with email. Also, I implemented router functions for three of them and one schema. Also, in frontend part, I am using second GET function to use database information. 
 
 ## Unit Tests
-![image](https://github.com/bounswe/bounswe2023group7/assets/98026115/dfa35ac7-f1ba-4605-ba13-74a09e1114e7)ng format.
+![Ekran Görüntüsü (213)](https://github.com/bounswe/bounswe2023group7/assets/98026115/fa05e40b-a470-472c-bd5d-cdd89f97664e)
 I wrote unit test for my three function. Also, I wrote Swagger.
 
 ## Sample Calls
 I used Postman to display requests and responses.
 
 * Get request for an API and response of that.
-![image](https://github.com/bounswe/bounswe2023group7/assets/98026115/e1906ee0-ba67-48f8-913c-10e6c0882060)
-   
+![Ekran Görüntüsü (209)](https://github.com/bounswe/bounswe2023group7/assets/98026115/365c4356-1b6d-4820-80c9-8ecdae484a9d)   
 * Post request for an API and response of that. 
-![image](https://github.com/bounswe/bounswe2023group7/assets/98026115/c8320080-12b1-4aeb-b9dc-3b17889a5669)
-![image](https://github.com/bounswe/bounswe2023group7/assets/98026115/4efcf29e-9d92-4c97-9db2-e713a92f9cc6)
-
+![Ekran Görüntüsü (210)](https://github.com/bounswe/bounswe2023group7/assets/98026115/019e0e0e-809b-41ee-8f59-4d6405b47a8f)
+* After Post function, database
+![Ekran Görüntüsü (211)](https://github.com/bounswe/bounswe2023group7/assets/98026115/d249ca78-14a3-4449-bb29-31dea9263a86)
 
 * Get request from the database and response of that. 
-![image](https://github.com/bounswe/bounswe2023group7/assets/98026115/641354c6-e72d-425e-864e-b6a40fa99fb6)
-
+![Ekran Görüntüsü (212)](https://github.com/bounswe/bounswe2023group7/assets/98026115/03ea4222-baf0-45c6-87d2-2cad10aad17a)
 
 
 ## Challenges
