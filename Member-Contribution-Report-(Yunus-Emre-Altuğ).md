@@ -9,7 +9,7 @@ Section Name: bounswe2023group7
 - [#204](https://github.com/bounswe/bounswe2023group7/issues/204)
 - [wiki documentation]()
 
-### The Information About Utilized Third Party URIs
+### The Information About Utilized Third Party URI
 
 <b>Name</b>: Moby Games API
 MobyGames is an extremely ambitious project with the goal to meticulously catalog all relevant information about electronic games (computer, console, and arcade) on a game-by-game basis. Including release info, credits, cover art, player-taken screenshots and descriptions, and much more!
@@ -42,6 +42,18 @@ The value array only have "Prince of Persia the Sands of Time" game information.
 
 "https://api.mobygames.com/v1/platforms?api_key={key}"
 
-The request sends a json with one key named "platforms" and value array. These array has all platforms some of which are description, alternate titles, genres, platforms. This format is very descriptive. To get response, user should enter the game id what he or she wants to find. I used platforms here in the function. If request has success, the json will have games array which has only one element. For instance:
+The request sends a json with one key named "platforms" and value array. These array has all platforms some of which are description, alternate titles, genres, platforms. This format is very descriptive. To get response, user should enter the game id what he or she wants to find. I used platforms here in the function. If request has success, the json will have games array which has only one element. The request has no parameter. The value array of platforms, has platform objects which have platform id and platform name.
 
+### The Information About Created API Functions
+
+* `searchGame` - **GET**:
+> api/game-platform/searchGame?title={keyword}
+<br> This function retrieves the games list for user wants to search. The request takes parameter as title. Title does not distinguish lower or uppercase letters, and able to take " ". The request sends the data exactly which received from external API. If keyword is empty, the request will send 400 as bad request. If keyword does not help to find any game, request sends 404. If keyword is longer than 128, request will send 422. Also due to external api, request may send 429 as I described above. The game name is used in frontend. The title parameter is required not to take 400 error. If any error happens except them, request directly sends 500.
+
+* `getPlatforms` - **GET**:
+> api/game-platform/searchGame?id={keyword}
+<br>This function returns the platforms of a game. The request takes parameter as id. The request sends json. It has a platforms key which came from platforms value of external API and message value. This message value is created in function. If user does not have any platform of the game, message tells user that user does not have any of them. Otherwise, the first platform which met the requirements is send in message. If id is empty or does not belong a game request will send 404 error. Also due to external api, request may send 429 as I described above. The game name is used in frontend. The title parameter is required not to take 400 error. If any error happens except them, request directly sends 500.
+* `postMyPlatform` - **POST**:
+> api/game-platform/platform?title={keyword}
+<br>This function posts database username, platform id and platform name. The request takes parameter as title. Title does not distinguish lower or uppercase letters, and able to take " ". The request sends a message. If keyword is empty, the request will send 400 as bad request. If keyword does not help to find the searched platform, request sends 404. Also due to external api, request may send 429 as I described above. The game name is used in frontend. The title parameter is required not to take 400 error. If any error happens except them, request directly sends 500.
 
