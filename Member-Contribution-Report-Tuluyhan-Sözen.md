@@ -68,7 +68,8 @@ Fonctions do not have parameters. I'm using Swagger to display requests and resp
 <img width="752" alt="Screenshot_2" src="https://github.com/bounswe/bounswe2023group7/assets/108105123/05f5eae8-7fd5-44fa-9bdb-babff4039406">
 
 
-
+### Other Significant Work
+I reviewed my friends' issues and attended meetings.
 
 ### Frontend
 
