@@ -46,7 +46,7 @@ I created 5 tests: 2 for `/findLocation`, 2 for `/addLocation`, and 1 for `/hist
 
 In the first one, I'm giving an IP address that doesn't exist, therefore it returns status code 500 internal server error. In the second one, I do not give an IP address, therefore it returns status code 400 which I defined in my `location.controller.js` file.
 
-*` addLocation: `
+* `addLocation: `
 
 <img src="https://github.com/elifkizilky/Cmpe-352-Work-Environment/assets/69367633/eb961229-c3bc-4579-9848-c7435f86eb77" height = "200" width = "350" >
 
