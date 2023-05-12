@@ -56,6 +56,8 @@ Throughout the semester, we maintained our consistent communication plan for the
 
 ### **3.2.2. TA Meetings**
 
+Whenever we encountered questions or uncertainties regarding our tasks or completed work, our teaching assistants and teacher were readily available to address our queries and provide clarifications. We had the opportunity to ask our questions either in person or through our dedicated Discord channel. Following these discussions, we incorporated the necessary changes and updates to our project based on the feedback provided by our teaching assistant. Specifically, for the practice app, our TA shared online videos focusing on Docker and deployment, allowing us to gain valuable insights and guidance. Although the feedback received was more general in nature, it provided us with helpful tips to progress further with our project.
+
 ### **3.2.3. Issue Creation and Management**
 
 Our team has successfully employed GitHub issues as a robust task management system for our project. By assigning dedicated reviewers to each issue and applying colored tags based on various criteria such as type, status, priority, and effort, we have streamlined the tracking and management of our progress. Furthermore, we have implemented a standardized issue template, created by Melih Gezer, to maintain consistency in the reporting and handling of issues by adding issue descriptions, tasks, extra comments, the final step, deadline, reviewer, and deadline of review. Overall, our utilization of GitHub's issue management features has proven to be well-structured and efficient, catering to the specific requirements of our project.
