@@ -147,7 +147,7 @@ In general, we encountered these issues because the subject matter and tools wer
 
 * [Melih Gezer](https://github.com/bounswe/bounswe2023group7/wiki/Member-Contribution-Report-(Melih-Gezer)) 
 
-* Muhammet Tayyip Kamiloğlu
+* [Muhammet Tayyip Kamiloğlu](https://github.com/bounswe/bounswe2023group7/wiki/Member-Contribution-Report-(Muhammet-Tayyip-Kamilo%C4%9Flu))
 
 * Hakan Karakuş
 
