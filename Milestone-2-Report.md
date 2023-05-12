@@ -48,6 +48,8 @@ In our practice app, everyone chose a public API and decided their functionaliti
 
 6. **Game Platform:** Also mentioned in interface: "Game Platform by Altug". At this platform you can get platform of the game you searched. First user sees two buttons which are "search game" and "post platform". If user clicks "search game", user will encounter with a form and button. At this time, user should enter which game he or she searched. If system finds game at least one, new page will be loaded. At the page, there will be 1-10 buttons. The user should pick one of them and wait the platforms. If user has one of the seen platforms, there will be a message like that "you have these platform to play this game:{platform}. Otherwise, there will be a message like that "you do not have any".  To add platform, "post platform" enables user to add platform to his or her account. A user can add more than one platforms. By clicking "post platform", the page loaded with search form and submit button. If the user gets "submission successful" message, platform is added to account. 
 
+7. **Genres of Games**: RAWG Video Database API helps to reach a lot of data about video games. Genre API is also one of them. Using Genre API, registered or non-registered user can be reach game genres and number of games for each genres. In addition to being useful for professionals in the gaming industry, the Genre API can also be a valuable resource for gamers themselves. By accessing this API, gamers can easily find games that fall within their favorite genres, discover new genres; all she has to do is click the box on the frontend page!
+
 ### **1.3.1. Practice App**
 
 * URL of practice app code and the tag 
