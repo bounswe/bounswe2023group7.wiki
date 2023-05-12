@@ -54,6 +54,12 @@ API URL (the URL should take us to a documented API)
 
 Throughout the semester, we maintained our consistent communication plan for the development and planning of our practice project. After the spring break, we convened weekly on our Discord channel or face-to-face to discuss the project's progress and upcoming tasks. Prior to each meeting, we prepared an agenda outlining the topics to be addressed, forming a structured meeting plan. We commenced by reviewing the previous week's work, and evaluating the current state of the project. To facilitate better visualization and collaboration, we utilized Discord's screen-sharing feature whenever necessary. During these sessions, we effectively collaborated on tasks requiring joint effort. To ensure comprehensive documentation, one team member took meeting notes, which were later uploaded to our GitHub repository for easy reference. It was during these team meetings that we made important decisions for our project, including the selection of technologies to be employed. Furthermore, we fostered a peer learning environment, providing support and assistance to one another in areas where challenges arose. When implementing the practice application, we organized coding meetings to code and learn together.
 
+### **3.2.2. TA Meetings**
+
+### **3.2.3. Issue Creation and Management**
+
+Our team has successfully employed GitHub issues as a robust task management system for our project. By assigning dedicated reviewers to each issue and applying colored tags based on various criteria such as type, status, priority, and effort, we have streamlined the tracking and management of our progress. Furthermore, we have implemented a standardized issue template, created by Melih Gezer, to maintain consistency in the reporting and handling of issues by adding issue descriptions, tasks, extra comments, the final step, deadline, reviewer, and deadline of review. Overall, our utilization of GitHub's issue management features has proven to be well-structured and efficient, catering to the specific requirements of our project.
+
 
 #  **4. Individual Contribution Reports**<a name="individual-contribution-reports" />
 
