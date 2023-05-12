@@ -160,7 +160,7 @@ In general, we encountered these issues because the subject matter and tools wer
 
 * Marcel Namyslo
 
-*  Mehmet Tuluyhan Sözen(https://github.com/bounswe/bounswe2023group7/wiki/Member-Contribution-Report-Tuluyhan-S%C3%B6zen)
+*  [Mehmet Tuluyhan Sözen](https://github.com/bounswe/bounswe2023group7/wiki/Member-Contribution-Report-Tuluyhan-S%C3%B6zen)
 
 * [Furkan Ülke](https://github.com/bounswe/bounswe2023group7/wiki/Member-Contribution-Report-(Furkan-Ülke))
 
