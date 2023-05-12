@@ -1,0 +1,47 @@
+## Yunus Emre Altuğ
+Section Name: bounswe2023group7
+### Issues
+- [#143](https://github.com/bounswe/bounswe2023group7/issues/143)
+- [#144](https://github.com/bounswe/bounswe2023group7/issues/144)
+- [#145](https://github.com/bounswe/bounswe2023group7/issues/145)
+- [#159](https://github.com/bounswe/bounswe2023group7/issues/159)
+- [#189](https://github.com/bounswe/bounswe2023group7/issues/189)
+- [#204](https://github.com/bounswe/bounswe2023group7/issues/204)
+- [wiki documentation]()
+
+### The Information About Utilized Third Party URIs
+
+<b>Name</b>: Moby Games API
+MobyGames is an extremely ambitious project with the goal to meticulously catalog all relevant information about electronic games (computer, console, and arcade) on a game-by-game basis. Including release info, credits, cover art, player-taken screenshots and descriptions, and much more!
+
+In short, it's a gigantic game database and our attempt to preserve the rich history behind electronic gaming, including the companies and people who made them.
+
+Requests to the API are authenticated using a private API key. API requests are limited to 360 per hour (one every ten seconds). In addition, requests should be made no more frequently than one per second.
+
+<b>Route that I used for searchGame</b>:
+
+"https://api.mobygames.com/v1/games?limit=10&format=brief&title={user input}&api_key={key}"
+
+The request sends a json with one key named "games" and value array. Array has 10 json objects maximum. Each json object has moby games URL of the game, game id and title. Key is received from Moby Games free with signing up. User input is what user wants to search. The external API takes, limit, format, title and api_key parameters. Parameters are not required. Some of them have actually default values such as limit=100. The site allows other parameters such as platform, id but this is not aimed in my api, so I did not use them. Limit is 10 for showing 10 related games with searched keyword. Format can be brief, normal and id and I used brief to get title, id and URL of the Moby Games page of the game. Title is basically a parameter for its name. For instance, when you get request as:
+
+"https://api.mobygames.com/v1/games?limit=10&format=brief&title={prince of}&api_key={key}"
+
+One of the results can be "Prince of Persia". To find the game, including keyword will be sufficient.
+
+<b>Route that I used for getPlatform:</b>
+
+"https://api.mobygames.com/v1/games?format=normal&id={moby games id of the game}&api_key={key}"
+
+The request sends a json with one key named "games" and value array. These array has many proporties some of which are description, alternate titles, genres, platforms. This format is very descriptive. To get response, user should enter the game id what he or she wants to find. I used platforms here in the function. If request has success, the json will have games array which has only one element. For instance:
+
+"https://api.mobygames.com/v1/games?format=normal&id=11185&api_key={key}"
+
+The value array only have "Prince of Persia the Sands of Time" game information. 
+
+<b>Route that I used for postMyPlatform:</b>
+
+"https://api.mobygames.com/v1/platforms?api_key={key}"
+
+The request sends a json with one key named "platforms" and value array. These array has all platforms some of which are description, alternate titles, genres, platforms. This format is very descriptive. To get response, user should enter the game id what he or she wants to find. I used platforms here in the function. If request has success, the json will have games array which has only one element. For instance:
+
+
