@@ -65,6 +65,11 @@ In the first one, the user is not logged in but trying to add a location, this r
 
 The user is logged in and therefore there is email data. Thus, it returns status code 200.
 
+<img src="https://github.com/bounswe/bounswe2023group7/assets/69367633/4885f280-636f-4a31-ab57-4e26fdc5d5ff" height = "200" width = "400" >!
+
+In this one, the user is not logged in; therefore it returns a 401 error code.
+
+
 ### Sample Calls
 
 For successful calls to `/addLocation` and `/history`, I give an access token first. I'm using Swagger to display requests and responses (JSON, headers, status code).
