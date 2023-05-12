@@ -23,7 +23,7 @@ Requests to the API are authenticated using a private API key. API requests are 
 
 The request sends a json with one key named "games" and value array. Array has 10 json objects maximum. Each json object has moby games URL of the game, game id and title. Key is received from Moby Games free with signing up. User input is what user wants to search. The external API takes, limit, format, title and api_key parameters. Parameters are not required. Some of them have actually default values such as limit=100. The site allows other parameters such as platform, id but this is not aimed in my api, so I did not use them. Limit is 10 for showing 10 related games with searched keyword. Format can be brief, normal and id and I used brief to get title, id and URL of the Moby Games page of the game. Title is basically a parameter for its name. For instance, when you get request as:
 
-"https://api.mobygames.com/v1/games?limit=10&format=brief&title={prince of}&api_key={key}"
+"https://api.mobygames.com/v1/games?limit=10&format=brief&title=prince of&api_key={key}"
 
 One of the results can be "Prince of Persia". To find the game, including keyword will be sufficient.
 
