@@ -113,6 +113,7 @@ In our project, we utilized Docker as a containerization tool. Docker proved to 
 
 ### **3.1.9. AWS**
 
+By utilizing the EC2 service provided by AWS, we successfully deployed two instances for the backend and frontend in the Frankfurt region to host our practice application. EC2 (Elastic Compute Cloud) offers scalable computing capacity in the cloud, allowing us to provision virtual servers and run our application on demand. Additionally, when setting up our MongoDB database, we chose the AWS Frankfurt option for hosting. By selecting Frankfurt as the region for our MongoDB deployment, we benefit from localized infrastructure and reduced network latency for our database operations. AWS offers a reliable and scalable database service with MongoDB, allowing us to seamlessly manage our data in a secure and high-performance environment. Leveraging the Frankfurt region provided by AWS, we ensure efficient data storage and retrieval for our practice application, meeting the needs of our users in that specific geographic area.
 
 ## **3.2. Evaluation of Processes**
 
