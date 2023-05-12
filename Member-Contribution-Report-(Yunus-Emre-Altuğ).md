@@ -1,12 +1,15 @@
 ## Yunus Emre Altuğ
 Section Name: bounswe2023group7
 ### Issues
-- [#143](https://github.com/bounswe/bounswe2023group7/issues/143)
-- [#144](https://github.com/bounswe/bounswe2023group7/issues/144)
-- [#145](https://github.com/bounswe/bounswe2023group7/issues/145)
-- [#159](https://github.com/bounswe/bounswe2023group7/issues/159)
-- [#189](https://github.com/bounswe/bounswe2023group7/issues/189)
-- [#204](https://github.com/bounswe/bounswe2023group7/issues/204)
+- [#143](https://github.com/bounswe/bounswe2023group7/issues/143) Searching for API.
+- [#144](https://github.com/bounswe/bounswe2023group7/issues/144) Learning the basics: NodeJs, JSON.
+- [#145](https://github.com/bounswe/bounswe2023group7/issues/145) Learning the basics: Docker, Swagger, Testing
+- [#159](https://github.com/bounswe/bounswe2023group7/issues/159) Giving Information About Game Platform Feature to Practice API 
+- [#189](https://github.com/bounswe/bounswe2023group7/issues/189) Frontend of Platform App
+- [#204](https://github.com/bounswe/bounswe2023group7/issues/204) Yunus Emre Altuğ Individual Report
+- [#215](https://github.com/bounswe/bounswe2023group7/issues/215) Practice app/feature/game platforms, pull request of my part.
+- [#216](https://github.com/bounswe/bounswe2023group7/issues/216) Dockerization of the practice app
+- [#217](https://github.com/bounswe/bounswe2023group7/issues/217) Creating a remote database for backend of the practice app.
 
 ### The Information About Utilized Third Party URI
 
