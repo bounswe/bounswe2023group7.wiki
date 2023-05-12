@@ -21,6 +21,7 @@ Our gaming platform connects users, developers, and e-sports competitors for col
 ##  📦 Deliverables
 
 * [Milestone 1 Report](https://github.com/bounswe/bounswe2023group7/wiki/Milestone-1-Report)
+* [Milestone 2 Report](https://github.com/bounswe/bounswe2023group7/wiki/Milestone-2-Report)
 
 ## 📓 Meeting Notes of 352
 * [Meeting #1 (05.03.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%231-(05.03.2023))
