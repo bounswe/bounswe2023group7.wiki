@@ -60,21 +60,39 @@ The user is logged in and therefore there is email data. Thus, it returns status
 
 ### Sample Calls
 
+For successful calls to `/addLocation` and `/history`, I give an access token first. I'm using Swagger to display requests and responses (JSON, headers, status code).
+
+
 * `/findLocation` successful call
+
+![find location successful](https://github.com/bounswe/bounswe2023group7/assets/69367633/2d16f8cc-c0bb-43d1-a526-4787323625fa)
 
 
 * `/findLocation` no ip_address
+
+![findLocation fail](https://github.com/bounswe/bounswe2023group7/assets/69367633/3ccf6fc0-0a23-497f-a3e7-90a70eab9410)
+
 * `/findLocation` with unvalid ip_address
 
+![image](https://github.com/bounswe/bounswe2023group7/assets/69367633/0a96bed6-7e92-41bc-b676-8eb533fb1a04)
 
 * `/addLocation` successful call
+
+![image](https://github.com/bounswe/bounswe2023group7/assets/69367633/afe0e162-509d-48f8-a6a7-57476e8bdf48)
 
 
 * `/addLocation` without authorization
 
+![image](https://github.com/bounswe/bounswe2023group7/assets/69367633/a74fd541-f375-428d-947c-dfc0e35b0153)
 
-* `/history` of successful call
+
+* `/history` successful call
+
+![image](https://github.com/bounswe/bounswe2023group7/assets/69367633/087f178a-fcc3-474b-a2ea-93f68c075964)
+
 * `/history` without authorization
+
+![image](https://github.com/bounswe/bounswe2023group7/assets/69367633/74e6ac11-2e6a-4ebc-8494-4347a84853cb)
 
 
 ### Other Significant Work
