@@ -34,6 +34,8 @@ Each team member chose a public API as their desired, if there is any unclaritie
 
 ## **1.3. Functionalities of Our Project**<a name="forward-plan" />
 
+In our practice app, everyone chose a public API and decided their functionalities on their own. We will explain chosen APIs and functionalities separately.
+
 ### **1.3.1. Practice App**
 
 * URL of practice app code and the tag 
