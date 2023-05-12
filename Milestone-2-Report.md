@@ -102,6 +102,10 @@ We required a database management system to store and manage our data to make su
 
 ### **3.1.8. Docker** 
 
+In our project, we utilized Docker as a containerization tool. Docker proved to be highly beneficial, simplifying deployment and scalability while ensuring consistent environments across platforms. Its isolation capabilities enhanced security, and the extensive repository of pre-built images expedited development. Docker greatly contributed to the success of our project, allowing us to efficiently manage our application stack and streamline the overall process.
+
+### **3.1.9. AWS**
+
 
 ## **3.2. Evaluation of Processes**
 
