@@ -95,10 +95,20 @@ Developed using technologies such as the Steam API and MongoDB, this API has a m
 # **2. Practice App**<a name="practice-app" />
 
 * URL of practice app code and the tag 
-* URL of your application that was deployed with docker 
-* Any information we may need to test your application 
-* Instructions for building the application with docker 
-* API URL (the URL should take us to a documented API)
+* URL of the deployed application: http://52.59.238.73:3000
+* Any information that you may need to test our application:
+  * You can test our application simply by going to the URL that is provided above. Some of the api functions can be used only by authenticated users. You can use signup and login pages to authenticate yourself. If you want to run our application in your environment, you can follow the instructions below.
+* Instructions for building the application with docker:<br/>
+  1. You should install the [Docker Engine](https://docs.docker.com/engine/install/).
+  2. Clone our repository.
+  3. Add appropriate .env files to server and client folders which are in the practice-app folder. (You can inform us if you need this files.)
+  4. Run `docker build -t practice-app-backend .` command in the server folder and run `docker build -t practice-app-frontend .` command in the client folder. These commands are used to build images for backend and frontend.
+  5. Run `docker run -d -p 8080:8080 practice-app-backend` and `docker run -d -p 3000:3000 practice-app-frontend`. These commands will run two containers. These commands are used to run our application and api.
+  6. You can access to our api by [localhost:8080](http://localhost:8080) and our application [localhost:3000](http://localhost:3000) base urls. The swagger documentation will be available in [localhost:8080/docs](http://localhost:8080/docs)
+  
+
+* Base URL of our API: http://18.185.125.88:8080
+* Swagger Docs URL of our API: http://18.185.125.88:8080/docs
 
 ## **2.1 Meeting Notes Related to Practice App**<a name="meeting-notes" />
 
