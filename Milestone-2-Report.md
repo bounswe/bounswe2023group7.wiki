@@ -46,6 +46,8 @@ In our practice app, everyone chose a public API and decided their functionaliti
 
 5. **Streaming Games:** The chosen API is the Twitch API, which provides access to data related to Twitch's streaming platform. With the Twitch API, developers can interact programmatically to retrieve information about games, streams, users, and more. The implemented functionalities in this code focus on retrieving and storing data about the most viewed games on Twitch. The first function retrieves data about the currently most popular game on Twitch. The second function saves the retrieved data along with the current date and time. The third function retrieves all previously saved games from the database, including their saving dates.
 
+6. **Game Platform:** Also mentioned in interface: "Game Platform by Altug". At this platform you can get platform of the game you searched. First user sees two buttons which are "search game" and "post platform". If user clicks "search game", user will encounter with a form and button. At this time, user should enter which game he or she searched. If system finds game at least one, new page will be loaded. At the page, there will be 1-10 buttons. The user should pick one of them and wait the platforms. If user has one of the seen platforms, there will be a message like that "you have these platform to play this game:{platform}. Otherwise, there will be a message like that "you do not have any".  To add platform, "post platform" enables user to add platform to his or her account. A user can add more than one platforms. By clicking "post platform", the page loaded with search form and submit button. If the user gets "submission successful" message, platform is added to account. 
+
 ### **1.3.1. Practice App**
 
 * URL of practice app code and the tag 
@@ -124,7 +126,7 @@ In general, we encountered these issues because the subject matter and tools wer
 
 *  Fatma Sena Alçı
 
-* Yunus Emre Altuğ
+* [Yunus Emre Altuğ] (https://github.com/bounswe/bounswe2023group7/wiki/Member-Contribution-Report-(Yunus-Emre-Altu%C4%9F))
 
 * [Ömer Şafak Bebek](https://github.com/bounswe/bounswe2023group7/wiki/Member-Contribution-Report-(%C3%96mer-%C5%9Eafak-Bebek))
 
