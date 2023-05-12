@@ -36,11 +36,11 @@ Each team member chose a public API as their desired, if there is any unclaritie
 
 ### **1.3.1. Practice App**
 
-(URL of practice app code and the tag), 
-(URL of your application that was deployed with docker), 
-(Any information we may need to test your application), 
-Instructions for building the application with docker, 
-API URL (the URL should take us to a documented API)
+* URL of practice app code and the tag 
+* URL of your application that was deployed with docker 
+* Any information we may need to test your application 
+* Instructions for building the application with docker 
+* API URL (the URL should take us to a documented API)
 
 ### **1.3.2. Meeting Notes Related to Practice App**
 
