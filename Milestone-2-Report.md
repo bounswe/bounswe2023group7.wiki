@@ -131,7 +131,7 @@ In general, we encountered these issues because the subject matter and tools wer
 
 #  **4. Individual Contribution Reports**<a name="individual-contribution-reports" />
 
-*  Fatma Sena Alçı
+*  [Fatma Sena Alçı](https://github.com/bounswe/bounswe2023group7/wiki/Member-Contribution-Report-(Fatma-Sena-Alçı))
 
 * [Yunus Emre Altuğ](https://github.com/bounswe/bounswe2023group7/wiki/Member-Contribution-Report-(Yunus-Emre-Altu%C4%9F))
 
