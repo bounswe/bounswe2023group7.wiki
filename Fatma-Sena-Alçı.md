@@ -104,6 +104,38 @@ I love to watch films, play games and travel. Also, I love to go to the gym.
 | Class Diagram- Tag   | Design | 30 minutes  | | [#68](https://github.com/bounswe/bounswe2023group7/issues/68)|
 | Milestone Report Draft | Documentation | 3 hours 30 minutes | |[#79](https://github.com/bounswe/bounswe2023group7/issues/79) |
 | RAM Draft and filling it fully | Documentation | 5 hours | |[#90](https://github.com/bounswe/bounswe2023group7/issues/90)|
+| Attended meeting 6 | Organizational | 1 hour 45 minutes | [link](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%236-(05.04.2023))| |
+| Attended meeting 7 | Organizational | 1 hour 30 minutes | [link](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%237-(08.04.2023))| |
+
+
+
+</details>
+
+<details><summary>Week 7</summary>
+
+<!---Note the *double enter* or else Markdown won't work--->
+
+| Task                 | Subject        | Duration | Result| Related Issue|
+| ------------------   | -------------- | -------  | -------| --------|
+| Attended meeting 8 | Organizational | 1 hour 30 minutes | [link](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%235-(30.03.2023))| |
+| Make research about API's| Research | 2 hours  | |  [#147](https://github.com/bounswe/bounswe2023group7/issues/147)|
+| Learning basics of Nodejs   | Research | 3 hours  | | [#146](https://github.com/bounswe/bounswe2023group7/issues/146)|
+| Learning basics of JSON   | Research | 1 hour  | | [#146](https://github.com/bounswe/bounswe2023group7/issues/146)|
+
+
+</details>
+<details><summary>Week 8</summary>
+
+
+<!---Note the *double enter* or else Markdown won't work--->
+| Task                 | Subject        | Duration | Result| Related Issue|
+| ------------------   | -------------- | -------  | -------| --------|
+| Attended meeting 9 | Organizational | 1 hour 30 minutes | [link](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%239-(04.05.2023))| |
+| Attended meeting 10 | Organizational | 1 hour 30 minutes | [link](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%2310-(08.05.2023))| |
+| Choosing an API and before using control them in Postman, eliminate which does not give useful outputs  | Research | 5 hours  | | [#167](https://github.com/bounswe/bounswe2023group7/issues/167)|
+| Writing controller, router, model and unit tests for an API   | Implementation |  10 hours  | | [#167](https://github.com/bounswe/bounswe2023group7/issues/167)|
+| Writing frontend for an API   | Implementation |  15 hours  | | [#190](https://github.com/bounswe/bounswe2023group7/issues/190)|
+| Writing individual report   | Documentation |  2 hours  | | [#203](https://github.com/bounswe/bounswe2023group7/issues/203)|
 
 
 </details>
