@@ -58,6 +58,13 @@ In our practice app, everyone chose a public API and decided their functionaliti
 
 ### **1.3.2. Meeting Notes Related to Practice App**
 
+* [Meeting #8 (28.04.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%238-(28.04.2023))
+* [Meeting #9 (04.05.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%239-(04.05.2023))
+* [Meeting #10 (08.05.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%2310-(08.05.2023))
+
+In addition to these meetings, we met face-to-face to code together.
+
+
 # **3. Lessons Learned**
 
 ## **3.1. Evaluation of Tools**
