@@ -102,6 +102,14 @@ As our project became more focused on code implementation, pull requests played 
 
 ## **3.3. Challenges**
 
+Initially, we faced a significant obstacle in learning new concepts, libraries, and programming languages that were necessary to develop the practice app. This was mentally exhausting and time-consuming, but we were able to overcome it by effectively communicating with each other using various technologies and holding productive meetings.
+
+The second major challenge we encountered was deciding which framework to use for the project. Since there was no framework with which we were all familiar, we decided to go with Node.js for the backend. However, this required a lot of research and practice, and we had to rely on more experienced members of our group to teach and demonstrate how to work with the framework. In addition to this, we encountered some difficulties while working with external APIs.
+
+Finally, we faced issues while implementing the frontend part, which was designed to present our work in a visually appealing manner using React.js, a progressive JavaScript framework. In addition to the technological challenges, we also had to deal with an increase in workload per group member as the number of group members decreased from 11 to 9 over the course of the project.
+
+In general, we encountered these issues because the subject matter and tools were all new to us, and we had to venture out of our comfort zones to learn new things. We were able to overcome these challenges by working together and supporting each other. Although it was a difficult journey, we ultimately achieved a very satisfying outcome.
+
 #  **4. Individual Contribution Reports**<a name="individual-contribution-reports" />
 
 *  Fatma Sena Alçı
