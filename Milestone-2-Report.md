@@ -62,6 +62,9 @@ Whenever we encountered questions or uncertainties regarding our tasks or comple
 
 Our team has successfully employed GitHub issues as a robust task management system for our project. By assigning dedicated reviewers to each issue and applying colored tags based on various criteria such as type, status, priority, and effort, we have streamlined the tracking and management of our progress. Furthermore, we have implemented a standardized issue template, created by Melih Gezer, to maintain consistency in the reporting and handling of issues by adding issue descriptions, tasks, extra comments, the final step, deadline, reviewer, and deadline of review. Overall, our utilization of GitHub's issue management features has proven to be well-structured and efficient, catering to the specific requirements of our project.
 
+### **3.2.4. Pull Request Creation and Management**
+
+As our project became more focused on code implementation, pull requests played a significant role in our project management approach. To maintain a systematic structure, each team member created their own branch with a predetermined name format, such as "practice-app/feature/<name>." This practice of creating separate branches for each feature and enhancement proved invaluable in organizing our work and minimizing conflicts. Additionally, we linked issues with pull requests to further enhance our project's organization. We found GitHub's pull request system to be highly beneficial for version control and particularly effective in managing a project with multiple contributors working on overlapping areas.
 
 #  **4. Individual Contribution Reports**<a name="individual-contribution-reports" />
 
