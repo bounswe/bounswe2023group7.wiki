@@ -16,6 +16,34 @@
 - [*Güney Yüksel*](https://github.com/bounswe/bounswe2023group7/wiki/G%C3%BCney-Y%C3%BCksel)
 
 
+## Table of Contents
+
+* [1. Executive Summary](#executive-summary)
+    * [1.1 Introduction/Project Description](#project-description)
+    * [1.2 Project Status](#status-of-project)
+    * [1.3 Functionalities of Our Project](#functionalities)
+         * [1.3.1. Practice App](#practice-app)
+         * [1.3.2. Meeting Notes Related to Practice App](#meeting-notes)
+
+* [2. List and Status of Deliverables ](#list-and-status-of-deliverables)
+
+* [3. Lessons Learned
+](#evaluation-of-the-status-of-deliverables)
+
+    * [3.1 Evaluation of Tools](#project-repository)
+    * [3.2 Evalıation of Processes](#project-requirements)
+    * [3.3 Challenges](#scenarios)
+    * [3.4 Software Design Documents in UML](#software-design-documents-in-uml)
+        * [3.4.1 Use Case Diagrams](#use-case-diagrams)
+        * [3.4.2 Class Diagrams](#class-diagrams)
+        * [3.4.3 Sequence Diagrams](#sequence-diagrams)
+    * [3.5 Communication Plan](#communication-plan-three)
+    * [3.6 Project Plan & RAM](#project-plan-ram)
+
+* [4. Individual Contribution Reports](#evaluation-of-tools-and-processes)
+    
+
+
 # **1. Executive Summary**<a name="executive-summary" />
 
 ##  **1.1. Introduction/Project Description**<a name="project-description" />
@@ -24,7 +52,7 @@ As Group 7, our project is a gaming community platform designed for users, inclu
 
 As a team, in this milestone, we worked together to develop a web application utilizing APIs. Our main objective was to gain practical experience in team development practices using GitHub. Each team member is tasked with selecting and integrating at least one API of their choice while also creating an API function. Throughout the development process, we collaborated closely, extensively utilizing our project repository. By working together and leveraging our collective skills, we developed the web application and API with a simple user interface, creating a valuable tool for collaboration. We planned diligently, communicated effectively, and supported one another to achieve our shared goals.
 
-## **1.2. Project Status**
+## **1.2. Project Status**<a name="status-of-project" />
 
 Since the beginning of this term, we worked on our Game Community Platform step by step. We began by identifying the requirements and categorizing them into sections. Whenever there were questions regarding the requirements, we asked our teacher and teaching assistants to clarify. Subsequently, we created mockups and scenarios to illustrate the basic user interactions within our app. For a detailed implementation plan, we developed class-user-sequence diagrams. To monitor our progress, we devised project plans and a Resource Allocation Matrix (RAM). All of these works can be seen on our Milestone 1 Report.
 
@@ -32,7 +60,7 @@ A significant research aspect of our implementation involved becoming proficient
 Each team member chose a public API as their desired, if there is any unclarities, we asked our teacher and teaching assistants. Some of our team members chose not to participate in the project because of personal reasons. Starting with the backend, each team member decided and implemented their own required endpoints. Afterwards, everyone made their unit tests for each endpoint. We conducted thorough testing, including manual tests using Postman, to ensure the functionality of our endpoints. Subsequently, each team member focused on implementing the user interface for their respective endpoints. Finally, we diligently documented the API and summarized our achievements in the Milestone report.
 
 
-## **1.3. Functionalities of Our Project**<a name="forward-plan" />
+## **1.3. Functionalities of Our Project**<a name="functionalities" />
 
 In our practice app, everyone chose a public API and decided their functionalities on their own. We will explain chosen APIs and functionalities separately.
 
@@ -57,7 +85,7 @@ In addition, when a GET request is sent to the "/random-game/history" endpoint, 
 This API can be a perfect choice for gamers, as it provides them with an opportunity to discover new and interesting games by offering random game suggestions. By storing the user's history, previously experienced games can be listed, and suggestions can be further personalized.
 Developed using technologies such as the Steam API and MongoDB, this API has a modular and easily expandable structure, making it easy to integrate and customize to suit the needs of different applications
 
-### **1.3.1. Practice App**
+### **1.3.1. Practice App**<a name="practice-app" />
 
 * URL of practice app code and the tag 
 * URL of your application that was deployed with docker 
@@ -65,7 +93,7 @@ Developed using technologies such as the Steam API and MongoDB, this API has a m
 * Instructions for building the application with docker 
 * API URL (the URL should take us to a documented API)
 
-### **1.3.2. Meeting Notes Related to Practice App**
+### **1.3.2. Meeting Notes Related to Practice App**<a name="meeting-notes" />
 
 * [Meeting #8 (28.04.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%238-(28.04.2023))
 * [Meeting #9 (04.05.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%239-(04.05.2023))
