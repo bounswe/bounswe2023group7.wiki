@@ -59,6 +59,8 @@ I created unit test for all of four api functions. These unit tests includes all
 <img width="1050" alt="Screenshot 2023-05-12 at 17 15 01" src="https://github.com/bounswe/bounswe2023group7/assets/75090441/4fe75bbe-2538-4b81-83fc-ed611c99a26f"> <br/>
 `/users/login - POST`<br/>
 <img width="1050" alt="Screenshot 2023-05-12 at 17 15 57" src="https://github.com/bounswe/bounswe2023group7/assets/75090441/c02d8083-807d-4487-8430-5752fe78df44"> <br/>
+#### Unit Test Results<br/>
+<img width="820" alt="Screenshot 2023-05-12 at 19 24 17" src="https://github.com/bounswe/bounswe2023group7/assets/75090441/f73ffabe-8f0e-4a34-a6f0-38ae0a024b72"><br/>
 ### Sample Calls
 `/favorite-games/search` <br/>
 > Method: GET <br/>
@@ -576,6 +578,49 @@ I created unit test for all of four api functions. These unit tests includes all
             }
         }
     }
+}
+```
+`/users/signup` <br/>
+> Method: POST <br/>
+> URI: http://localhost:8080/api/users/signup <br/>
+> Request Headers: <br/>
+<img width="820" alt="Screenshot 2023-05-12 at 19 13 02" src="https://github.com/bounswe/bounswe2023group7/assets/75090441/cd7ec45d-2054-4c13-b359-3aaf341d4839"><br/>
+> Request Body: <br/>
+```
+{
+    "email":"test@email.com",
+    "password":"21312312321",
+    "username":"test"
+
+}
+```
+> Response: <br/>
+>> Status: 200 <br/>
+>> Body: <br/>
+```
+{
+    "message": "Signup is successful"
+}
+```
+`/users/login` <br/>
+> Method: POST <br/>
+> URI: http://localhost:8080/api/users/login <br/>
+> Request Headers: <br/>
+<img width="820" alt="Screenshot 2023-05-12 at 19 17 25" src="https://github.com/bounswe/bounswe2023group7/assets/75090441/7316e307-a179-4402-af92-db15350cd669"><br/>
+> Request Body: <br/>
+```
+{
+    "identifier":"test",
+    "password":"21312312321"
+}
+```
+> Response: <br/>
+>> Status: 200 <br/>
+>> Body: <br/>
+```
+{
+    "message": "Login is successful",
+    "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6InRlc3QiLCJpYXQiOjE2ODM5MDgyMzh9.QRTubx6rvdXcE7xvQhHefjUJcFuRAUTEDxeJ3OwY3cQ"
 }
 ```
 ### Other Significant Work
