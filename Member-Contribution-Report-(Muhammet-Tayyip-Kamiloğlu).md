@@ -4,6 +4,8 @@
 * [#213](https://github.com/bounswe/bounswe2023group7/issues/213): I created database schema for the random game object. We used mongoose and MongoDB because it was easy to use with node.js
 * [#207](https://github.com/bounswe/bounswe2023group7/issues/207): It is related to unit tests. We used jest library because it is again easy to use with node.js.
 * [#199](https://github.com/bounswe/bounswe2023group7/issues/199): Described my planned steps to create frontend views and integrating them with overall app by using React.
+* [#217](https://github.com/bounswe/bounswe2023group7/issues/217): We created a database instance whose host is an AWS server. We use MongoDB Atlas to do this.
+* [#216](https://github.com/bounswe/bounswe2023group7/issues/216): We created the Dockerfiles and created images by using them. After creating them we run our backend and frontend containers in two AWS servers. After deploying them to AWS servers we tested functionalities of our APIs.
 
 ## Third-Party URIs
 I utilized the Steam Web API. Steam API is an API which can return all apps in Steam, it can also return information about the game while taking the appid. It includes price , image, platform, developer, release date informations and so many others.
