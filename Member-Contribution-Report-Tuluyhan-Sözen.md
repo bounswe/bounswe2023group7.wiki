@@ -65,8 +65,9 @@ Fonctions do not have parameters. I'm using Swagger to display requests and resp
 
 * `getSavedGames` successful call
 
+<img width="752" alt="Screenshot_2" src="https://github.com/bounswe/bounswe2023group7/assets/108105123/05f5eae8-7fd5-44fa-9bdb-babff4039406">
 
-<img width="752" alt="Screenshot_2" src="https://github.com/bounswe/bounswe2023group7/assets/108105123/54a8492f-91c8-47e4-81c9-c13c5f0e843">
+
 
 
 ### Frontend
