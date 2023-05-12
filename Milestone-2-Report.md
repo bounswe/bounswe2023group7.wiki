@@ -84,7 +84,7 @@ In addition, when a GET request is sent to the "/random-game/history" endpoint, 
 This API can be a perfect choice for gamers, as it provides them with an opportunity to discover new and interesting games by offering random game suggestions. By storing the user's history, previously experienced games can be listed, and suggestions can be further personalized.
 Developed using technologies such as the Steam API and MongoDB, this API has a modular and easily expandable structure, making it easy to integrate and customize to suit the needs of different applications
 
-### **1.3.1. Practice App**<a name="practice-app" />
+# **2. Practice App**<a name="practice-app" />
 
 * URL of practice app code and the tag 
 * URL of your application that was deployed with docker 
