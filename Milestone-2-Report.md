@@ -52,6 +52,11 @@ In our practice app, everyone chose a public API and decided their functionaliti
 
 8. **Game Prices and Stores**: CheapShark API helps to a variety of data of both games and game stores. You can search for available game markets and also the games they are selling. It compares the game prices and finds the best price among them. In addition to being useful for professionals in the gaming industry, the CheapShark API can also be a valuable resource for gamers themselves since one can buy the game he/she wanted at the lowest price possible. By accessing this API, gamers can easily find games, their sale ratios, etc. You only need to be signed in, then you search for a game, you add it to your cart, you can view this cart and also you can check the current active stores in the market. All of them take only one click!
 
+9. **Random Game**: This API suggests a random game using the Steam API. When a POST request is sent to the "/random-game" endpoint, the API selects a random game from the Steam library and adds it to the user's history using the "randomGame" schema. This endpoint also saves the game to the database.
+In addition, when a GET request is sent to the "/random-game/history" endpoint, the API retrieves a list of the user's previous random game suggestions from the database.
+This API can be a perfect choice for gamers, as it provides them with an opportunity to discover new and interesting games by offering random game suggestions. By storing the user's history, previously experienced games can be listed, and suggestions can be further personalized.
+Developed using technologies such as the Steam API and MongoDB, this API has a modular and easily expandable structure, making it easy to integrate and customize to suit the needs of different applications
+
 ### **1.3.1. Practice App**
 
 * URL of practice app code and the tag 
