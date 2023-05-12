@@ -27,8 +27,7 @@
 
 * [2. List and Status of Deliverables ](#list-and-status-of-deliverables)
 
-* [3. Lessons Learned
-](#evaluation-of-the-status-of-deliverables)
+* [3. Lessons Learned](#lessons-learned)
 
     * [3.1 Evaluation of Tools](#project-repository)
     * [3.2 Evalıation of Processes](#project-requirements)
@@ -102,9 +101,9 @@ Developed using technologies such as the Steam API and MongoDB, this API has a m
 In addition to these meetings, we met face-to-face to code together.
 
 
-# **3. Lessons Learned**
+# **3. Lessons Learned**<a name="lessons-learned" />
 
-## **3.1. Evaluation of Tools**
+## **3.1. Evaluation of Tools**<a name="project-description" />
 
 We had to utilize a variety of tools as we were creating our project to accomplish our various goals. There were several factors to consider when deciding which tool to utilize for a task. We always had to divide duties amongst ourselves so that each member could contribute, thus it was crucial that the tool allow us to work together and quickly see each other's work. Since we had no prior knowledge and had to learn as we went, another requirement was usability. A brief overview of the tools we utilized, their function, and our evaluation will be provided in the subsections that follow.
  
