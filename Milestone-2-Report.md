@@ -36,6 +36,8 @@ Each team member chose a public API as their desired, if there is any unclaritie
 
 In our practice app, everyone chose a public API and decided their functionalities on their own. We will explain chosen APIs and functionalities separately.
 
+1. **Location:** The Abstract API’ IP Geolocation API has been implemented, allowing users to retrieve their location (city, country, region, postal code, current time, country flag) based on their IP address. Additionally, functions have been developed to add this location to the user's location history and enable users to view their location history upon request. In order to access the location history and add location information to the history, users are required to log in with their email address. However, it is possible to view the current location without logging in.
+
 ### **1.3.1. Practice App**
 
 * URL of practice app code and the tag 
