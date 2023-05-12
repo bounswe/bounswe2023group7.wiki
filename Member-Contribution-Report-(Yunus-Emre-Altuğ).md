@@ -50,6 +50,8 @@ To be informed more you can visit the official documentation [Moby Games API](ht
 
 ### The Information About Created API Functions
 
+The use these requests you should get authentication key.
+
 * `searchGame` - **GET**:
 > api/game-platform/searchGame?title={keyword}
 <br> This function retrieves the games list for user wants to search. The request takes parameter as title. Title does not distinguish lower or uppercase letters, and able to take " ". The request sends the data exactly which received from external API. If keyword is empty, the request will send 400 as bad request. If keyword does not help to find any game, request sends 404. If keyword is longer than 128, request will send 422. Also due to external api, request may send 429 as I described above. The game name is used in frontend. The title parameter is required not to take 400 error. If any error happens except them, request directly sends 500.
