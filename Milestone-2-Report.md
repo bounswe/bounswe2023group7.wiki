@@ -92,7 +92,7 @@ Developed using technologies such as the Steam API and MongoDB, this API has a m
 * Instructions for building the application with docker 
 * API URL (the URL should take us to a documented API)
 
-### **1.3.2. Meeting Notes Related to Practice App**<a name="meeting-notes" />
+## **2.1 Meeting Notes Related to Practice App**<a name="meeting-notes" />
 
 * [Meeting #8 (28.04.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%238-(28.04.2023))
 * [Meeting #9 (04.05.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%239-(04.05.2023))
