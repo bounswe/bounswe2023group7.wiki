@@ -7,7 +7,7 @@
 * [#162](https://github.com/bounswe/bounswe2023group7/issues/162): Described my endpoints separately and divide my overall task into steps
 * [#163](https://github.com/bounswe/bounswe2023group7/issues/163): Related to Unit test
 * [#173](https://github.com/bounswe/bounswe2023group7/issues/173): Constructing the frontend project (aka. client folder) & learning React
-* [#185](https://github.com/bounswe/bounswe2023group7/issues/185): Frontend for Landing page- Home Page
+* [#185](https://github.com/bounswe/bounswe2023group7/issues/185): Frontend for Landing page - Home Page
 * [#198](https://github.com/bounswe/bounswe2023group7/issues/198): Described my frontend views for my functions
 * [#200](https://github.com/bounswe/bounswe2023group7/issues/200): Related to Milestone 2 report
 
