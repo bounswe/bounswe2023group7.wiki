@@ -57,3 +57,42 @@ The request sends a json with one key named "platforms" and value array. These a
 > api/game-platform/platform?title={keyword}
 <br>This function posts database username, platform id and platform name. The request takes parameter as title. Title does not distinguish lower or uppercase letters, and able to take " ". The request sends a message. If keyword is empty, the request will send 400 as bad request. If keyword does not help to find the searched platform, request sends 404. Also due to external api, request may send 429 as I described above. The game name is used in frontend. The title parameter is required not to take 400 error. If any error happens except them, request directly sends 500.
 
+### Unit Tests
+I have 16 tests for these requests. 6 tests for searchGame request, 4 tests for getPlatforms and 6 tests for postMyPlatform. The first five tests have authentication key.
+- First test searchs title with lowercased letters. I give title as "god of war". The response status should be 200 and have games proporty.
+- Second test searchs title with no title. I give title as "". The response status should be 400.
+- Third test searchs title with uppercased and lowercased. I give title as "gOD OF WAr Ii". The response status should be 200 and have games proporty.
+- Fourth test searchs title with non existed game. I give title as "pokemon dark blue". The response status should be 404.
+- Fifth test searchs title with long keyword. I give title as "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa". The response status should be 422.
+- Sixth test searchs title with relevant keyword but does not have authentication. The response status should be 401.
+- Seventh test finds game with relevant id. I give id as "01". The response status should be 200 and have platforms proporty.
+- Eighth test tries to find game without id. I give id as "". The response status should be 404.
+- Ninth test tries to find game with urrelevant id. I give id as "100000000". The response status should be 404.
+- Tenth test tries to find game with relevant id but without accessToken. The response status should be 401.
+- Sixth test searchs title with relevant keyword but does not have authentication. The response status should be 401.
+- Seventh test finds game with relevant id. I give id as "01". The response status should be 200 and have platforms proporty.
+- Eighth test tries to find game without id. I give id as "". The response status should be 404.
+- Ninth test tries to find game with urrelevant id. I give id as "100000000". The response status should be 404.
+- Tenth test tries to find game with relevant id but without accessToken. The response status should be 401.
+- Eleventh test posts platform with relevant keyword a user The response status should be 200.
+- Twelfth test posts platform with another relevant keyword to same user. The response status should be 200.
+- Thirteenth test posts platform with urrelevant keyword to same user. The response status should be 404.
+- Fourteenth test posts platform with empty keyword to same user. The response status should be 400.
+- Fifteenth test posts platform with relevant keyword to same user but does not have authentication. The response status should be 401.
+- Sixteenth test posts platform with same keyword user before to same user. The response status should be 409. The request does not allow same user to post same platform again.
+
+### Example Responses
+
+One example for searchGame.
+[<br>
+  {<br>
+    "game_id": 78,<br>
+    "moby_url": "https://www.mobygames.com/game/78/prince-of-persia-2-the-shadow-the-flame/",<br>
+    "title": "Prince of Persia 2: The Shadow & The Flame"<br>
+  }<br>
+  {....<br>
+  }<br>
+
+]
+
+
