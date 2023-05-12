@@ -6,5 +6,11 @@
 * [#199](https://github.com/bounswe/bounswe2023group7/issues/199): Described my planned steps to create frontend views and integrating them with overall app by using React.
 
 ## Third-Party URIs
-I utilized the Geocoding API. The Geocoding API is a service that accepts a list of places as addresses, latitude/longitude coordinates, or Place IDs. It converts each address into latitude/longitude coordinates or a Place ID, or converts each set of latitude/longitude coordinates or a Place ID into an address. 
-To make the API call, I used the following URI: https://maps.googleapis.com/maps/api/geocode/json while giving Location and GEOCODING_TOKEN as parameter. This URI is used to send a request to the Geocoding API. If you would like to learn more about the API, you can visit this from [here.](https://developers.google.com/maps/documentation/geocoding/overview?hl=en)
+I utilized the Steam Web API. Steam API is an API which can return all apps in Steam, it can also return information about the game while taking the appid. It includes price , image, platform, developer, release date informations and so many others.
+To make the API call, I used the following URI: https://api.steampowered.com/ISteamApps/GetAppList/v2/ and did not give any parameter. This URI is used to send a request to the Steam Web API. If you would like to learn more about the API, you can visit this from [here.](https://developer.valvesoftware.com/wiki/Steam_Web_API)
+
+## API Functions
+I have created two functions, including one GET request and one POST request. These functions are as follows:
+* `createEvent` - POST: This function creates a new event and adds it to the database. `eventDate`, `eventTime`, and `eventLocation`. To accomplish this, a call is made to the Geocoding API using the location parameter taken from the user. From the data received in the API response, latitude address and longitude address are extracted and stored in the database along with the eventName and eventTime. The route used for this function is /api/events/createEvent
+* `list` - GET: This function retrieves created events from the database. The route used for this function is /api/events/list
+
