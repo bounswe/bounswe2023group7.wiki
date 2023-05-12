@@ -88,7 +88,8 @@ For successful calls to `/addLocation` and `/history`, I give an access token fi
 
 * `/history` successful call
 
-![image](https://github.com/bounswe/bounswe2023group7/assets/69367633/087f178a-fcc3-474b-a2ea-93f68c075964)
+![Adsız](https://github.com/bounswe/bounswe2023group7/assets/69367633/d9961bca-bc59-4d92-b10d-b9131432f56f)
+
 
 * `/history` without authorization
 
@@ -97,7 +98,7 @@ For successful calls to `/addLocation` and `/history`, I give an access token fi
 
 ### Other Significant Work
 
-I made the frontend (client) folder structure and prepared the landing page which includes 10 buttons navigating to my teammates' pages. 
+I made the frontend (client) folder structure and prepared the landing page which includes 10 buttons navigating to my teammates' pages. Inside the client folder, I created a pages segment and created a separate folder for each teammate. In the landing page, I connected the files in these folders with the buttons. Also, I added a header part which also includes the contributors sidebar, GitHub icon navigating to our GitHub repository. I added a background image.
 
 ### Challenges
 
