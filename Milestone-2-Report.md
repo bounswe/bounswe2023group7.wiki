@@ -46,7 +46,8 @@ API URL (the URL should take us to a documented API)
 
 # **3. Lessons Learned**
 
-## **3.1. Evaluation of Tools and Processes**
+## **3.1. Evaluation of Tools**
+## **3.2. Evaluation of Processes**
 
 evaluation of tools and processes utilized to manage the team project, Challenges you met as a group
 
