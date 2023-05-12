@@ -67,16 +67,15 @@ Fonctions do not have parameters. I'm using Swagger to display requests and resp
 
 <img width="752" alt="Screenshot_2" src="https://github.com/bounswe/bounswe2023group7/assets/108105123/05f5eae8-7fd5-44fa-9bdb-babff4039406">
 
-
-### Other Significant Work
-I reviewed my friends' issues and attended meetings.
-
 ### Frontend
 
 The application consists of three buttons: "Get Most Viewed Game", "Save Most Viewed Game", and "Get Saved Games".Clicking on the "Get Most Viewed Game" button sends a GET request to the backend API to retrieve the most viewed game. The response is displayed in a div with class "game-info".
 Clicking on the "Save Most Viewed Game" button sends a POST request to the backend API to save the most viewed game. The response message is displayed in a div with class "response-message".
 Clicking on the "Get Saved Games" button sends a GET request to the backend API to retrieve the list of saved games. The list is displayed in a div with class "saved-games-list".
 The frontend application is designed to be responsive and user-friendly, with styled buttons and game information displayed in a visually appealing format. It uses React hooks such as useState to manage state within the components and axios library to make HTTP requests to the backend API. The CSS styles are defined in a separate "style.css" file.
+
+### Other Significant Work
+I reviewed my friends' issues and attended meetings.
 
 ### Challenges
 
