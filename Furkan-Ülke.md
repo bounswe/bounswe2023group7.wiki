@@ -121,7 +121,7 @@ I am interested in every subdomain of history. Also, getting lost in the Tolkien
 <!---Note the *double enter* or else Markdown won't work--->
 | Task                 | Subject        | Result   |  Issues  |  Duration  |
 | ------------------   | -------------- | -------  |  ------  |  --------  |
-| Attended Meeting 6   | Organizational | -------  |  ------  |  --------  |
+| Spring Break   | Holiday |  |  | One week |
 
 
 </details>
@@ -131,7 +131,11 @@ I am interested in every subdomain of history. Also, getting lost in the Tolkien
 <!---Note the *double enter* or else Markdown won't work--->
 | Task                 | Subject        | Result   |  Issues  |  Duration  |
 | ------------------   | -------------- | -------  |  ------  |  --------  |
-| Attended Meeting 6   | Organizational | -------  |  ------  |  --------  |
+| Attended Meeting 8   | Organizational | [Meeting #8](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%238-(28.04.2023)) |  | 90 minutes |
+| Learning the Basics: Docker, Swagger, Testing  | Research |  | [#140](https://github.com/bounswe/bounswe2023group7/issues/140) | 90 minutes |
+| Learning the Basics: NodeJS, JSON | Research |  | [#141](https://github.com/bounswe/bounswe2023group7/issues/141) | 300 minutes |
+| Searching for API | Research |  | [#142](https://github.com/bounswe/bounswe2023group7/issues/142) | 150 minutes |
+| Attended Meeting 9   | Organizational | [Meeting #9](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%239-(04.05.2023)) |  | 90 minutes |
 
 
 </details>
@@ -141,7 +145,17 @@ I am interested in every subdomain of history. Also, getting lost in the Tolkien
 <!---Note the *double enter* or else Markdown won't work--->
 | Task                 | Subject        | Result   |  Issues  |  Duration  |
 | ------------------   | -------------- | -------  |  ------  |  --------  |
-| Attended Meeting 6   | Organizational | -------  |  ------  |  --------  |
+| Attended Meeting 10   | Organizational | [Meeting #10](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%2310-(08.05.2023)) |  | 60 minutes |
+| Adding eventLocation feature to the Practice-App  | Development | [practice-app/feature/eventLocation](https://github.com/bounswe/bounswe2023group7/pull/218) | [#195](https://github.com/bounswe/bounswe2023group7/issues/195) | 540 minutes |
+| Creating EventSchema for API | Development | [EventSchema](https://github.com/bounswe/bounswe2023group7/blob/practice-app/feature/eventLocation/practice-app/server/src/models/event.model.js) | [#196](https://github.com/bounswe/bounswe2023group7/issues/196) | 60 minutes |
+| Testing My Branch | Development | [Unit Tests](https://github.com/bounswe/bounswe2023group7/blob/practice-app/feature/eventLocation/practice-app/server/src/tests/events.test.js) | [#208](https://github.com/bounswe/bounswe2023group7/issues/208) | 90 minutes |
+| Frontend of EventLocation Feature | Development | [Pages](https://github.com/bounswe/bounswe2023group7/tree/practice-app/feature/eventLocation/practice-app/client/src/pages/furkan) | [#197](https://github.com/bounswe/bounswe2023group7/issues/197) | 300 minutes |
+| Dockerization of the Practice-App | Development | [Images](https://github.com/bounswe/bounswe2023group7/tree/main/practice-app) | [#216](https://github.com/bounswe/bounswe2023group7/issues/216), [PR](https://github.com/bounswe/bounswe2023group7/pull/228) | 90 minutes |
+| Creating README file in the Server Directory  | Documentation | [README](https://github.com/bounswe/bounswe2023group7/blob/main/practice-app/README.md) | [#226](https://github.com/bounswe/bounswe2023group7/issues/226) | 45 minutes |
+| Creating a Remote Database for Backend of the Practice-App | Organizational | [Practice-App](https://github.com/bounswe/bounswe2023group7/tree/main/practice-app) | [#217](https://github.com/bounswe/bounswe2023group7/issues/217) | 90 minutes |
+| Writing My Individual Contribution Report | Documentation | [Member Contribution Report](https://github.com/bounswe/bounswe2023group7/wiki/Member-Contribution-Report-(Furkan-%C3%9Clke)) | [#209](https://github.com/bounswe/bounswe2023group7/issues/209) | 90 minutes |
+| Milestone Report | Documentation | [Milestone 2 Report](https://github.com/bounswe/bounswe2023group7/wiki/Milestone-2-Report) | [#200](https://github.com/bounswe/bounswe2023group7/issues/200) | 60 minutes |
+
 
 
 </details>
@@ -151,7 +165,7 @@ I am interested in every subdomain of history. Also, getting lost in the Tolkien
 <!---Note the *double enter* or else Markdown won't work--->
 | Task                 | Subject        | Result   |  Issues  |  Duration  |
 | ------------------   | -------------- | -------  |  ------  |  --------  |
-| Attended Meeting 6   | Organizational | -------  |  ------  |  --------  |
+|  |  |  |  |  |
 
 
 </details>
