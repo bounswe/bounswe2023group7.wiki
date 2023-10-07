@@ -49,7 +49,7 @@ Our platform will have different parts to provide users a good experience. Users
 
 ### 1.1.  User Requirements
 
-<details><summary>1.1.1.  Authentication</summary><blockquote>
+<details><summary>1.1.1.  Account</summary><blockquote>
 
 <details><summary>1.1.1.1. Register</summary>
 
@@ -74,8 +74,16 @@ Our platform will have different parts to provide users a good experience. Users
 * 1.1.1.2.5.2. Users shall be able to reset their password.
 </details>
 </blockquote>
-
 </details>
+
+<details><summary>1.1.1.3. Account Management</summary><blockquote>
+
+* 1.1.1.3.1. Users shall be able to delete their accounts.
+
+
+</blockquote>
+
+
 </blockquote></details>
 
 <details><summary>1.1.2.  Profile Page</summary><blockquote>
@@ -147,7 +155,7 @@ Our platform will have different parts to provide users a good experience. Users
 
 <details><summary>1.1.3. Game Page</summary><blockquote>
 
-* 1.1.3.1. Users and guests shall be able to view game profiles and reviews.
+* 1.1.3.1. Users and guests shall be able to view game profiles, reviews, average rating, and events of the game.
 * 1.1.3.2. Users shall be able to rate a game out of 5.
 * 1.1.3.3. Users shall be able to write reviews for the game.
 * 1.1.3.4. Users shall be able to edit their reviews.
@@ -155,6 +163,7 @@ Our platform will have different parts to provide users a good experience. Users
 * 1.1.3.6. Users shall be able to share their rating on their reviews. 
 * 1.1.3.7. Users shall be able to delete their reviews.
 * 1.1.3.8. Users should be able to follow the game page.
+* 1.1.3.9. User shall be able to see the number of the followers of the game.
 
 </blockquote></details>
 
@@ -248,3 +257,157 @@ Our platform will have different parts to provide users a good experience. Users
 </details>
 
 </blockquote>
+
+### 1.2.  System Requirements
+
+<details><summary>1.2.1.  Forum/Review </summary><blockquote>
+
+* 1.2.1.1. System should censor inappropriate words.
+* 1.2.1.2. System shall include a timestamp for each forum and review entry.
+* 1.2.1.3. System should direct to user owner of the content’s name should direct to that user’s profile page.
+* 1.2.1.4. System shall calculate the average rating of the game.
+
+
+</blockquote></details>
+
+<details><summary>1.2.2. Search </summary><blockquote>
+
+* 1.2.2.1. System shall allow users to search for forum thread, subforum, forum comment, upcoming titles, gaming communities-groups, users, games and events.
+* 1.2.2.2. System shall allow the user to filter the search for the users, games, events and tags.
+* 1.2.2.3. System shall allow users to use sorting features ascending or descending.
+* 1.2.2.4. System shall allow users to sort the threads, alphabetically, by first post date, by last post date,by number of comments in threads.
+* 1.2.2.5. System shall allow users to sort the comments by date, number of replies and difference of upvotes and downvotes for the comment.
+* 1.2.2.6. System shall allow users to sort upcoming titles by post date or launch date.
+* 1.2.2.7. System shall allow users to sort events by date or number of participants.
+
+ </blockquote></details>
+
+<details><summary>1.2.3.  Notifications </summary><blockquote>
+
+* 1.2.3.1. System shall notify the user when another user likes or comments on the user's post.
+* 1.2.3.2. System shall notify the user when another user likes or comments the user's comment.
+* 1.2.3.3. System shall notify the user when another user follows the user.
+* 1.2.3.4. System shall send notifications to the user about other users' posts for which the user has previously turned on notifications.
+* 1.2.3.5. System shall send notification to user for update in game profile which user has followed.
+
+</blockquote></details>
+
+<details><summary>1.2.4.  Annotations  </summary><blockquote>
+
+* 1.2.4.1.System shall allow users to annotate content on the platform with text or images.
+* 1.2.4.2. Annotations can be a URI that should act as a hyperlink, or semantic resources that provide detailed information about the resource.
+* 1.2.4.3. Annotations shall be compliant with the W3C Web Annotation Data Model and checked to follow W3C standards.
+
+</blockquote>
+</details>
+ 
+<details><summary>1.2.5.Recommendations </summary><blockquote>
+
+* 1.2.5.1. System shall recommend the posts or events according to the user's preferences.
+* 1.2.5.2. System shall recommend other users according to the user's preferences.
+* 1.2.5.3. System shall recommend games for users.
+
+</blockquote>
+</details>
+
+<details><summary>1.2.6. User Data</summary><blockquote>
+
+* 1.1.1.3.2. The data and content about the deleted accounts should be deleted from the system.
+
+</blockquote>
+</details>
+
+</details>
+
+## 2. Non-Functional Requirements
+
+<details><summary>2.1. Performance & Reliability </summary><blockquote>
+
+* 2.1.1. The platform should strive to have a Largest Contentful Paint (LCP) of 2.5 seconds or less, excluding external image and video sources, for at least 75% of page visits for both mobile application and web page.
+* 2.1.2. The platform should strive to have a First Input Delay (FID) of 100 milliseconds or less, except external image and video sources, for at least 75% of page visits for both mobile application and web page.
+* 2.1.3.  The platform should strive to have a Cumulative Layout Shift (CLS) score of 0.1 or less, except external image and video sources, for at least 75% of page visits for both mobile application and web page.
+* 2.1.4.  The platform should strive to have a First Contentful Paint (FCP) of 1.8 seconds or less, except external image and video sources, for at least 75% of page visits for both mobile application and web page.
+* 2.1.5. The platform should strive to have an Interaction to Next Paint (INP) of 200 milliseconds or less, except external image and video sources, for at least 75% of page visits for both mobile application and web page.
+* 2.1.6. The platform should strive to have a Time to First Byte (TTFB) of 0.8 seconds or less, except external image and video sources, for at least 75% of page visits for both mobile application and web page.
+* 2.1.7. The platform should meet these 1-6 requirements for at most 10000 users at the same time.
+* 2.1.8. The platform shall have basic response time at most 4 seconds with more than 10000 users at the same time.
+* 2.1.9. The platform shall back up content every day.
+
+
+
+</details>
+
+<details><summary>2.2.  Privacy</summary><blockquote>
+
+* 2.2.1. The rules defined by GDPR/KVKK shall be followed.
+* 2.2.2. Personal information and contact information shall be protected according to GDPR.
+* 2.2.3. Privacy policy shall be accepted by the user to be registered.
+* 2.2.4. All information about users should be encrypted.
+* 2.2.5. Emails shall be unique and valid.
+
+</details>
+
+<details><summary>2.3.   Security</summary><blockquote>
+
+* 2.3.1. Bot accounts should be eliminated.
+* 2.3.2. Passwords shall contain at least one number and one capital letter.
+* 2.3.3. Verification code should be sent when logging in from a different device.
+* 2.3.4. Users should be able to enable two-factor authentication for security concerns.
+* 2.3.5. Users who disturb other users or violate the rules shall be banned for a period or permanently.
+* 2.3.6. Annotations should be scanned to avoid any malware.
+
+ 
+</details>
+
+<details><summary>2.4.  Compatibility </summary><blockquote>
+
+* 2.4.1. The mobile application of the platform shall run on Android 7.93.4 and above.
+* 2.4.2. The web site shall support at least one of the following browsers: Edge, Safari, Chrome, Firefox, any browser based on Webkit / Chromium engines and Tor network.
+
+</details>
+
+<details><summary>2.5. Availability and Accessibility </summary><blockquote>
+
+* 2.5.1. The platform shall support the English language.
+* 2.5.2. The platform shall support UTF-8 character encoding.
+* 2.5.3. The platform shall be accessible at least %98 of the day.
+
+</details>
+
+
+
+<details><summary><h1> Appendix</h1></summary>
+<details><summary><h2> Glossary </h2></summary>
+
+* 1. **Guest:** Someone who has not registered or logged in to the platform.
+* 2. **User:** Someone who has registered and logged in to the platform.
+* 3. **Certificated Account:** An account which confirms user's real identity.
+* 4. **Developer:** A user type for a spesific users who aims to publish and advertise their games on the platform. 
+* 5. **E-sports Player:** Tag for a spesific users who have been a member of a professional e-sports team. 
+* 6. **Post:** A forum content of a user to start a discussion about something. 
+* 7. **Experience:** Contribution of and membership duration of a user on the platform.
+* 8. **Last Activity:** An information which shows a user is online or when logged out lastly if the user is offline. 
+* 9. **Event:** A planned meeting of users to do something together. 
+* 10. **Forum Comment:** A reply of user to a post or another comment to the post 
+* 11. **Review:** A criticism of a user about a game on a game page. 
+* 12. **Reputation points:** An indicator for a user, which demonstrates how the user gets feedback about their contribution from the other users on the platform. 
+* 13. **Thread:** A discussion contains both a post and comments on the post. 
+* 14. **Like:** A user facility for supporting and showing interest on content of another user to enable content to be seen by more users. 
+* 15. **Dislike:** A user facility for not supporting and showing disinterest on content of another user to disable content from being seen by more users.
+* 16. **Subforum:** A part of the forum, which consists of various threads on same topic. 
+* 17. **Cite:** To refer an another entry on the forum. 
+* 18. **Advertisement:** A notice or announcement in a public medium promoting a game. 
+* 19. **Promoting Games:** Advertisement of a game, which includes features of the game, launching date and more information developer wants to share, by its developer. 
+* 20. **Gamer:** A user type for spesific users who like playing games. 
+* 21. **Launching date:** When the game published officially for everyone. 
+* 22. **Demo Version:** The version of a game which has less and more limited content than the official game. 
+* 23. **Online Event:** A planned meeting of users to do something together online. 
+* 24. **Offline Event:** A planned meeting of users to do something together face to face. 
+* 25. **Organizer:** A creator of an event. 
+* 26. **Upvote:** A user facility for supporting and showing interest on content of another user to enable content to be seen by more users. 
+* 27. **Downvote:** A user facility for not supporting and showing disinterest on content of another user to disable content from being seen by more users.
+* 28. **Group Administrator:** Someone who has more authority than the other group members. The default group administrator of a group is who constitutes the group. 
+* 29. **Entry:** A text of a user to reach everyone who uses the platform. Each review, post, comment is an entry. 
+
+</details>
+</details>
