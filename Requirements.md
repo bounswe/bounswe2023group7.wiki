@@ -153,8 +153,9 @@ Our platform will have different parts to provide users a good experience. Users
 
 </blockquote></details>
 
-<details><summary>1.1.3. Game Page</summary><blockquote>
+<details><summary>1.1.3. Game</summary><blockquote>
 
+* 1.1.3.1. Users shall be able to create a page for a game.
 * 1.1.3.1. Users and guests shall be able to view game profiles, reviews, average rating, and events of the game.
 * 1.1.3.2. Users shall be able to rate a game out of 5.
 * 1.1.3.3. Users shall be able to write reviews for the game.
@@ -163,8 +164,23 @@ Our platform will have different parts to provide users a good experience. Users
 * 1.1.3.6. Users shall be able to share their rating on their reviews. 
 * 1.1.3.7. Users shall be able to delete their reviews.
 * 1.1.3.8. Users should be able to follow the game page.
-* 1.1.3.9. User shall be able to see the number of the followers of the game.
+* 1.1.3.9. Users shall be able to see the number of the followers of the game.
+* 1.1.3.10. Users should be able to see the system requirements of the game.
+* 1.1.3.11. Users should be able to see if his/her computer can run the game or not.
+* 1.1.3.12. Users should be able to add his/her game completion duration. 
+* 1.1.3.13. Users should be able to see average completion duration of the game.
+* 1.1.3.14. Users should be able to see predecessors and succesors of the game if it has.
+* 1.1.3.15. Users should be able to add and modify a guide for the game.
+* 1.1.3.16. Users should be able to see the platforms that the game is downloadable.
+* 1.1.3.17. Users should be able to see the age restrictions (PEGI).
+* 1.1.3.18. Users shall be able to add tag or tags to a game.
 
+<details><summary>1.1.3.19. Entity Page</summary><blockquote>
+* 1.1.3.19.1. Users shall be able to create and view a page for game entities.
+* 1.1.3.19.2. Game entities are characters, packages, items, and environments.
+* 1.1.3.19.3. Users shall be able to reach the entity pages from game pages.
+
+</blockquote></details>
 </blockquote></details>
 
 <details><summary>1.1.4. Upcoming Titles</summary><blockquote>
@@ -183,7 +199,7 @@ Our platform will have different parts to provide users a good experience. Users
 
 </blockquote></details>
 
-<details><summary>1.1.5. Forum </summary>
+<details><summary>1.1.5. Forum</summary>
 
 * 1.1.5.1. Guests and users shall be able to visit the forum.
 * 1.1.5.2. Users shall be able to open a thread.
@@ -199,7 +215,7 @@ Our platform will have different parts to provide users a good experience. Users
 
 </details>
 
-<details><summary>1.1.6. Events </summary><blockquote>
+<details><summary>1.1.6. Events</summary><blockquote>
 
 * 1.1.6.1. Users shall be able to view events.
 * 1.1.6.2. Users shall be able to create online or offline events.
