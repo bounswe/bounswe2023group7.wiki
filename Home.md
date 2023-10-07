@@ -35,6 +35,10 @@ Our gaming platform connects users, developers, and e-sports competitors for col
 * [Meeting #8 (28.04.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%238-(28.04.2023))
 * [Meeting #9 (04.05.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%239-(04.05.2023))
 * [Meeting #10 (08.05.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%2310-(08.05.2023))
+
+## 📓 Meeting Notes of 451
+* [Meeting #1 (07.10.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%231-(07.10.2023))
+
 ## :eyes: Requirements
 * [Questions for Requirements](https://github.com/bounswe/bounswe2023group7/wiki/Questions-For-Requirements)
 * [Base Requirements](https://github.com/bounswe/bounswe2023group7/wiki/Base-Requirements)
