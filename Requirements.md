@@ -117,38 +117,38 @@ Our platform will have different parts to provide users a good experience. Users
 
 </details>
 
-<details><summary>1.1.2.7. Events</summary>
+<details><summary>1.1.2.8. Events</summary>
 
-* 1.1.2.7.1. Users should be able to display the events they attended.
-* 1.1.2.7.2. Users should be able to display the events they organized.
+* 1.1.2.8.1. Users should be able to display the events they attended.
+* 1.1.2.8.2. Users should be able to display the events they organized.
 
-
-
-</details>
-
-<details><summary>1.1.2.8. Forum </summary>
-
-* 1.1.2.8.1. Users should be able to display previews for posts which they created on their profiles.
-* 1.1.2.8.2. Users shall be able to display their comments on other users’ posts.
-
-</details>
-
-
-<details><summary>1.1.2.9. Games</summary>
-
-* 1.1.2.9.1. Users shall be able to display their reviews of the games.
-* 1.1.2.9.2. Developers shall be able to display their upcoming titles on their profile page.
 
 
 </details>
 
-<details><summary>1.1.2.10. Actions </summary>
+<details><summary>1.1.2.9. Forum </summary>
 
-* 1.1.2.10.1. Users shall be able to view the other user’s profiles.
-* 1.1.2.10.2. Users should be able to follow the other users.
-* 1.1.2.10.3. Users should be able to unfollow the other users.
-* 1.1.2.10.4. Users should be able to block some users.
-* 1.1.2.10.5. Users should be able to unblock some users which they blocked.
+* 1.1.2.9.1. Users should be able to display previews for posts which they created on their profiles.
+* 1.1.2.9.2. Users shall be able to display their comments on other users’ posts.
+
+</details>
+
+
+<details><summary>1.1.2.10. Games</summary>
+
+* 1.1.2.10.1. Users shall be able to display their reviews of the games.
+* 1.1.2.10.2. Developers shall be able to display their upcoming titles on their profile page.
+
+
+</details>
+
+<details><summary>1.1.2.11. Actions </summary>
+
+* 1.1.2.11.1. Users shall be able to view the other user’s profiles.
+* 1.1.2.11.2. Users should be able to follow the other users.
+* 1.1.2.11.3. Users should be able to unfollow the other users.
+* 1.1.2.11.4. Users should be able to block some users.
+* 1.1.2.11.5. Users should be able to unblock some users which they blocked.
 
 
 </blockquote></details>
@@ -176,6 +176,7 @@ Our platform will have different parts to provide users a good experience. Users
 * 1.1.3.18. Users shall be able to add tag or tags to a game.
 
 <details><summary>1.1.3.19. Entity Page</summary><blockquote>
+
 * 1.1.3.19.1. Users shall be able to create and view a page for game entities.
 * 1.1.3.19.2. Game entities are characters, packages, items, and environments.
 * 1.1.3.19.3. Users shall be able to reach the entity pages from game pages.
@@ -199,7 +200,7 @@ Our platform will have different parts to provide users a good experience. Users
 
 </blockquote></details>
 
-<details><summary>1.1.5. Forum</summary>
+<details><summary>1.1.5. Forum</summary><blockquote>
 
 * 1.1.5.1. Guests and users shall be able to visit the forum.
 * 1.1.5.2. Users shall be able to open a thread.
@@ -213,7 +214,7 @@ Our platform will have different parts to provide users a good experience. Users
 * 1.1.5.10. The post owners shall be able to tag their threads.
 * 1.1.5.11. Users should be able to screen image links.
 
-</details>
+</blockquote></details>
 
 <details><summary>1.1.6. Events</summary><blockquote>
 
@@ -310,7 +311,7 @@ Our platform will have different parts to provide users a good experience. Users
 
 <details><summary>1.2.4.  Annotations  </summary><blockquote>
 
-* 1.2.4.1.System shall allow users to annotate content on the platform with text or images.
+* 1.2.4.1. System shall allow users to annotate content on the platform with text or images.
 * 1.2.4.2. Annotations can be a URI that should act as a hyperlink, or semantic resources that provide detailed information about the resource.
 * 1.2.4.3. Annotations shall be compliant with the W3C Web Annotation Data Model and checked to follow W3C standards.
 
