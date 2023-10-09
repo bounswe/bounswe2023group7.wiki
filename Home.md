@@ -7,14 +7,19 @@ Our gaming platform connects users, developers, and e-sports competitors for col
 - [*Elif Kızılkaya*](https://github.com/bounswe/bounswe2023group7/wiki/Elif-K%C4%B1z%C4%B1lkaya)
 - [*Fatma Sena Alçı*](https://github.com/bounswe/bounswe2023group7/wiki/Fatma-Sena-Al%C3%A7%C4%B1)
 - [*Furkan Ülke*](https://github.com/bounswe/bounswe2023group7/wiki/Furkan-%C3%9Clke)
-- [*Güney Yüksel*](https://github.com/bounswe/bounswe2023group7/wiki/G%C3%BCney-Y%C3%BCksel)
 - [*Hakan Karakuş*](https://github.com/bounswe/bounswe2023group7/wiki/Hakan-Karaku%C5%9F)
-- [*Marcel Namyslo*](https://github.com/bounswe/bounswe2023group7/wiki/Marcel)
-- [*Mehmet Tuluyhan Sözen*](https://github.com/bounswe/bounswe2023group7/wiki/Mehmet-Tuluyhan-S%C3%B6zen)
+- [*Hatice Erk*](https://github.com/bounswe/bounswe2023group7/wiki/Hatice-Erk)
+- [*Kardelen Erkal*](https://github.com/bounswe/bounswe2023group7/wiki/Kardelen-Erdal)
 - [*Melih Gezer*](https://github.com/bounswe/bounswe2023group7/wiki/Melih-Gezer)
 - [*Muhammet Tayyip Kamiloğlu*](https://github.com/bounswe/bounswe2023group7/wiki/Muhammet-Tayyip-Kamilo%C4%9Flu)
 - [*Ömer Şafak Bebek*](https://github.com/bounswe/bounswe2023group7/wiki/%C3%96mer-%C5%9Eafak-Bebek)
+- [*Tacettin Burak Eren*](https://github.com/bounswe/bounswe2023group7/wiki/Tacettin-Burak-Eren)
 - [*Yunus Emre Altuğ*](https://github.com/bounswe/bounswe2023group7/wiki/Yunus-Emre-Altu%C4%9F)
+#### Former Team Members
+- [*Güney Yüksel*](https://github.com/bounswe/bounswe2023group7/wiki/G%C3%BCney-Y%C3%BCksel)
+- [*Marcel Namyslo*](https://github.com/bounswe/bounswe2023group7/wiki/Marcel)
+- [*Mehmet Tuluyhan Sözen*](https://github.com/bounswe/bounswe2023group7/wiki/Mehmet-Tuluyhan-S%C3%B6zen)
+
 ## [📅 Project Plan](https://github.com/bounswe/bounswe2023group7/wiki/Project-Plan)
 ## :telephone_receiver: [Communication Plan](https://github.com/bounswe/bounswe2023group7/wiki/Communication-Plan)
 ## [📝 Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2023group7/wiki/Responsibility-Assignment-Matrix-(RAM))
@@ -38,7 +43,9 @@ Our gaming platform connects users, developers, and e-sports competitors for col
 
 ## 📓 Meeting Notes of 451
 * [Meeting #1 (07.10.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%231-(07.10.2023))
-
+## 🌐 Frontend Team Meeting Notes
+## 🗄️ Backend Team Meeting Notes
+## 📱 Mobile Team Meeting Notes
 ## :eyes: Requirements
 * [Questions for Requirements](https://github.com/bounswe/bounswe2023group7/wiki/Questions-For-Requirements)
 * [Base Requirements](https://github.com/bounswe/bounswe2023group7/wiki/Base-Requirements)
