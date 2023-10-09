@@ -15,7 +15,8 @@ Our gaming platform connects users, developers, and e-sports competitors for col
 - [*Ömer Şafak Bebek*](https://github.com/bounswe/bounswe2023group7/wiki/%C3%96mer-%C5%9Eafak-Bebek)
 - [*Tacettin Burak Eren*](https://github.com/bounswe/bounswe2023group7/wiki/Tacettin-Burak-Eren)
 - [*Yunus Emre Altuğ*](https://github.com/bounswe/bounswe2023group7/wiki/Yunus-Emre-Altu%C4%9F)
-#### Former Team Members
+
+**Former Team Members** 
 - [*Güney Yüksel*](https://github.com/bounswe/bounswe2023group7/wiki/G%C3%BCney-Y%C3%BCksel)
 - [*Marcel Namyslo*](https://github.com/bounswe/bounswe2023group7/wiki/Marcel)
 - [*Mehmet Tuluyhan Sözen*](https://github.com/bounswe/bounswe2023group7/wiki/Mehmet-Tuluyhan-S%C3%B6zen)
