@@ -9,18 +9,22 @@
 * [Milestone 2 Report](https://github.com/bounswe/bounswe2023group7/wiki/Milestone-2-Report)
 
 ## 👥 Who We Are
+- [*Elif Kızılkaya*](https://github.com/bounswe/bounswe2023group7/wiki/Elif-K%C4%B1z%C4%B1lkaya)
+- [*Fatma Sena Alçı*](https://github.com/bounswe/bounswe2023group7/wiki/Fatma-Sena-Al%C3%A7%C4%B1)
+- [*Furkan Ülke*](https://github.com/bounswe/bounswe2023group7/wiki/Furkan-%C3%9Clke)
+- [*Hakan Karakuş*](https://github.com/bounswe/bounswe2023group7/wiki/Hakan-Karaku%C5%9F)
+- [*Hatice Erk*](https://github.com/bounswe/bounswe2023group7/wiki/Hatice-Erk)
+- [*Kardelen Erkal*](https://github.com/bounswe/bounswe2023group7/wiki/Kardelen-Erdal)
+- [*Melih Gezer*](https://github.com/bounswe/bounswe2023group7/wiki/Melih-Gezer)
+- [*Muhammet Tayyip Kamiloğlu*](https://github.com/bounswe/bounswe2023group7/wiki/Muhammet-Tayyip-Kamilo%C4%9Flu)
+- [*Ömer Şafak Bebek*](https://github.com/bounswe/bounswe2023group7/wiki/%C3%96mer-%C5%9Eafak-Bebek)
+- [*Tacettin Burak Eren*](https://github.com/bounswe/bounswe2023group7/wiki/Tacettin-Burak-Eren)
+- [*Yunus Emre Altuğ*](https://github.com/bounswe/bounswe2023group7/wiki/Yunus-Emre-Altu%C4%9F)
 
-* [Melih Gezer](https://github.com/bounswe/bounswe2023group7/wiki/Melih-Gezer)
-* [Yunus Emre Altuğ](https://github.com/bounswe/bounswe2023group7/wiki/Yunus-Emre-Altu%C4%9F)
-* [Fatma Sena Alçı](https://github.com/bounswe/bounswe2023group7/wiki/Fatma-Sena-Alçı)
-* [Furkan Ülke](https://github.com/bounswe/bounswe2023group7/wiki/Furkan-Ülke)
-* [Hakan Karakuş](https://github.com/bounswe/bounswe2023group7/wiki/Hakan-Karaku%C5%9F)
-* [Muhammet Tayyip Kamiloğlu](https://github.com/bounswe/bounswe2023group7/wiki/Muhammet-Tayyip-Kamilo%C4%9Flu)
-* [Elif Kızılkaya](https://github.com/bounswe/bounswe2023group7/wiki/Elif-K%C4%B1z%C4%B1lkaya)
-* [Ömer Şafak Bebek](https://github.com/bounswe/bounswe2023group7/wiki/%C3%96mer-%C5%9Eafak-Bebek)
-* [Güney Yüksel](https://github.com/bounswe/bounswe2023group7/wiki/G%C3%BCney-Y%C3%BCksel)
-* [Mehmet Tuluyhan Sözen](https://github.com/bounswe/bounswe2023group7/wiki/Mehmet-Tuluyhan-S%C3%B6zen)
-* [Marcel Namyslo](https://github.com/bounswe/bounswe2023group7/wiki/Marcel)
+**Former Team Members** 
+- [*Güney Yüksel*](https://github.com/bounswe/bounswe2023group7/wiki/G%C3%BCney-Y%C3%BCksel)
+- [*Marcel Namyslo*](https://github.com/bounswe/bounswe2023group7/wiki/Marcel)
+- [*Mehmet Tuluyhan Sözen*](https://github.com/bounswe/bounswe2023group7/wiki/Mehmet-Tuluyhan-S%C3%B6zen)
 
 ## 📝 [Researches](https://github.com/bounswe/bounswe2023group7/wiki/%F0%9F%93%9D-Researches)
 
@@ -65,9 +69,9 @@
 </details>
 
 
-## 📓 [Meeting Notes (Cmpe352)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-Notes-(Cmpe-352))
+## 📓 Meeting Notes
 <details>
-<summary>Meeting Notes</summary>
+<summary>Meeting Notes of 352</summary>
 
 + [Meeting #1 (05.03.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%231-(05.03.2023))
 + [Customer Meeting #1 (09.03.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Customer-Meeting-%231-(09.03.2023))
@@ -81,6 +85,24 @@
 + [Meeting #9 (04.05.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%239-(04.05.2023))
 + [Meeting #10 (08.05.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%2310-(08.05.2023))
 + [Meeting #1 (07.10.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%231-(07.10.2023))
+
+</details>
+<details>
+<summary>Meeting Notes of 451</summary>
+
++ [Meeting #1 (07.10.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%231-(07.10.2023))
+
+</details>
+<details>
+<summary>Frontend Team Meeting Notes</summary>
+
+</details>
+<details>
+<summary>Backend Team Meeting Notes</summary>
+
+</details>
+<details>
+<summary>Mobile Team Meeting Notes</summary>
 
 </details>
 
