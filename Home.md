@@ -90,3 +90,4 @@ Our gaming platform connects users, developers, and e-sports competitors for col
 * [👫 Personal Page Template](https://github.com/bounswe/bounswe2023group7/wiki/Personal-Page-Template)
 * [📎 Task Issue Template](https://github.com/bounswe/bounswe2023group7/issues/new/choose)
 * 📃 [Individual Contribution Report Template](https://github.com/bounswe/bounswe2023group7/wiki/Individual-Contribution-Report-Template)
+* [📚 Weekly Lab Report Template](https://github.com/bounswe/bounswe2023group7/wiki/Weekly-Lab-Report-Template)
