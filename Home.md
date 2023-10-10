@@ -9,7 +9,7 @@ Our gaming platform connects users, developers, and e-sports competitors for col
 - [*Furkan Ülke*](https://github.com/bounswe/bounswe2023group7/wiki/Furkan-%C3%9Clke)
 - [*Hakan Karakuş*](https://github.com/bounswe/bounswe2023group7/wiki/Hakan-Karaku%C5%9F)
 - [*Hatice Erk*](https://github.com/bounswe/bounswe2023group7/wiki/Hatice-Erk)
-- [*Kardelen Erkal*](https://github.com/bounswe/bounswe2023group7/wiki/Kardelen-Erdal)
+- [*Kardelen Erdal*](https://github.com/bounswe/bounswe2023group7/wiki/Kardelen-Erdal)
 - [*Melih Gezer*](https://github.com/bounswe/bounswe2023group7/wiki/Melih-Gezer)
 - [*Muhammet Tayyip Kamiloğlu*](https://github.com/bounswe/bounswe2023group7/wiki/Muhammet-Tayyip-Kamilo%C4%9Flu)
 - [*Ömer Şafak Bebek*](https://github.com/bounswe/bounswe2023group7/wiki/%C3%96mer-%C5%9Eafak-Bebek)
