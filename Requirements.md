@@ -55,7 +55,7 @@ Our platform will have different parts to provide users a good experience. Users
 
 * 1.1.1.1.1. Guests shall be able to register to the platform.
 * 1.1.1.1.2. Guests should be able to register with their other social media accounts which are, Facebook, Google.
-* 1.1.1.1.3. Users should be able to verify their accounts via e-mails.
+* 1.1.1.1.3. Users should verify their accounts via e-mails, which proves mail address belongs to user.
 * 1.1.1.1.4. Famous developers, professional e-sports players, famous streamers, famous video producers should be able to get verified accounts.
 * 1.1.1.1.5. Users shall agree to the privacy policy and terms & conditions.
 
@@ -396,35 +396,39 @@ Our platform will have different parts to provide users a good experience. Users
 <details><summary><h1> Appendix</h1></summary>
 <details><summary><h2> Glossary </h2></summary>
 
-* 1. **Guest:** Someone who has not registered or logged in to the platform.
-* 2. **User:** Someone who has registered and logged in to the platform.
-* 3. **Certificated Account:** An account which confirms user's real identity.
-* 4. **Developer:** A user type for a spesific users who aims to publish and advertise their games on the platform. 
-* 5. **E-sports Player:** Tag for a spesific users who have been a member of a professional e-sports team. 
-* 6. **Post:** A forum content of a user to start a discussion about something. 
-* 7. **Experience:** Contribution of and membership duration of a user on the platform.
-* 8. **Last Activity:** An information which shows a user is online or when logged out lastly if the user is offline. 
-* 9. **Event:** A planned meeting of users to do something together. 
-* 10. **Forum Comment:** A reply of user to a post or another comment to the post 
-* 11. **Review:** A criticism of a user about a game on a game page. 
-* 12. **Reputation points:** An indicator for a user, which demonstrates how the user gets feedback about their contribution from the other users on the platform. 
-* 13. **Thread:** A discussion contains both a post and comments on the post. 
-* 14. **Like:** A user facility for supporting and showing interest on content of another user to enable content to be seen by more users. 
-* 15. **Dislike:** A user facility for not supporting and showing disinterest on content of another user to disable content from being seen by more users.
-* 16. **Subforum:** A part of the forum, which consists of various threads on same topic. 
-* 17. **Cite:** To refer an another entry on the forum. 
-* 18. **Advertisement:** A notice or announcement in a public medium promoting a game. 
-* 19. **Promoting Games:** Advertisement of a game, which includes features of the game, launching date and more information developer wants to share, by its developer. 
-* 20. **Gamer:** A user type for spesific users who like playing games. 
-* 21. **Launching date:** When the game published officially for everyone. 
-* 22. **Demo Version:** The version of a game which has less and more limited content than the official game. 
-* 23. **Online Event:** A planned meeting of users to do something together online. 
-* 24. **Offline Event:** A planned meeting of users to do something together face to face. 
-* 25. **Organizer:** A creator of an event. 
-* 26. **Upvote:** A user facility for supporting and showing interest on content of another user to enable content to be seen by more users. 
-* 27. **Downvote:** A user facility for not supporting and showing disinterest on content of another user to disable content from being seen by more users.
-* 28. **Group Administrator:** Someone who has more authority than the other group members. The default group administrator of a group is who constitutes the group. 
-* 29. **Entry:** A text of a user to reach everyone who uses the platform. Each review, post, comment is an entry. 
+* 1. _**Guest:**_ Someone who has not registered or logged in to the platform.
+* 2. _**User:**_ Someone who has registered and logged in to the platform.
+* 3. _**Verified Account:**_ An account which confirms user's real identity.
+* 4. _**Developer:**_ A user type for a spesific users who aims to publish and advertise their games on the platform. 
+* 5. _**E-sports Player:**_ Tag for a spesific users who have been a member of a professional e-sports team. 
+* 6. _**Post:**_ A forum content of a user to start a discussion about something. 
+* 7. _**Experience:**_ Contribution of and membership duration of a user on the platform.
+* 8. _**Last Activity:**_ An information which shows a user is online or when logged out lastly if the user is offline. 
+* 9. _**Event:**_ A planned meeting of users to do something together. 
+* 10. _**Forum Comment:**_ A reply of user to a post or another comment to the post 
+* 11. _**Review:**_ A criticism of a user about a game on a game page. 
+* 12. _**Entity:**_ Some fundamental features in games such as characters, items, packages and environments.
+* 13. _**Character:**_ A virtual representation of a living creature within a video game, embodying various roles such as those you can control, interact with, or challenge in the game's world to advance the storyline and player involvement.
+* 14. _**Item:**_ Object with specific attributes or functions, within a video game, that players can interact with, collect, use, or manipulate as part of the gameplay experience.
+* 15. _**Environment:**_ Virtual and interactive space in which a video game or other gaming experience takes place.
+* 16. _**Package:**_ A bundle or collection of items related to a video game, which can include various components designed to enhance the gaming experience.
+* 17. _**Thread:**_ A discussion contains both a post and comments on the post. 
+* 18. _**Like:**_ A user facility for supporting and showing interest on content of another user to enable content to be seen by more users. 
+* 19. _**Dislike:**_ A user facility for not supporting and showing disinterest on content of another user to disable content from being seen by more users.
+* 20. _**Subforum:**_ A part of the forum, which consists of various threads on same topic. 
+* 21. _**Cite:**_ To refer an another entry on the forum. 
+* 22. _**Advertisement:**_ A notice or announcement in a public medium promoting a game. 
+* 23. _**Promoting Games:**_ Advertisement of a game, which includes features of the game, launching date and more information developer wants to share, by its developer. 
+* 24. _**Gamer:**_ A user type for spesific users who like playing games. 
+* 25. _**Launching date:**_ When the game published officially for everyone. 
+* 26. _**Demo Version:**_ The version of a game which has less and more limited content than the official game. 
+* 27. _**Online Event:**_ A planned meeting of users to do something together online. 
+* 28. _**Offline Event:**_ A planned meeting of users to do something together face to face. 
+* 29. _**Organizer:**_ A creator of an event. 
+* 30. _**Upvote:**_ A user facility for supporting and showing interest on content of another user to enable content to be seen by more users. 
+* 31. _**Downvote:**_ A user facility for not supporting and showing disinterest on content of another user to disable content from being seen by more users.
+* 32. _**Group Administrator:**_ Someone who has more authority than the other group members. The default group administrator of a group is who constitutes the group. 
+* 33. _**Entry:**_ A text of a user to reach everyone who uses the platform. Each review, post, comment is an entry. 
 
 </details>
 </details>
