@@ -1,4 +1,7 @@
-# Project Plan of Our Software Project
+# [Project Plan of Our Software Project (Cmpe 451)](https://github.com/orgs/bounswe/projects/19/views/3)
+
+Our project Plan can be seen under the `Projects` tab in our repository.## 
+# Project Plan of Our Software Project (Cmpe 352)
 
 
 
