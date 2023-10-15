@@ -1,3 +1,9 @@
+# Responsibility Assignment Matrix (RAM) of Cmpe 451
+
+It will be prepared according to assignments 🔨
+
+# Responsibility Assignment Matrix (RAM) of Cmpe 352
+
 <b><br> C-Contributor </br>
 <br> R-Reviewer </br>
 <br> M-Moderator </br>
