@@ -1,9 +1,5 @@
 # Responsibility Assignment Matrix (RAM) of Cmpe 451
 
-It will be prepared according to assignments 🔨
-
-# Responsibility Assignment Matrix (RAM) of Cmpe 352
-
 <b><br> C-Contributor </br>
 <br> R-Reviewer </br>
 <br> M-Moderator </br>
@@ -11,7 +7,62 @@ It will be prepared according to assignments 🔨
 <br> T-Note Taker </br>
 <br> N-No contribution </br> </b>
 
+It will be continued according to assignments 🔨
+| | Fatma Sena Alçı | Kardelen Erdal | Hatice Erk  | Furkan Ülke | Yunus Emre Altuğ | Muhammet Tayyip Kamiloğlu | Elif Kızılkaya | Ömer Şafak Bebek |Tacettin Burak Eren | Melih Gezer | Hakan Karakuş |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
+| Reorganization of the Wiki Home Page and Wiki Sidebar | N | N | N | N | N | R | N | C | N | N | N | 
+| Creation of personal wiki page | N | C | C | N | N | N | N | N | C | N | N | 
+| Reorganizing the README.md file | N | N | N | R | N | C | N | N | N | N | N | 
+| Putting template for lab reports into templates section | N | N | N| R | N | N | C | N | N | N | N | 
+| Deciding technologies to be used in the implementation for back-end | N | N | N| N | N | N | N | C | C | C | C | 
+| Deciding technologies to be used in the implementation for front-end | N | N | N| N | C | C | C | N | N | N | N | 
+| Deciding technologies to be used in the implementation for mobile | C | C | C| C | N | N | N | N | N | N | N | 
+| 1st meeting| N | T| M| N | A | A | A | N | N | N | A | 
+| Revising class diagram from previous semester | N | C | C| N | N | N | C | R | N | N | N | 
+| Revising requirements from previous semester| N | N | N| N | C | C | R | N | N | N | C | 
+| Finding team name/website name| C | C | C| C | C | C | C | C | C| C | C | 
+| Updating communication plan| N | N | C| N | N | N | R | N | N | N | N | 
+| Frontend organization for communication and management| N | N | R| N | N | C | N | N | N | N | N | 
+| Backend organization for communication and management| N | N | N| N | R | N | N | N | N | N | C | 
+| Mobile organization for communication and management| N | C | N| R | N | N | N | N | N | N | N | 
+| Revising event and group requirements| C | C | C| C | C | C | C | C | C | C | C | 
+| Project planning for the whole semester| A | C | A| A | C | N | C | A | A | A | C | 
+| Wiki Project Plan & RAM Pages update| N | N | N| N | N | R | C | N | N | N | N | 
+| Learning process for chosen technologies| C | C | C| C | C | C | C | C | C| C | C | 
+| Deciding on PR, branch and deployment convention| N | N | N| N | N | N | N | N | N | C | R | 
+| Dockerization of backend environment| N | N | N| N | N | N | N | C | C | C | C | 
+| Dockerization of frontend environment| N | N | N| N | C | C | C | N | N | N | N | 
+| Dockerization for mobile environment| C | C | C | C | N | N | N | N | N | N | N | 
+| Creating and filling RAM| C | N | R| N | N | N | N | N | N | N | N | 
+| Adding game sequence diagram| C | N | N| N | N | N | R | N | N | N | N | 
+| Updating Mockups by Adding Game Page and Entity Page| N | N | C| N | R | C | N | N | N | N | N | 
+| Creating deployment environment in AWS for backend| N | N | N| N | N | N | N | C | C | C | C |
+| Creating deployment environment in AWS for frontend| N | N | N| N | C | C | C | N | N | N | N | 
+| Revising requirements from previous semester| N | N | N| N | N | N | N | N | N | N | N | 
+| Folder structure design for frontend | N | N | N| N | C | C | C | N | N | N | N | 
+| Folder structure design for backend| N | N | N| N | N | N | N | C | C | C | C | 
+| Folder structure design for mobile| C | C | C | C | N | N | N | N | N | N | N | 
+| Creating GitHub actions pipeline-backend| N | N | N| N | N | N | N | C | C | C | C | 
+| Creating GitHub actions pipeline-frontend| N | N | N| N | C | C | C | N | N | N | N | 
+| Mobile page structure design| C | C | C | C | N | N | N | N | N | N | N |
+| Frontend page structure design| N | N | N| N | C | C | C | N | N | N | N | 
+| Designing home page for mobile| C | C | C | C | N | N | N | N | N | N | N | 
+| Designing home page for frontend| N | N | N| N | C | C | C | N | N | N | N | 
+| User scenario for Game and Entity| N | N | N| N | C | N | N | C | R | N | N | 
+| Adding annotation to sequence diagram| N | C | N| N | R | N | N | N | N | N | N | 
+| Creating database in Docker container| N | N | N| N | N | N | N | C | C | C | C | 
+| Implementing login and signup endpoints| N | N | N| N | N | N | N | C | C | C | C | 
+| Creating user table in database| N | N | N| N | N | N | N | C | C | C | C | 
 
+
+
+
+
+
+
+
+
+# Responsibility Assignment Matrix (RAM) of Cmpe 352
 
 
 | | Fatma Sena Alçı | Yunus Emre Altuğ | Ömer Şafak Bebek | Melih Gezer | Muhammet Tayyip Kamiloğlu | Hakan Karakuş | Elif Kızılkaya | Marcel Namyslo | Mehmet Tuluyhan Sözen | Furkan Ülke | Güney Yüksel |
