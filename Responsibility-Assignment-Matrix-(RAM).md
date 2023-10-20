@@ -53,6 +53,11 @@ It will be continued according to assignments 🔨
 | Creating database in Docker container| N | N | N| N | N | N | N | C | C | C | C | 
 | Implementing login and signup endpoints| N | N | N| N | N | N | N | C | C | C | C | 
 | Creating user table in database| N | N | N| N | N | N | N | C | C | C | C | 
+| UPCOMING | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
+| Implementing forget password/change password| N | N | N| N | N | N | N | C | C | C | C | 
+| Milestone 1-Report Preparation| C | C | C| C | C | C | C | C | C| C | C |
+| Milestone 1-Feedback Meeting| C | C | C| C | C | C | C | C | C| C | C |
+| Planning Milestone 2| C | C | C| C | C | C | C | C | C| C | C |
 
 
 
