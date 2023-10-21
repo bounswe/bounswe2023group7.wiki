@@ -7,7 +7,7 @@
 <br> T-Note Taker </br>
 <br> N-No contribution </br> </b>
 
-It will be continued according to assignments 🔨
+It will be continued according to weekly assignments 🔨
 | | Fatma Sena Alçı | Kardelen Erdal | Hatice Erk  | Furkan Ülke | Yunus Emre Altuğ | Muhammet Tayyip Kamiloğlu | Elif Kızılkaya | Ömer Şafak Bebek |Tacettin Burak Eren | Melih Gezer | Hakan Karakuş |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
 | Reorganization of the Wiki Home Page and Wiki Sidebar | N | N | N | N | N | R | N | C | N | N | N | 
@@ -58,6 +58,36 @@ It will be continued according to assignments 🔨
 | Milestone 1-Report Preparation| C | C | C| C | C | C | C | C | C| C | C |
 | Milestone 1-Feedback Meeting| C | C | C| C | C | C | C | C | C| C | C |
 | Planning Milestone 2| C | C | C| C | C | C | C | C | C| C | C |
+| Implementing forum endpoints| N | N | N| N | N | N | N | C | C | C | C | 
+| Implementing forum page-frontend | N | N | N| N | C | C | C | N | N | N | N | 
+| Implementing forum page-mobile| C | C | C | C | N | N | N | N | N | N | N |
+| Implementing game endpoints| N | N | N| N | N | N | N | C | C | C | C | 
+| Implementing game page-frontend | N | N | N| N | C | C | C | N | N | N | N | 
+| Implementing game page-mobile| C | C | C | C | N | N | N | N | N | N | N |
+| Implementing search endpoints| N | N | N| N | N | N | N | C | C | C | C | 
+| Designing and implementing search page-frontend | N | N | N| N | C | C | C | N | N | N | N | 
+| Designing and implementing search page-mobile| C | C | C | C | N | N | N | N | N | N | N |
+| Implementing annotation endpoints| N | N | N| N | N | N | N | C | C | C | C | 
+| Milestone 2-Report Preparation| C | C | C| C | C | C | C | C | C| C | C |
+| Milestone 2-Feedback Meeting| C | C | C| C | C | C | C | C | C| C | C |
+| Planning Final Milestone | C | C | C| C | C | C | C | C | C| C | C |
+| Implementing group endpoints| N | N | N| N | N | N | N | C | C | C | C | 
+| Implementing group page-frontend | N | N | N| N | C | C | C | N | N | N | N | 
+| Implementing group page-mobile| C | C | C | C | N | N | N | N | N | N | N |
+| Implementing entity endpoints| N | N | N| N | N | N | N | C | C | C | C | 
+| Implementing entity page-frontend | N | N | N| N | C | C | C | N | N | N | N | 
+| Implementing entity page-mobile| C | C | C | C | N | N | N | N | N | N | N |
+| Implementing recommendation endpoints| N | N | N| N | N | N | N | C | C | C | C | 
+| Implementing recommendations-frontend | N | N | N| N | C | C | C | N | N | N | N | 
+| Implementing recommendations-mobile| C | C | C | C | N | N | N | N | N | N | N |
+| Implementing notifications endpoints| N | N | N| N | N | N | N | C | C | C | C | 
+| Implementing notifications-frontend | N | N | N| N | C | C | C | N | N | N | N | 
+| Implementing notifications-mobile| C | C | C | C | N | N | N | N | N | N | N |
+| Final Milestone-Report Preparation| C | C | C| C | C | C | C | C | C| C | C |
+
+
+
+
 
 
 
