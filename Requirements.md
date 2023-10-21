@@ -177,9 +177,10 @@ Our platform will have different parts to provide users a good experience. Users
 
 <details><summary>1.1.3.19. Entity Page</summary><blockquote>
 
-* 1.1.3.19.1. Users shall be able to create and view a page for game entities.
-* 1.1.3.19.2. Game entities are characters, packages, items, and environments.
-* 1.1.3.19.3. Users shall be able to reach the entity pages from game pages.
+* 1.1.3.19.1. Users shall be able to create a page for game entities.
+* 1.1.3.19.2  Users and guests shall be able to view game entities.
+* 1.1.3.19.3. Game entities are characters, packages, items, and environments.
+* 1.1.3.19.4. Users shall be able to reach the entity pages from game pages.
 
 </blockquote></details>
 </blockquote></details>
