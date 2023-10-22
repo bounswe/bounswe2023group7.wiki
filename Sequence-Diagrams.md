@@ -138,4 +138,26 @@
 
 </details>
 
+<details><summary>Annotation</summary>
+<br/>
+
+* Create Annotation - Kardelen Erdal
+
+![seq diagram](https://github.com/bounswe/bounswe2023group7/assets/47900788/245caa41-7ae1-4355-a95f-e5d22028cefb)
+
+<br/>
+
+* Edit Annotation - Kardelen Erdal
+
+![seq diagram (1)](https://github.com/bounswe/bounswe2023group7/assets/47900788/25e9d85e-44bc-4757-9c55-1efc13ffdb89)
+
+<br/>
+
+* Delete Annotation - Kardelen Erdal
+
+![seq diagram (2)](https://github.com/bounswe/bounswe2023group7/assets/47900788/c47bcbdd-2e1c-4184-b951-b0ed771d5a35)
+
+
+</details>
+
 
