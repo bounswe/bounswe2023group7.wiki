@@ -160,4 +160,18 @@
 
 </details>
 
+<details><summary>Recommendation</summary>
+<br/>
+
+* Get Recommended Content - Furkan Ülke
+
+![Sequence diagram](https://github.com/bounswe/bounswe2023group7/assets/61520034/e7f5c987-5c03-473e-8d1f-13967658bc7c)
+
+
+<br/>
+
+
+</details>
+
+
 
