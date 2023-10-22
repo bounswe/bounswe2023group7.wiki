@@ -87,7 +87,7 @@ You can access our workspace in Figma using this [link](https://www.figma.com/fi
 <img width="750" alt="game profile web" src="https://user-images.githubusercontent.com/69367633/230899505-6eb3cf4c-f520-4e27-a402-36695650c0cd.png">
 
 
-* Create Review <br> 
+* Create Review <be> 
 <img width="450" alt="create review" src="https://user-images.githubusercontent.com/69367633/230899448-0317fbaf-5162-40b2-897f-e48640220bd6.png">
 
 
@@ -95,9 +95,23 @@ You can access our workspace in Figma using this [link](https://www.figma.com/fi
 
 <details><summary>Mobile</summary>
 
-* Game Profile Page <br> 
-<img width="240" alt="game page mobil" src="https://user-images.githubusercontent.com/69367633/230899025-0b9722c7-4b09-41bf-9dfb-b500abbd8cc7.png">
+* Game Profile Page <be> 
 
+<img width="300" alt="game page mobil" src="https://github.com/bounswe/bounswe2023group7/assets/74210334/9e6d656c-4568-41c3-8fec-7ea99989439d">
+
+* Game Explore Menu <be>
+
+<img width="300" alt="game explore menu" src="https://github.com/bounswe/bounswe2023group7/assets/74210334/b1a12cab-8fc7-4a60-be93-9e19defd39f8">
+
+</details>
+
+## Entity Page
+
+<details><summary>Mobile</summary>
+
+* Entity Page <be>
+
+<img width="300" alt="entity mobile" src="https://github.com/bounswe/bounswe2023group7/assets/74210334/555dde06-b4fe-4059-bb34-8a1eb5b41249">
 
 </details>
 
