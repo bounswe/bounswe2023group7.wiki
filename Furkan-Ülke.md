@@ -36,7 +36,7 @@ I am interested in every subdomain of history. Also, getting lost in the Tolkien
 
 <br/>
 
-## Contributions
+## Contributions in CMPE 352
 </details>
 
 <details><summary>Week 1</summary>
@@ -160,12 +160,44 @@ I am interested in every subdomain of history. Also, getting lost in the Tolkien
 
 </details>
 
-<details><summary>Week 10</summary>
+
+## Contributions in CMPE 451
+
+<details><summary>Week 1</summary>
 
 <!---Note the *double enter* or else Markdown won't work--->
 | Task                 | Subject        | Result   |  Issues  |  Duration  |
 | ------------------   | -------------- | -------  |  ------  |  --------  |
-|  |  |  |  |  |
+| Founding team name/website name | Discussion | [Result](https://github.com/bounswe/bounswe2023group7/issues/243) | [#243](https://github.com/bounswe/bounswe2023group7/issues/243) | 30 minutes |
+| Revised/checked previous semester deliverables according to feedback | Milestone | - | - | 1 hour |
+| Divided teams for mobile, front-end, and back-end. | Management | - | - | 1 hour |
+| Decided technologies to be used in the implementation for mobile | Discussion | [Result](https://github.com/bounswe/bounswe2023group7/issues/240) | [#240](https://github.com/bounswe/bounswe2023group7/issues/240) | 1 hour |
+
+</details>
+
+<details><summary>Week 2</summary>
+
+<!---Note the *double enter* or else Markdown won't work--->
+| Task                 | Subject        | Result   |  Issues  |  Duration  |
+| ------------------   | -------------- | -------  |  ------  |  --------  |
+| Project planning for the whole semester | Project Planning | [Project Plan](https://github.com/orgs/bounswe/projects/19) | [#250](https://github.com/bounswe/bounswe2023group7/issues/250) | 4.5 hours |
+| Revising event and group requirements | Requirements | - | [#248](https://github.com/bounswe/bounswe2023group7/issues/248) | 2 hours |
+| Starting to learning choosen technologies | Research | [Result](https://github.com/bounswe/bounswe2023group7/issues/281) | [#281](https://github.com/bounswe/bounswe2023group7/issues/281) | 6 hours |
+
+
+</details>
+
+<details><summary>Week 3</summary>
+
+<!---Note the *double enter* or else Markdown won't work--->
+| Task                 | Subject        | Result   |  Issues  |  Duration  |
+| ------------------   | -------------- | -------  |  ------  |  --------  |
+| Dockerization for mobile environment | Development | [Result](https://github.com/bounswe/bounswe2023group7/issues/269) | [#269](https://github.com/bounswe/bounswe2023group7/issues/269) | 30 minutes |
+| Adding Recommendation to Sequence Diagram | Design | [Sequence Diagram](https://github.com/bounswe/bounswe2023group7/wiki/Sequence-Diagrams) | [#261](https://github.com/bounswe/bounswe2023group7/issues/261) | 1 hour |
+| Mobile Page Structure Design | Design | will be published | [#271](https://github.com/bounswe/bounswe2023group7/issues/271) | 2 hours |
+| Folder Structure Design for mobile | Development | will be published | [#287](https://github.com/bounswe/bounswe2023group7/issues/287) | 30 minutes |
+| Designing home page for mobile | Development | [Developed Branch](https://github.com/bounswe/bounswe2023group7/tree/feature/MB-274-initilaize-home-page/ludos/mobile) | [#274](https://github.com/bounswe/bounswe2023group7/issues/274) | 3 hours |
+| Creating Empty Placeholders Pages for Mobile | Development | will be published | [#292](https://github.com/bounswe/bounswe2023group7/issues/292) | 1.5 hours |
 
 
 </details>
