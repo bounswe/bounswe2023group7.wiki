@@ -45,6 +45,8 @@
 * 1.1.3.3. Users shall be able to write reviews for the game.
 * 1.1.3.6. Users shall be able to share their rating on their reviews.
 * 1.1.3.19.2 Users and guests shall be able to view game entities.
+* 1.1.3.19.3. Game entities are characters, packages, items, and environments.
+* 1.1.3.19.4. Users shall be able to reach the entity pages from game pages.
 
 ## Mockups
 
@@ -53,7 +55,7 @@
 
 The user opens the Game Page.
 
-<img width="600" alt="GameProfileWeb" src="https://user-images.githubusercontent.com/93437869/230897432-9abfbd0b-c6ad-4004-82fe-4cd4f22bf8e6.png">
+<img width="600" alt="GameProfileWeb" src="https://user-images.githubusercontent.com/70536420/277355958-0dbba336-197e-48ed-843e-b76fc6cd3cdc.png">
 
 <br/>
 
@@ -76,7 +78,7 @@ The user adds a review after clicking on the "Create Review" button.
 
 The user opens The Game Page and adds his review after clicking on the "Create Review" button.
 
-<img width="300" alt="Design (2)" src="https://user-images.githubusercontent.com/93437869/230897640-d9bc5bb7-6d33-43e1-b410-2a84d452c1d6.png">
+<img width="300" alt="Design (2)" src="https://user-images.githubusercontent.com/74210334/277180859-9e6d656c-4568-41c3-8fec-7ea99989439d.png">
 
 <br/>
 
