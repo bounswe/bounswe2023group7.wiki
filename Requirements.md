@@ -54,10 +54,9 @@ Our platform will have different parts to provide users a good experience. Users
 <details><summary>1.1.1.1. Register</summary>
 
 * 1.1.1.1.1. Guests shall be able to register to the platform.
-* 1.1.1.1.2. Guests should be able to register with their other social media accounts which are, Facebook, Google.
-* 1.1.1.1.3. Users should verify their accounts via e-mails, which proves mail address belongs to user.
-* 1.1.1.1.4. Famous developers, professional e-sports players, famous streamers, famous video producers should be able to get verified accounts.
-* 1.1.1.1.5. Users shall agree to the privacy policy and terms & conditions.
+* 1.1.1.1.2. Users should verify their accounts via e-mails, which proves mail address belongs to user.
+* 1.1.1.1.3. Famous developers, professional e-sports players, famous streamers, famous video producers should be able to get verified accounts.
+* 1.1.1.1.4. Users shall agree to the privacy policy and terms & conditions.
 
 </details>
 
