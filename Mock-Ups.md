@@ -84,7 +84,7 @@ You can access our workspace in Figma using this [link](https://www.figma.com/fi
 <details><summary>Web</summary>
 
 * Game Profile Page <br> 
-<img width="750" alt="game profile web" src="https://user-images.githubusercontent.com/69367633/230899505-6eb3cf4c-f520-4e27-a402-36695650c0cd.png">
+<img width="604" alt="Ekran Resmi 2023-10-23 16 37 13" src="https://github.com/bounswe/bounswe2023group7/assets/70536420/0dbba336-197e-48ed-843e-b76fc6cd3cdc">
 
 
 * Create Review <be> 
