@@ -27,7 +27,7 @@ You can access our workspace in Figma using this [link](https://www.figma.com/fi
 <details><summary>Web</summary>
 
 * Home (Forum) Page <br> 
-<img width="750" alt="forum web" src="https://user-images.githubusercontent.com/69367633/230897135-b7b26926-a9ae-45c8-8728-3701e37191f7.png">
+<img width="750" alt="forum web" src="https://github.com/bounswe/bounswe2023group7/assets/69367633/b7f24a3a-64c2-4cc2-98bb-880cda41abd5">
 
 * Create Post
 <img width="450" alt="create post" src="https://user-images.githubusercontent.com/69367633/230897171-c1fb1324-4cf8-4db7-8479-9129a4bfedc9.png">
@@ -84,7 +84,7 @@ You can access our workspace in Figma using this [link](https://www.figma.com/fi
 <details><summary>Web</summary>
 
 * Game Profile Page <br> 
-<img width="604" alt="Ekran Resmi 2023-10-23 16 37 13" src="https://github.com/bounswe/bounswe2023group7/assets/70536420/0dbba336-197e-48ed-843e-b76fc6cd3cdc">
+<img width="604" alt="Ekran Resmi 2023-10-23 16 37 13" src="https://github.com/bounswe/bounswe2023group7/assets/69367633/90324a70-4066-48da-9a69-7bbeb0bb306e">
 
 
 * Create Review <be> 
