@@ -157,6 +157,7 @@ You can access our workspace in Figma using this [link](https://www.figma.com/fi
 
 ## Conventions
 <details><summary>Android Convention</summary>
-<img width="240" alt="Design (15)" src="https://user-images.githubusercontent.com/69367633/230903302-f1bbd1f3-9683-48a3-8eda-cf4a7c381bc2.png">
+<img width="240" alt="Design (15)" src="https://github.com/bounswe/bounswe2023group7/assets/69367633/8d66683e-5a5d-4937-8ad3-ea87f7aa2e8d">
 </details>
+
 
