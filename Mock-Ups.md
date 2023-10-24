@@ -129,10 +129,10 @@ You can access our workspace in Figma using this [link](https://www.figma.com/fi
 <details><summary>Web</summary>
 
 * Find Group & Create Group <br> 
-<img width="750" alt="find group web" src="https://user-images.githubusercontent.com/69367633/230901289-06eba7d3-f030-4d90-94b8-5a6fe0f56a6a.png">
+<img width="750" alt="find group web" src="https://github.com/bounswe/bounswe2023group7/assets/69367633/07bef03c-60c2-4a5a-97ef-8a3950c9cb1a">
 
 * In group <br> 
-<img width="750" alt="in group web" src="https://user-images.githubusercontent.com/69367633/230901313-5a40e015-fffb-4f83-8989-389cb34281ec.png">
+<img width="750" alt="in group web" src="https://github.com/bounswe/bounswe2023group7/assets/69367633/8cd07cbf-12b0-4494-9514-330800b9e212">
 
 
 
