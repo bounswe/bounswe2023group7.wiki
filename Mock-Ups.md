@@ -5,14 +5,15 @@ You can access our workspace in Figma using this [link](https://www.figma.com/fi
 <details><summary>Web</summary>
 
 * Login Page <br> 
-<img width="750" alt="login web" src="https://user-images.githubusercontent.com/69367633/230896745-3d5242fd-2335-4323-9591-d03f595b4155.png">
+<img width="750" alt="login web" src="https://github.com/bounswe/bounswe2023group7/assets/69367633/1059b819-4a4b-449f-8592-c97b64ed0a0a">
 
 * Sign up Page <br>
-<img width="750" alt="sign up web" src="https://user-images.githubusercontent.com/69367633/230895206-9fa06a6a-9950-420d-afb3-c01cfe76c72b.png">
+<img width="750" alt="sign up web" src="https://github.com/bounswe/bounswe2023group7/assets/69367633/e085ffaf-99b6-4340-9844-b1733bd4e0b2">
 
 </details>
 
 <details><summary>Mobile</summary>
+
 
 * Login Page <br> 
 <img width="240" alt="login mobil" src="https://user-images.githubusercontent.com/69367633/230896889-97259fe0-64cd-4836-bb21-0c2e1e172c3b.png">
