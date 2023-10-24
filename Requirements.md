@@ -41,7 +41,7 @@ The reqiurements constructed as the format "a.b.c.d", a, b, c and d being intege
 
 <details><summary><b>Product scope </b></summary>
 <br>
-Our platform will have different parts to provide users a good experience. Users will be able to create their own profile page. They will be able to follow, unfollow other users. They'll be able to attend various events and create/participate in certain groups. The platform will also have admins to keep the platform in check. Further detail is explained in the Requirements part below.
+Our platform will have different parts to provide users with a good experience. Users will be able to create their own profile page. They will be able to follow, and unfollow other users. They'll be able to create/participate in certain groups. The platform will also have admins to keep the platform in check. Further detail is explained in the Requirements part below.
 
 </details>
 
@@ -116,38 +116,29 @@ Our platform will have different parts to provide users a good experience. Users
 
 </details>
 
-<details><summary>1.1.2.8. Events</summary>
+<details><summary>1.1.2.8. Forum </summary>
 
-* 1.1.2.8.1. Users should be able to display the events they attended.
-* 1.1.2.8.2. Users should be able to display the events they organized.
-
-
-
-</details>
-
-<details><summary>1.1.2.9. Forum </summary>
-
-* 1.1.2.9.1. Users should be able to display previews for posts which they created on their profiles.
-* 1.1.2.9.2. Users shall be able to display their comments on other users’ posts.
+* 1.1.2.8.1. Users should be able to display previews for posts which they created on their profiles.
+* 1.1.2.8.2. Users shall be able to display their comments on other users’ posts.
 
 </details>
 
 
-<details><summary>1.1.2.10. Games</summary>
+<details><summary>1.1.2.9. Games</summary>
 
-* 1.1.2.10.1. Users shall be able to display their reviews of the games.
-* 1.1.2.10.2. Developers shall be able to display their upcoming titles on their profile page.
+* 1.1.2.9.1. Users shall be able to display their reviews of the games.
+* 1.1.2.9.2. Developers shall be able to display their upcoming titles on their profile page.
 
 
 </details>
 
-<details><summary>1.1.2.11. Actions </summary>
+<details><summary>1.1.2.10. Actions </summary>
 
-* 1.1.2.11.1. Users shall be able to view the other user’s profiles.
-* 1.1.2.11.2. Users should be able to follow the other users.
-* 1.1.2.11.3. Users should be able to unfollow the other users.
-* 1.1.2.11.4. Users should be able to block some users.
-* 1.1.2.11.5. Users should be able to unblock some users which they blocked.
+* 1.1.2.10.1. Users shall be able to view the other user’s profiles.
+* 1.1.2.10.2. Users should be able to follow the other users.
+* 1.1.2.10.3. Users should be able to unfollow the other users.
+* 1.1.2.10.4. Users should be able to block some users.
+* 1.1.2.10.5. Users should be able to unblock some users which they blocked.
 
 
 </blockquote></details>
@@ -155,7 +146,7 @@ Our platform will have different parts to provide users a good experience. Users
 <details><summary>1.1.3. Game</summary><blockquote>
 
 * 1.1.3.1. Users shall be able to create a page for a game.
-* 1.1.3.1. Users and guests shall be able to view game profiles, reviews, average rating, and events of the game.
+* 1.1.3.1. Users and guests shall be able to view game profiles, reviews, and average ratings of the game.
 * 1.1.3.2. Users shall be able to rate a game out of 5.
 * 1.1.3.3. Users shall be able to write reviews for the game.
 * 1.1.3.4. Users shall be able to edit their reviews.
@@ -263,13 +254,13 @@ Our platform will have different parts to provide users a good experience. Users
 
 <details><summary>1.2.2. Search </summary><blockquote>
 
-* 1.2.2.1. System shall allow users to search for forum thread, subforum, forum comment, upcoming titles, gaming communities-groups, users, games and events.
-* 1.2.2.2. System shall allow the user to filter the search for the users, games, events and tags.
+* 1.2.2.1. System shall allow users to search for forum thread, subforum, forum comment, upcoming titles, gaming communities-groups, users, and games.
+* 1.2.2.2. System shall allow the user to filter the search for the users, games, and tags.
 * 1.2.2.3. System shall allow users to use sorting features ascending or descending.
 * 1.2.2.4. System shall allow users to sort the threads, alphabetically, by first post date, by last post date,by number of comments in threads.
 * 1.2.2.5. System shall allow users to sort the comments by date, number of replies and difference of upvotes and downvotes for the comment.
 * 1.2.2.6. System shall allow users to sort upcoming titles by post date or launch date.
-* 1.2.2.7. System shall allow users to sort events by date or number of participants.
+
 
  </blockquote></details>
 
@@ -294,7 +285,7 @@ Our platform will have different parts to provide users a good experience. Users
  
 <details><summary>1.2.5.Recommendations </summary><blockquote>
 
-* 1.2.5.1. System shall recommend the posts or events according to the user's preferences.
+* 1.2.5.1. System shall recommend the posts according to the user's preferences.
 * 1.2.5.2. System shall recommend other users according to the user's preferences.
 * 1.2.5.3. System shall recommend games for users.
 
@@ -377,32 +368,28 @@ Our platform will have different parts to provide users a good experience. Users
 * 5. _**E-sports Player:**_ Tag for a spesific users who have been a member of a professional e-sports team. 
 * 6. _**Post:**_ A forum content of a user to start a discussion about something. 
 * 7. _**Experience:**_ Contribution of and membership duration of a user on the platform.
-* 8. _**Last Activity:**_ An information which shows a user is online or when logged out lastly if the user is offline. 
-* 9. _**Event:**_ A planned meeting of users to do something together. 
-* 10. _**Forum Comment:**_ A reply of user to a post or another comment to the post 
-* 11. _**Review:**_ A criticism of a user about a game on a game page. 
-* 12. _**Entity:**_ Some fundamental features in games such as characters, items, packages and environments.
-* 13. _**Character:**_ A virtual representation of a living creature within a video game, embodying various roles such as those you can control, interact with, or challenge in the game's world to advance the storyline and player involvement.
-* 14. _**Item:**_ Object with specific attributes or functions, within a video game, that players can interact with, collect, use, or manipulate as part of the gameplay experience.
-* 15. _**Environment:**_ Virtual and interactive space in which a video game or other gaming experience takes place.
-* 16. _**Package:**_ A bundle or collection of items related to a video game, which can include various components designed to enhance the gaming experience.
-* 17. _**Thread:**_ A discussion contains both a post and comments on the post. 
-* 18. _**Like:**_ A user facility for supporting and showing interest on content of another user to enable content to be seen by more users. 
-* 19. _**Dislike:**_ A user facility for not supporting and showing disinterest on content of another user to disable content from being seen by more users.
-* 20. _**Subforum:**_ A part of the forum, which consists of various threads on same topic. 
-* 21. _**Cite:**_ To refer an another entry on the forum. 
-* 22. _**Advertisement:**_ A notice or announcement in a public medium promoting a game. 
-* 23. _**Promoting Games:**_ Advertisement of a game, which includes features of the game, launching date and more information developer wants to share, by its developer. 
-* 24. _**Gamer:**_ A user type for spesific users who like playing games. 
-* 25. _**Launching date:**_ When the game published officially for everyone. 
-* 26. _**Demo Version:**_ The version of a game which has less and more limited content than the official game. 
-* 27. _**Online Event:**_ A planned meeting of users to do something together online. 
-* 28. _**Offline Event:**_ A planned meeting of users to do something together face to face. 
-* 29. _**Organizer:**_ A creator of an event. 
-* 30. _**Upvote:**_ A user facility for supporting and showing interest on content of another user to enable content to be seen by more users. 
-* 31. _**Downvote:**_ A user facility for not supporting and showing disinterest on content of another user to disable content from being seen by more users.
-* 32. _**Group Administrator:**_ Someone who has more authority than the other group members. The default group administrator of a group is who constitutes the group. 
-* 33. _**Entry:**_ A text of a user to reach everyone who uses the platform. Each review, post, comment is an entry. 
+* 8. _**Last Activity:**_ An information which shows a user is online or when logged out lastly if the user is offline.  
+* 9. _**Forum Comment:**_ A reply of user to a post or another comment to the post 
+* 10. _**Review:**_ A criticism of a user about a game on a game page. 
+* 11. _**Entity:**_ Some fundamental features in games such as characters, items, packages and environments.
+* 12. _**Character:**_ A virtual representation of a living creature within a video game, embodying various roles such as those you can control, interact with, or challenge in the game's world to advance the storyline and player involvement.
+* 13. _**Item:**_ Object with specific attributes or functions, within a video game, that players can interact with, collect, use, or manipulate as part of the gameplay experience.
+* 14. _**Environment:**_ Virtual and interactive space in which a video game or other gaming experience takes place.
+* 15. _**Package:**_ A bundle or collection of items related to a video game, which can include various components designed to enhance the gaming experience.
+* 16. _**Thread:**_ A discussion contains both a post and comments on the post. 
+* 17. _**Like:**_ A user facility for supporting and showing interest on content of another user to enable content to be seen by more users. 
+* 18. _**Dislike:**_ A user facility for not supporting and showing disinterest on content of another user to disable content from being seen by more users.
+* 19. _**Subforum:**_ A part of the forum, which consists of various threads on same topic. 
+* 20. _**Cite:**_ To refer an another entry on the forum. 
+* 21. _**Advertisement:**_ A notice or announcement in a public medium promoting a game. 
+* 22. _**Promoting Games:**_ Advertisement of a game, which includes features of the game, launching date and more information developer wants to share, by its developer. 
+* 23. _**Gamer:**_ A user type for spesific users who like playing games. 
+* 24. _**Launching date:**_ When the game published officially for everyone. 
+* 25. _**Demo Version:**_ The version of a game which has less and more limited content than the official game. 
+* 26. _**Upvote:**_ A user facility for supporting and showing interest on content of another user to enable content to be seen by more users. 
+* 27. _**Downvote:**_ A user facility for not supporting and showing disinterest on content of another user to disable content from being seen by more users.
+* 28. _**Group Administrator:**_ Someone who has more authority than the other group members. The default group administrator of a group is who constitutes the group. 
+* 29. _**Entry:**_ A text of a user to reach everyone who uses the platform. Each review, post, comment is an entry. 
 
 </details>
 </details>
