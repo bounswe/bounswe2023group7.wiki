@@ -46,7 +46,7 @@ You can access our workspace in Figma using this [link](https://www.figma.com/fi
 <details><summary>Web</summary>
 
 * User Profile Page <br> 
-<img width="750" alt="user profile web" src="https://user-images.githubusercontent.com/69367633/230898362-096200fb-c7d8-4dda-a9f2-36ce9c82f3f0.png">
+<img width="750" alt="user profile web" src="https://github.com/bounswe/bounswe2023group7/assets/69367633/b067d2cd-145a-45ae-906f-98d5d8aee444">
 
 
 </details>
@@ -64,8 +64,7 @@ You can access our workspace in Figma using this [link](https://www.figma.com/fi
 <details><summary>Web</summary>
 
 * Games Page <br> 
-<img width="750" alt="games web" src="https://user-images.githubusercontent.com/69367633/230898541-ce3ef667-5dc8-44a0-ace3-0dbbfb38d0b4.png">
-
+<img width="750" alt="games web" src="https://github.com/bounswe/bounswe2023group7/assets/69367633/d093968d-e2c3-4946-a508-c7d3fc600583">
 
 
 </details>
@@ -111,7 +110,7 @@ You can access our workspace in Figma using this [link](https://www.figma.com/fi
 
 * Entity Page <be>
 
-<img width="649" alt="Ekran Resmi 2023-10-24 10 51 18" src="https://github.com/bounswe/bounswe2023group7/assets/70536420/7804a84e-4e5e-4a0f-8ab1-84d549785c61">
+<img width="649" alt="Ekran Resmi 2023-10-24 10 51 18" src="https://github.com/bounswe/bounswe2023group7/assets/69367633/189a88b6-fa28-4c34-8f5a-5495070a2168">
 
 </details>
 
