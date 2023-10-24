@@ -56,7 +56,6 @@ Our platform will have different parts to provide users with a good experience. 
 * 1.1.1.1.1. Guests shall be able to register to the platform.
 * 1.1.1.1.2. Users should verify their accounts via e-mails, which proves mail address belongs to user.
 * 1.1.1.1.3. Famous developers, professional e-sports players, famous streamers, famous video producers should be able to get verified accounts.
-* 1.1.1.1.4. Users shall agree to the privacy policy and terms & conditions.
 
 </details>
 
@@ -64,8 +63,6 @@ Our platform will have different parts to provide users with a good experience. 
 
 * 1.1.1.2.1. Users shall be able to login the platform with username and password.
 * 1.1.1.2.2. Users shall be able to logout.
-* 1.1.1.2.3. Users should be able to keep accounts signed in for a week.
-* 1.1.1.2.4. Users shall be able to sign in without validation when they requested to be remembered with the “Remember Me” option.
 
 <details><summary> 1.1.1.2.5. Password</summary>
 
