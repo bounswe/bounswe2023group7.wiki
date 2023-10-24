@@ -14,12 +14,11 @@ You can access our workspace in Figma using this [link](https://www.figma.com/fi
 
 <details><summary>Mobile</summary>
 
-
 * Login Page <br> 
-<img width="240" alt="login mobil" src="https://user-images.githubusercontent.com/69367633/230896889-97259fe0-64cd-4836-bb21-0c2e1e172c3b.png">
+<img width="240" alt="login mobil" src="https://github.com/bounswe/bounswe2023group7/assets/74210334/16918714-ae44-407e-b932-947f5e441964">
 
 * Sign up Page
-<img width="240" alt="sign up mobil" src="https://user-images.githubusercontent.com/69367633/230897009-bb763c81-76fe-4674-8515-1f8d10fcb06a.png">
+<img width="240" alt="sign up mobil" src="https://github.com/bounswe/bounswe2023group7/assets/74210334/ecb11335-e8e1-4d1a-9ede-abf1d25f758b">
 
 </details>
 
