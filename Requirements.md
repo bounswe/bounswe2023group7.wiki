@@ -62,7 +62,7 @@ Our platform will have different parts to provide users with a good experience. 
 
 <details><summary>1.1.1.2. Login</summary><blockquote>
 
-* 1.1.1.2.1. Users shall be able to login the platform with email and password.
+* 1.1.1.2.1. Users shall be able to login the platform with username and password.
 * 1.1.1.2.2. Users shall be able to logout.
 * 1.1.1.2.3. Users should be able to keep accounts signed in for a week.
 * 1.1.1.2.4. Users shall be able to sign in without validation when they requested to be remembered with the “Remember Me” option.
