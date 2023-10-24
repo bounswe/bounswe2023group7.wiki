@@ -37,7 +37,7 @@ You can access our workspace in Figma using this [link](https://www.figma.com/fi
 <details><summary>Mobile</summary>
 
 * Home (Forum) Page & Create Post <br> 
-<img width="240" alt="forum mobil" src="https://user-images.githubusercontent.com/69367633/230897251-f842f9d1-c5a7-45e6-b3ca-78ef81bd5da4.png">
+<img width="240" alt="forum mobil" src="https://github.com/bounswe/bounswe2023group7/assets/74210334/a955f81c-f41c-476e-a05b-3e9565aca6e3">
 
 </details>
 
@@ -54,7 +54,7 @@ You can access our workspace in Figma using this [link](https://www.figma.com/fi
 <details><summary>Mobile</summary>
 
 * User Profile Page <br> 
-<img width="240" alt="user profile mobil" src="https://user-images.githubusercontent.com/69367633/230897398-040e0c5e-05e5-443a-b12a-d107f21115c4.png">
+<img width="240" alt="user profile mobil" src="https://github.com/bounswe/bounswe2023group7/assets/74210334/ef6a8d78-4b91-460a-9b93-fa08cd65f948">
 
 
 </details>
