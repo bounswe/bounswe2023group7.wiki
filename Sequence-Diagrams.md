@@ -173,5 +173,19 @@
 
 </details>
 
+<details><summary>Game</summary>
+<br/>
+
+*  Create Game - Fatma Sena Alçı
+
+![Sequence diagram](https://github.com/bounswe/bounswe2023group7/assets/98026115/b2ae8fd7-7b66-4c17-bc0e-0f3305ec52d8)
+
+
+
+<br/>
+
+
+</details>
+
 
 
