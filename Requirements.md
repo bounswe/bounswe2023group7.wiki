@@ -216,60 +216,34 @@ Our platform will have different parts to provide users a good experience. Users
 
 </blockquote></details>
 
-<details><summary>1.1.6. Events</summary><blockquote>
+<details><summary>1.1.6.  Group</summary><blockquote>
 
-* 1.1.6.1. Users shall be able to view events.
-* 1.1.6.2. Users shall be able to create online or offline events.
-* 1.1.6.3. Organizers shall be able to have a title for their events.
-* 1.1.6.4. Organizers shall be able to write a description of their events. 
-* 1.1.6.5. Organizers shall be able to edit their description of their events.
-* 1.1.6.6. Organizers shall be able to determine a date for an event.
-* 1.1.6.7. Organizers shall be able to edit the date for the event they organized.
-* 1.1.6.8. Organizers shall be able to cancel an event.
-* 1.1.6.9. Organizers shall be able to determine a place for an offline event via geotagging.
-* 1.1.6.10. Organizers shall be able to determine a communication channel for the online event.
-* 1.1.6.11. Organizers shall be able to determine an attendee limit.
-* 1.1.6.12. Users shall be able to join an event if the limit is not passed.
-* 1.1.6.13. Users shall be able to leave an event that they joined.
-* 1.1.6.14. Organizers shall be able to exclude users from the event.
-* 1.1.6.15. Organizers should be able to tag events with either discussion or gaming, and game name.
-* 1.1.6.16. Users shall be able to comment on events.
-* 1.1.6.17. Users shall be able to comment on others’ comments.
-* 1.1.6.18. Users shall be able to upvote or downvote the comments of the event. 
-* 1.1.6.19. Users shall be able to semantically search events.
-* 1.1.6.20. Users shall be able to filter events by date, location, tag and meeting types which are online and offline.
-* 1.1.6.21. Users should be able to sort events alphabetically, by date, number of attendee limit, number of attendees, number of comments ascending or descending.
-
-</blockquote></details>
-
-<details><summary>1.1.7.  Group</summary><blockquote>
-
-* 1.1.7.1. Users shall be able to create a group.
-* 1.1.7.2. Group administrators shall be able to add a title for the group.
-* 1.1.7.3. Group administrators shall be able to specify the number of members of the group.
-* 1.1.7.4. Group administrators shall be able to add description to their groups.
-* 1.1.7.5. Group administrators shall be able to specify the game on their groups.
-* 1.1.7.6. Group administrators shall be able to discard a group member.
-* 1.1.7.7. Group administrators shall be able to add members to their groups.
-* 1.1.7.8. Group administrators shall be able to make other members group administrators.
-* 1.1.7.9. Group administrators shall be able to leave the group administrator role if there is another group administrator.
-* 1.1.7.10. Users shall be able to display the members of the group.
-* 1.1.7.11. Users shall be able to filter the groups according to games, tags, and names.
-* 1.1.7.12. Users shall be able to sort the groups alphabetically, by number of users, number of empty slots ascending or descending.
-* 1.1.7.13. Users shall be able to participate in the group unless it is full.
-* 1.1.7.14. Users shall be able to leave the group.
-* 1.1.7.15. Users should be able to chat with other group members.
+* 1.1.6.1. Users shall be able to create a group.
+* 1.1.6.2. Group administrators shall be able to add a title for the group.
+* 1.1.6.3. Group administrators shall be able to specify the number of members of the group.
+* 1.1.6.4. Group administrators shall be able to add description to their groups.
+* 1.1.6.5. Group administrators shall be able to specify the game on their groups.
+* 1.1.6.6. Group administrators shall be able to discard a group member.
+* 1.1.6.7. Group administrators shall be able to add members to their groups.
+* 1.1.6.8. Group administrators shall be able to make other members group administrators.
+* 1.1.6.9. Group administrators shall be able to leave the group administrator role if there is another group administrator.
+* 1.1.6.10. Users shall be able to display the members of the group.
+* 1.1.6.11. Users shall be able to filter the groups according to games, tags, and names.
+* 1.1.6.12. Users shall be able to sort the groups alphabetically, by number of users, number of empty slots ascending or descending.
+* 1.1.6.13. Users shall be able to participate in the group unless it is full.
+* 1.1.6.14. Users shall be able to leave the group.
+* 1.1.6.15. Users should be able to chat with other group members.
 
 </details>
 
-<details><summary>1.1.8.  Administration</summary><blockquote>
+<details><summary>1.1.7.  Administration</summary><blockquote>
 
-* 1.1.8.1. Admins shall be able to ban the users from posting, commenting, due to illegal behavior.
-* 1.1.8.2. Admins shall be able to unban the banned users.
-* 1.1.8.3. Admins shall be able to delete a user account due to illegal behavior.
-* 1.1.8.4. Admins shall be able to delete a thread and a post.
-* 1.1.8.5. Admins shall be able to lock or unlock a thread if the problem is resolved.
-* 1.1.8.6. Admins should be able to control the content before it becomes visible to users.
+* 1.1.7.1. Admins shall be able to ban the users from posting, commenting, due to illegal behavior.
+* 1.1.7.2. Admins shall be able to unban the banned users.
+* 1.1.7.3. Admins shall be able to delete a user account due to illegal behavior.
+* 1.1.7.4. Admins shall be able to delete a thread and a post.
+* 1.1.7.5. Admins shall be able to lock or unlock a thread if the problem is resolved.
+* 1.1.7.6. Admins should be able to control the content before it becomes visible to users.
 
 </details>
 
