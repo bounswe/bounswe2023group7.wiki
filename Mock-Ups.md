@@ -107,6 +107,15 @@ You can access our workspace in Figma using this [link](https://www.figma.com/fi
 
 ## Entity Page
 
+<details><summary>Web</summary>
+
+* Entity Page <be>
+
+<img width="649" alt="Ekran Resmi 2023-10-24 10 51 18" src="https://github.com/bounswe/bounswe2023group7/assets/70536420/7804a84e-4e5e-4a0f-8ab1-84d549785c61">
+
+</details>
+
+
 <details><summary>Mobile</summary>
 
 * Entity Page <be>
