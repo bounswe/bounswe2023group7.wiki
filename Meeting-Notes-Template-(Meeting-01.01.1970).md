@@ -10,14 +10,14 @@
 - [ ] Elif Kızılkaya
 - [ ] Hakan Karakuş
 - [ ] Furkan Ülke
-- [ ] Güney Yüksel
-- [ ] Marcel Namyslo
 - [ ] Melih Gezer
 - [ ] Muhammet Tayyip Kamiloğlu
 - [ ] Ömer Şafak Bebek
 - [ ] Fatma Sena Alçı
 - [ ] Yunus Emre Altuğ
-- [ ] Mehmet Tuluyhan Sözen
+- [ ] Kardelen Erdal
+- [ ] Hatice Erk
+- [ ] Tacettin Burak Eren
 
 # :clipboard: Agenda
 1. a
