@@ -57,6 +57,9 @@ It will be continued according to weekly assignments 🔨
 | Implementing login and signup endpoints| N | N | N| N | N | N | N | C | C | C | C | 
 | Creating user table in database| N | N | N| N | N | N | N | C | C | C | C | 
 | Implementation of mobil sign up page | C | R | N | N | N | N | N | N | N | N | N |    
+| Creating unFollowGame Endpoint | N | R | N | N | N | N | N | C | N | N | R |  
+| Creating followGame Endpoint | N | R | N | N | N | N | N | C | N | N | R |  
+| Creating Authorization Guard for Backend | N | R | N | N | N | N | N | C | N | R | N |  
 | UPCOMING | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
 | Implementing forget password/change password| N | N | N| N | N | N | N | C | C | C | C | 
 | Milestone 1-Report Preparation| C | C | C| C | C | C | C | C | C| C | C |
