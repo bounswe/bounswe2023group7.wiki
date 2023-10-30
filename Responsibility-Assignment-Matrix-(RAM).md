@@ -52,10 +52,11 @@ It will be continued according to weekly assignments 🔨
 | Adding annotation to sequence diagram| N | C | N| N | R | N | N | N | N | N | N |
 | Adding recommendation to sequence diagram | N | N | N| C | N | R | N | N | N | N | N |
 | Creating empty placeholder pages for mobile | N | R | N| C | N | N | N | N | N | N | N |
-| Implementation of mobil Forgot Password page | N | R | N| C | N | N | N | N | N | N | N |  
+| Implementation of mobil Forgot Password page | N | R | N| C | N | N | N | N | N | N | N |
 | Creating database in Docker container| N | N | N| N | N | N | N | C | C | C | C | 
 | Implementing login and signup endpoints| N | N | N| N | N | N | N | C | C | C | C | 
 | Creating user table in database| N | N | N| N | N | N | N | C | C | C | C | 
+| Implementation of mobil sign up page | C | R | N | N | N | N | N | N | N | N | N |    
 | UPCOMING | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
 | Implementing forget password/change password| N | N | N| N | N | N | N | C | C | C | C | 
 | Milestone 1-Report Preparation| C | C | C| C | C | C | C | C | C| C | C |
