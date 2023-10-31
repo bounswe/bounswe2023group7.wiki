@@ -59,7 +59,11 @@ It will be continued according to weekly assignments 🔨
 | Implementation of mobil sign up page | C | R | N | N | N | N | N | N | N | N | N |    
 | Creating unFollowGame Endpoint | N | R | N | N | N | N | N | C | N | N | R |  
 | Creating followGame Endpoint | N | R | N | N | N | N | N | C | N | N | R |  
-| Creating Authorization Guard for Backend | N | R | N | N | N | N | N | C | N | R | N |  
+| Creating Authorization Guard for Backend | N | R | N | N | N | N | N | C | N | R | N |
+| Implementing Login page for frontend | N | N | N | N | R | C | N | N | N | N | N |
+| Implementing Signup page for frontend | N | N | N | N | N | N | N | C | R | N | N |
+| Implementing Forgot Password page for frontend | N | N | N | N | N | C | R | N | N | N | N |  
+| Implementing Log Out functionality for frontend | N | N | N | N | N | C | R | N | N | N | N |  
 | UPCOMING | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
 | Implementing forget password/change password| N | N | N| N | N | N | N | C | C | C | C | 
 | Milestone 1-Report Preparation| C | C | C| C | C | C | C | C | C| C | C |
