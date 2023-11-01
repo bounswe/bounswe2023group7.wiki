@@ -9,15 +9,23 @@
 
 ## Main Contributions
 
-| My Contributions     | Link to Work   | Duration           | Related Issues      |
-| ------------------   | -------------- | -------            |-------------------- |
-| Overall Description  | link           | 1 hour 30 minutes  | #1 #2               |
-
-## Management Related Significant Issues
+### Code-related Significant Issues
 
 | Issues     |
 |------------|
 | #1         |
+
+### Management Related Significant Issues
+
+| Issues     |
+|------------|
+| #1         |
+
+## Pull Requests
+
+| Pull Requests |
+|---------------|
+| #1            |
 
 ## Additional Information (optional)
 < Further relevant information related to my contributions >
