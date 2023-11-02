@@ -64,6 +64,10 @@ It will be continued according to weekly assignments 🔨
 | Implementing Signup page for frontend | N | N | N | N | N | N | N | C | R | N | N |
 | Implementing Forgot Password page for frontend | N | N | N | N | N | C | R | N | N | N | N |  
 | Implementing Log Out functionality for frontend | N | N | N | N | N | C | R | N | N | N | N |  
+| Evaluation of Tools and Processes - Backend  | N | N | N | N | N | N | N | C | N | R | N | 
+| Individiual Contribution Report For Milestone 1 - Ömer Şafak Bebek | N | N | N | N | R | N | N | C | N | N | N | 
+| Creating a Pre-Release Version | N | N | C | N | N | N | C | C | N | R | N | 
+| Frontend AWS Connection Refused Problem | N | N | N | N | R | N | C | C | N | N | N | 
 | UPCOMING | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
 | Implementing forget password/change password| N | N | N| N | N | N | N | C | C | C | C | 
 | Milestone 1-Report Preparation| C | C | C| C | C | C | C | C | C| C | C |
