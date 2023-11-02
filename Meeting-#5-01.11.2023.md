@@ -32,11 +32,11 @@
 | --- | --- | --- | --- |
 | Software Requirements Specification | Yunus Emre Altuğ | 03.11.2023 |   |
 | Software Design (UML diagrams) | Hatice Erk, Elif Kızılkaya | 03.11.2023 | [#376](https://github.com/bounswe/bounswe2023group7/issues/376) |
-| Scenarios and Mockups | Muhammet Tayyip Kamiloğlu, Furkan Ülke | 03.11.2023 |   |
+| Scenarios and Mockups | Muhammet Tayyip Kamiloğlu, Furkan Ülke | 03.11.2023 | [#397](https://github.com/bounswe/bounswe2023group7/issues/397)  |
 | Project Plan and Communication Plan | Elif Kızılkaya | 03.11.2023 |   |
 | Weekly reports and any additional meeting notes (Meeting #3) | Elif Kızılkaya |  03.11.2023 |   |
 | Individual Contributions | Team | 03.11.2023 |   |
-| A summary of the project status and any changes that are planned for moving forward | Muhammet Tayyip Kamiloğlu | 03.11.2023 |   |
+| A summary of the project status and any changes that are planned for moving forward | Muhammet Tayyip Kamiloğlu | 03.11.2023 | [#396](https://github.com/bounswe/bounswe2023group7/issues/396)  |
 | A summary of the customer feedback and reflections | Elif Kızılkaya | 03.11.2023 |   |
 | List and status of deliverables | Fatma Sena Alçı | 03.11.2023 |   |
 | Evaluation of the status of deliverables and its impact | Melih Gezer | 03.11.2023 |   |
