@@ -26,6 +26,7 @@
 | I reviewed and tested the tasks done by the mobile team. |
 
 ## Main Contributions
+I usually spent my time learning features of Flutter and mobile development in general. As a team, we first worked on implementing the home page from scratch and creating our folders. After the design is reviewed with the frontend team, I was responsible for changing the log in page according to our decisions and connect log in and sign up buttons to the backend API. I implemented a splash screen for our application. I was assigned to task of implementing a sidebar in the home page which shows you if you're logged in or not. To this end, I needed a search on Flutter libraries (ChangeNotifier). We also created .apk file for deliverables and I wrote our application's guide in ReadMe.md file. I attended all lectures, labs, mobile and general team meetings. 
 
 ### Code-related Significant Issues
 | My Contributions | Duration | Related Issues |
