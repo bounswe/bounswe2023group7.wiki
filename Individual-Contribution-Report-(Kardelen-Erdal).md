@@ -21,6 +21,7 @@
 | I added a sidebar with log in/out buttons to the mobile application which shows if the user is logged in or not. I implemented userProvider class for general usage. |
 | We created .apk file for Milestone 1 deliverables. I updated ReadMe.md file of mobile folder with instructions and links about how to download and use our application. |
 | I took notes and wrote Meeting #5 Notes. |
+| I have written Lab Report #3. |
 | I conducted research on Flutter and Dart to use in our development. |
 | I reviewed and tested the tasks done by the mobile team. |
 
@@ -29,42 +30,33 @@
 ### Code-related Significant Issues
 | My Contributions | Duration | Related Issues |
 | ---------------- | -------- | -------------- |
-| Profile Page for Wiki | 45mins | [#234](https://github.com/bounswe/bounswe2023group7/issues/234) |
-|  |  | []() |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| Mobile Page Structure Design | 4 hours | [#271](https://github.com/bounswe/bounswe2023group7/issues/271) |
+| Designing home page for mobile | 2 hours | [#274](https://github.com/bounswe/bounswe2023group7/issues/274) |
+| Folder Structure Design for mobile | 30 minutes | [#287](https://github.com/bounswe/bounswe2023group7/issues/287) |
+| Revision of Implementation of Mobil Login Page | 3 hours | [#314](https://github.com/bounswe/bounswe2023group7/issues/314) |
+| Implementation of Mobil Loading Spinner | 2 hours | [#315](https://github.com/bounswe/bounswe2023group7/issues/315) |
+| Sidebar in Home Page of Mobile | 2 hours | [#356](https://github.com/bounswe/bounswe2023group7/issues/356) |
+| Creating .apk for mobile application and updating ReadMe.md | 45 minutes | [#365](https://github.com/bounswe/bounswe2023group7/issues/365) |
+| Learning Process for Flutter |  | [#282](https://github.com/bounswe/bounswe2023group7/issues/282) |
+
+
 
 ### Management Related Significant Issues
 | My Contributions | Duration | Related Issues |
 | ---------------- | -------- | -------------- |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| Profile Page for Wiki | 45 minutes  | [#234](https://github.com/bounswe/bounswe2023group7/issues/234) |
+| Deciding technologies to be used in the implementation for mobile | 1 hour | [#240](https://github.com/bounswe/bounswe2023group7/issues/240) |
+| Revising class diagram from previous semester | 2 hours | [#241](https://github.com/bounswe/bounswe2023group7/issues/241) |
+| Mobile organization for communication and management  | 30 minutes | [#252](https://github.com/bounswe/bounswe2023group7/issues/252) |
+| Dockerization for mobile environment | 30 minutes | [#269](https://github.com/bounswe/bounswe2023group7/issues/269) |
+| Writing Meeting Notes for 11.10 Meeting | 45 minutes | [#253](https://github.com/bounswe/bounswe2023group7/issues/253) |
+| Adding Annotation to Sequence Diagram | 2 hours | [#276](https://github.com/bounswe/bounswe2023group7/issues/276) |
+| Preparation of Presentation Scenerio | 1.5 hours | [#305](https://github.com/bounswe/bounswe2023group7/issues/305) |
 
 ## Pull Requests
-
-| Pull Requests |
+| Pull Request |
 |---------------|
-| #1            |
-
-## Additional Information (optional)
-< Further relevant information related to my contributions >
-
+| Implemented splash screen and added colors: [#325](https://github.com/bounswe/bounswe2023group7/pull/325) |
+| API service for log in and sign up and changed style of login page: [#342](https://github.com/bounswe/bounswe2023group7/pull/342) |
+| Sidebar with the username and the log in/out button: [#357](https://github.com/bounswe/bounswe2023group7/pull/357) |
+| Created Mobile ReadMe.md file with explanation of how to run our application in an Android device and the download link: [#368](https://github.com/bounswe/bounswe2023group7/pull/368) |
