@@ -37,7 +37,7 @@
 | Implementation of Mobil Loading Spinner | 2 hours | [#315](https://github.com/bounswe/bounswe2023group7/issues/315) |
 | Sidebar in Home Page of Mobile | 2 hours | [#356](https://github.com/bounswe/bounswe2023group7/issues/356) |
 | Creating .apk for mobile application and updating ReadMe.md | 45 minutes | [#365](https://github.com/bounswe/bounswe2023group7/issues/365) |
-| Learning Process for Flutter |  | [#282](https://github.com/bounswe/bounswe2023group7/issues/282) |
+| Learning Process for Flutter | Whole semester | [#282](https://github.com/bounswe/bounswe2023group7/issues/282) |
 
 
 
