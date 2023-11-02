@@ -29,12 +29,34 @@
 ### Code-related Significant Issues
 | My Contributions | Duration | Related Issues |
 | ---------------- | -------- | -------------- |
+| Profile Page for Wiki | 45mins | [#234](https://github.com/bounswe/bounswe2023group7/issues/234) |
+|  |  | []() |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
 |  |  |  |
 |  |  |  |
 
 ### Management Related Significant Issues
 | My Contributions | Duration | Related Issues |
 | ---------------- | -------- | -------------- |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
 |  |  |  |
 
 ## Pull Requests
