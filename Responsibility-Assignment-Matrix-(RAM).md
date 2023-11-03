@@ -35,7 +35,8 @@ It will be continued according to weekly assignments 🔨
 | Dockerization of backend environment| N | N | N| N | N | N | N | C | C | C | C | 
 | Dockerization of frontend environment| N | N | N| N | C | R | C | N | N | N | N | 
 | Dockerization for mobile environment| C | C | C | C | N | N | N | N | N | N | N | 
-| Creating and filling RAM| C | N | R| N | N | N | N | N | N | N | N | 
+| Creating and filling RAM| C | N | R| N | N | N | N | N | N | N | N |
+| Writing Meeting Notes for 11.10 Meeting | N | R | C| N | N | N | N | N | N | N | N |
 | Adding game sequence diagram| C | N | N| N | N | N | R | N | N | N | N | 
 | Updating Mockups by Adding Game Page and Entity Page| N | N | C| N | R | C | N | N | N | N | N | 
 | Creating deployment environment in AWS for backend| N | N | N| N | N | N | N | C | C | C | C |
@@ -68,7 +69,8 @@ It will be continued according to weekly assignments 🔨
 | Implementing Log Out functionality for frontend | N | N | N | N | N | C | R | N | N | N | N |  
 | Evaluation of Tools and Processes - Backend  | N | N | N | N | N | N | N | C | N | R | N | 
 | Individiual Contribution Report For Milestone 1 - Ömer Şafak Bebek | N | N | N | N | R | N | N | C | N | N | N |
-| Individual Contribution Report - Muhammet Tayyip Kamiloğlu | N | N | N | R | N | C | N | N | N | N | N | 
+| Individual Contribution Report - Muhammet Tayyip Kamiloğlu | N | N | N | R | N | C | N | N | N | N | N |
+| Creating .apk for mobile application and updating ReadMe.md | N | C | C | R | N | N | N | N | N | N | N|
 | Creating a Pre-Release Version | N | N | C | N | N | N | C | C | N | R | N | 
 | Frontend AWS Connection Refused Problem | N | N | N | N | R | N | C | C | N | N | N | 
 | Summary of the Project Status and Future Plans| N | N | R | N | N | C | N | N | N | N | N |
@@ -79,6 +81,8 @@ It will be continued according to weekly assignments 🔨
 | Revising Project Plan | N | N | N | C | N | N | R | N | N | N | N |
 | Revision of Mockups and Scenarios | N | N | N | C | N | C | N | N | N | R | N |
 | Revision of Software Design (UML Diagrams) | N | R | C | C | N | N | N | N | N | N | N |
+| Revision of Implementation of Mobil Home Page | N | R | C | N | N | N | N | N | N | N | N |
+| Revision of .gitignore in Mobil Folder | N | R | C | N | N | N | N | N | N | N | N |
 | Milestone Report Template and Link | R | N | N | N | N | N | C | N | N | N | N |
 | README.md For General Project | N | N | N | N | N | C | R | N | N | N | N |
 | README.md For Frontend | N | N | N | N | R | N | C | N | N | N | N |
@@ -94,6 +98,7 @@ It will be continued according to weekly assignments 🔨
 | Use Case Diagram Revision  | N | R | C | N | N | N | C | R | N | N | N |
 | List and Status of Deliverables | C | R | N | N | N | N | N | N | N | N | N |
 | Individual Contribution Report-Fatma Sena Alçı | C | N | N | N | N | N | N | N | N | R | N |
+| Revision of README.md | N | N | C | N | N | N | R | N | N | N | N |
 | Milestone 1-Report Preparation| C | C | C| C | C | C | C | C | C| C | C |
 | Milestone 1-Feedback Meeting| C | C | C| C | C | C | C | C | C| C | C |
 | UPCOMING | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
