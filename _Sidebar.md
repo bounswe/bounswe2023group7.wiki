@@ -93,6 +93,7 @@
 
 + [Meeting #1 (07.10.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%231-(07.10.2023))
 + [Meeting #2 (11.10.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%232-11.10.2023)
++ [Meeting #3 (23.10.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%233-23.10.23)
 + [Meeting #4 (29.10.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%234-29.10.2023)
 + [Meeting #5 (01.11.2023)](https://github.com/bounswe/bounswe2023group7/wiki/Meeting-%235-01.11.2023)
 
