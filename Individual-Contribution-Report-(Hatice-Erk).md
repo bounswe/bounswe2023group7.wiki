@@ -3,10 +3,27 @@
 ## Responsibilities
 | Responsibilities|
 | --------------- |
-|| 
+| Since I am a new member of the team, I went over the repository of the project to get familiar with both the team and the project. | 
+| I created a wiki page as my profile page and added it to the sidebar. |
+| I did research to decide on the technologies we will use as the mobile team. |
+| We revised the class diagram from the previous semester with Elif Kızılkaya and Kardelen Erdal. |
+| I updated the communication plan for the new semester. |
+| I wrote down the meeting notes #2. |
+| We revised and updated the use case diagram with Elif Kızılkaya. |
+| We updated the mockups by adding the Game and Entity pages with Muhammed Tayyip Kamiloğlu. |
+| As the mobile team, we had a meeting to initialize the project with the home page. Also, we designed the folder structure for the mobile part. |
+| I updated the .gitignore to remove unrelated folders from the repository. |
+| We met with Elif Kızılkaya to remove the Event feature from all the software artifacts. |
+| We had a design meeting with Yunus Emre Akdağ, Elif Kızılkaya, Muhammed Tayyip Kamiloğlu to decide on our logo, fonts, and color palette. |
+| I revised and updated the home page on the mobile. |
+| We made preparations for the customer milestone presentation with Kardelen Erdal, Elif Kızılkaya, Muhammed Tayyip Kamiloğlu. |
+| I wrote down the meeting notes #2. |
+| I updated the README.md in the main. |
+| We created the .apk for the mobile application with Kardelen Erdal. |
+| We created a pre-release version for the first customer milestone. |
 
 ## Main Contributions
-
+I was responsible in the mobile application of the project. I updated the home page of the application. I also took part in revising the last year's software artifacts. I almost work on each of the artifacts. In addition to that I took part in design meeting which we decide on the color palette, the logo and the fonts. Lastly, we had prepared the milestone presentation materials and scenarios with my team.
 
 ### Code-related Significant Issues
 | My Contributions | Duration | Related Issues |
