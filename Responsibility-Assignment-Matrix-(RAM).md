@@ -20,6 +20,8 @@ It will be continued according to weekly assignments 🔨
 | 1st meeting| N | T| M| N | A | A | A | N | N | N | A | 
 | Revising class diagram from previous semester | N | C | C| N | N | N | C | R | N | N | N | 
 | Revising requirements from previous semester| N | N | N| N | C | C | R | N | N | N | C | 
+| Opening a poll to find a name for our platform | N | N | N | N | N | C | N | N | N | N | N |
+| Adding new labels for new teams and reqiurements | N | N | N | C | N | C | N | N | N | R | N |
 | Finding team name/website name| C | C | C| C | C | C | C | C | C| C | C | 
 | Updating communication plan| N | N | C| N | N | N | R | N | N | N | N | 
 | Frontend organization for communication and management| N | N | R| N | N | C | N | N | N | N | N | 
@@ -31,21 +33,21 @@ It will be continued according to weekly assignments 🔨
 | Learning process for chosen technologies| C | C | C| C | C | C | C | C | C| C | C | 
 | Deciding on PR, branch and deployment convention| N | N | N| N | N | N | N | N | N | C | R | 
 | Dockerization of backend environment| N | N | N| N | N | N | N | C | C | C | C | 
-| Dockerization of frontend environment| N | N | N| N | C | C | C | N | N | N | N | 
+| Dockerization of frontend environment| N | N | N| N | C | R | C | N | N | N | N | 
 | Dockerization for mobile environment| C | C | C | C | N | N | N | N | N | N | N | 
 | Creating and filling RAM| C | N | R| N | N | N | N | N | N | N | N | 
 | Adding game sequence diagram| C | N | N| N | N | N | R | N | N | N | N | 
 | Updating Mockups by Adding Game Page and Entity Page| N | N | C| N | R | C | N | N | N | N | N | 
 | Creating deployment environment in AWS for backend| N | N | N| N | N | N | N | C | C | C | C |
-| Creating deployment environment in AWS for frontend| N | N | N| N | C | C | C | N | N | N | N | 
+| Creating deployment environment in AWS for frontend| N | N | N| N | C | R | C | C | N | N | N | 
 | Revising requirements from previous semester| N | N | N| N | N | N | N | N | N | N | N | 
-| Folder structure design for frontend | N | N | N| N | C | C | C | N | N | N | N | 
+| Folder structure design for frontend | N | N | N| N | C | R | C | N | N | N | N | 
 | Folder structure design for backend| N | N | N| N | N | N | N | C | C | C | C | 
 | Folder structure design for mobile| C | C | C | C | N | N | N | N | N | N | N | 
 | Creating GitHub actions pipeline-backend| N | N | N| N | N | N | N | C | C | C | C | 
-| Creating GitHub actions pipeline-frontend| N | N | N| N | C | C | C | N | N | N | N | 
+| Creating GitHub actions pipeline-frontend| N | N | N| N | C | C | C | R | N | N | N | 
 | Mobile page structure design| C | C | C | C | N | N | N | N | N | N | N |
-| Frontend page structure design| N | N | N| N | C | C | C | N | N | N | N | 
+| Frontend page structure design| N | N | R | N | C | C | C | N | N | N | N | 
 | Designing home page for mobile| C | C | C | C | N | N | N | N | N | N | N | 
 | Designing home page for frontend| N | N | N| N | C | C | C | N | N | N | N | 
 | User scenario for Game and Entity| N | N | N| N | C | N | N | C | R | N | N | 
@@ -65,16 +67,37 @@ It will be continued according to weekly assignments 🔨
 | Implementing Forgot Password page for frontend | N | N | N | N | N | C | R | N | N | N | N |  
 | Implementing Log Out functionality for frontend | N | N | N | N | N | C | R | N | N | N | N |  
 | Evaluation of Tools and Processes - Backend  | N | N | N | N | N | N | N | C | N | R | N | 
-| Individiual Contribution Report For Milestone 1 - Ömer Şafak Bebek | N | N | N | N | R | N | N | C | N | N | N | 
+| Individiual Contribution Report For Milestone 1 - Ömer Şafak Bebek | N | N | N | N | R | N | N | C | N | N | N |
+| Individual Contribution Report - Muhammet Tayyip Kamiloğlu | N | N | N | R | N | C | N | N | N | N | N | 
 | Creating a Pre-Release Version | N | N | C | N | N | N | C | C | N | R | N | 
 | Frontend AWS Connection Refused Problem | N | N | N | N | R | N | C | C | N | N | N | 
+| Summary of the Project Status and Future Plans| N | N | R | N | N | C | N | N | N | N | N |
+| Summary of the Customer Feedback and Reflections Part | N | N | N | N | N | N | C | R | N | N | N |
+| Individual Contribution Report - Elif Kızılkaya | N | N | N | N | N | N | C | N | N | R | N | 
+| Individual Contribution Report Template Update | N | N | N | R | N | N | C | N | N | N | N |
+| Meeting Notes #3 | N | N | N | N | N | N | C | R | N | N | N |
+| Revising Project Plan | N | N | N | R | N | N | C | N | N | N | N |
+| Revision of Mockups and Scenarios | N | N | N | C | N | C | N | N | N | R | N |
+| Revision of Software Design (UML Diagrams) | N | R | C | C | N | N | N | N | N | N | N |
+| Milestone Report Template and Link | R | N | N | N | N | N | C | N | N | N | N |
+| README.md For General Project | N | N | N | N | N | C | R | N | N | N | N |
+| README.md For Frontend | N | N | N | N | R | N | C | N | N | N | N |
+| Deployment IP arrangement | N | N | N | N | R | N | C | N | N | N | N |
+| Guest User & Registered User Experience Difference | N | N | N | N | N | R | C | N | N | N | N |
+| Fix: Mui version change | N | N | N | N | N | r | C |  | N | N | N |
+| Adding ESlint and Prettier  | N | N | N | N | R | N | C | N | N | N | N |
+| Preparation of Presentation Scenerio  | N | C | C | N | N | C | C | N | N | R | N |
+| Event-GrNup Requirement Revision  | R | N | C | N | N | N | C | R | N | N | N |
+| Implementation of Web Forum Page  | N | N | N | N | R | N | C | N | N | N | N |
+| Implementation of Web Header  | N | N | N | N | N | R | C | N | N | N | N |
+| Implementation of Web Sidebar  | N | N | N | N | R | N | C | N | N | N | N |
+| Use Case Diagram Revision  | N | R | C | N | N | N | C | R | N | N | N |
 | UPCOMING | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
 | Implementing forget password/change password| N | N | N| N | N | N | N | C | C | C | C | 
 | Milestone 1-Report Preparation| C | C | C| C | C | C | C | C | C| C | C |
 | Milestone 1-Feedback Meeting| C | C | C| C | C | C | C | C | C| C | C |
 | Planning Milestone 2| C | C | C| C | C | C | C | C | C| C | C |
 | Implementing forum endpoints| N | N | N| N | N | N | N | C | C | C | C | 
-| Implementing forum page-frontend | N | N | N| N | C | C | C | N | N | N | N | 
 | Implementing forum page-mobile| C | C | C | C | N | N | N | N | N | N | N |
 | Implementing game endpoints| N | N | N| N | N | N | N | C | C | C | C | 
 | Implementing game page-frontend | N | N | N| N | C | C | C | N | N | N | N | 
