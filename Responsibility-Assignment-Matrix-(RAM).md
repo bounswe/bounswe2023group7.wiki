@@ -14,6 +14,7 @@ It will be continued according to weekly assignments 🔨
 | Creation of personal wiki page | N | C | C | N | N | N | N | N | C | N | N | 
 | Reorganizing the README.md file | N | N | N | R | N | C | N | N | N | N | N | 
 | Putting template for lab reports into templates section | N | N | N| R | N | N | C | N | N | N | N | 
+| Team Preferences Survey | N | N | N| R | C | N | N | N | N | N | N | 
 | Deciding technologies to be used in the implementation for back-end | N | N | N| N | N | N | N | C | C | C | C | 
 | Deciding technologies to be used in the implementation for front-end | N | N | N| N | C | C | C | N | N | N | N | 
 | Deciding technologies to be used in the implementation for mobile | C | C | C| C | N | N | N | N | N | N | N | 
@@ -68,6 +69,7 @@ It will be continued according to weekly assignments 🔨
 | Implementing Forgot Password page for frontend | N | N | N | N | N | C | R | N | N | N | N |  
 | Implementing Log Out functionality for frontend | N | N | N | N | N | C | R | N | N | N | N |  
 | Evaluation of Tools and Processes - Backend  | N | N | N | N | N | N | N | C | N | R | N | 
+| Evaluation of Tools and Processes - Frontend | N | N | N | N | C | R | N | N | N | N | N | 
 | Individiual Contribution Report For Milestone 1 - Ömer Şafak Bebek | N | N | N | N | R | N | N | C | N | N | N |
 | Individual Contribution Report - Muhammet Tayyip Kamiloğlu | N | N | N | R | N | C | N | N | N | N | N |
 | Creating .apk for mobile application and updating ReadMe.md | N | C | C | R | N | N | N | N | N | N | N|
@@ -97,6 +99,7 @@ It will be continued according to weekly assignments 🔨
 | Implementation of Web Sidebar  | N | N | N | N | R | N | C | N | N | N | N |
 | Implementation of Game Page  | N | N | N | N | C | R | N | N | N | N | N |
 | Implementation of Home Page | N | N | N | N | C | N | R | N | N | N | N |
+| Requirement Revision for M1 | N | R | N | N | C | N | R | N | N | N | N |
 | Use Case Diagram Revision  | N | R | C | N | N | N | C | R | N | N | N |
 | List and Status of Deliverables | C | R | N | N | N | N | N | N | N | N | N |
 | Individual Contribution Report-Fatma Sena Alçı | C | N | N | N | N | N | N | N | N | R | N |
