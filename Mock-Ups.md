@@ -8,7 +8,7 @@ You can access our workspace in Figma using this [link](https://www.figma.com/fi
 <img width="750" alt="login web" src="https://github.com/bounswe/bounswe2023group7/assets/69367633/1059b819-4a4b-449f-8592-c97b64ed0a0a">
 
 * Sign up Page <br>
-<img width="750" alt="sign up web" src="https://github.com/bounswe/bounswe2023group7/assets/69367633/e085ffaf-99b6-4340-9844-b1733bd4e0b2">
+<img width="746" alt="Ekran Resmi 2023-11-03 15 35 15" src="https://github.com/bounswe/bounswe2023group7/assets/70536420/19abc5ed-b33e-4f1e-83b2-fac5fbfd9da7">
 
 </details>
 
