@@ -202,3 +202,35 @@ I am interested in every subdomain of history. Also, getting lost in the Tolkien
 
 </details>
 
+<details><summary>Week 4</summary>
+
+<!---Note the *double enter* or else Markdown won't work--->
+| Task                 | Subject        | Result   |  Issues  |  Duration  |
+| ------------------   | -------------- | -------  |  ------  |  --------  |
+| Implementation of mobile forgot password pages | Development | [PR](https://github.com/bounswe/bounswe2023group7/pull/346) |  [#312](https://github.com/bounswe/bounswe2023group7/issues/312) | 540 minutes |
+
+
+</details>
+
+<details><summary>Week 5</summary>
+
+<!---Note the *double enter* or else Markdown won't work--->
+| Task                 | Subject        | Result   |  Issues  |  Duration  |
+| ------------------   | -------------- | -------  |  ------  |  --------  |
+| Revision of software design (UML Diagrams | Milestone | - | [#376](https://github.com/bounswe/bounswe2023group7/issues/376)  | 1 hour |
+| Revising Project Plan | Milestone | - | [#380](https://github.com/bounswe/bounswe2023group7/issues/380) | 1 hour |
+| Adding Individual Contribution Report | Milestone | - | [#391](https://github.com/bounswe/bounswe2023group7/issues/391) | 1 hour |
+| Revision of Mockup and Scenarios | Milestone | - | [#397](https://github.com/bounswe/bounswe2023group7/issues/397) | 45 minutes |
+| Updating RAM with Individual Contributions | Milestone | - | [#405](https://github.com/bounswe/bounswe2023group7/issues/405) | 30 minutes |
+
+</details>
+
+<details><summary>Week 6</summary>
+
+<!---Note the *double enter* or else Markdown won't work--->
+| Task                 | Subject        | Result   |  Issues  |  Duration  |
+| ------------------   | -------------- | -------  |  ------  |  --------  |
+
+</details>
+
+
