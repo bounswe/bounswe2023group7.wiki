@@ -99,7 +99,7 @@ It will be continued according to weekly assignments 🔨
 | Implementation of Web Sidebar  | N | N | N | N | R | N | C | N | N | N | N |
 | Implementation of Game Page  | N | N | N | N | C | R | N | N | N | N | N |
 | Implementation of Home Page | N | N | N | N | C | N | R | N | N | N | N |
-| Requirement Revision for M1 | N | R | N | N | C | N | R | N | N | N | N |
+| Requirement Revision for M1 | N | R | N | N | C | N | N | N | N | N | N |
 | Use Case Diagram Revision  | N | R | C | N | N | N | C | R | N | N | N |
 | List and Status of Deliverables | C | R | N | N | N | N | N | N | N | N | N |
 | Individual Contribution Report-Fatma Sena Alçı | C | N | N | N | N | N | N | N | N | R | N |
