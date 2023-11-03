@@ -95,6 +95,8 @@ It will be continued according to weekly assignments 🔨
 | Implementation of Web Forum Page  | N | N | N | N | R | N | C | N | N | N | N |
 | Implementation of Web Header  | N | N | N | N | N | R | C | N | N | N | N |
 | Implementation of Web Sidebar  | N | N | N | N | R | N | C | N | N | N | N |
+| Implementation of Game Page  | N | N | N | N | C | R | N | N | N | N | N |
+| Implementation of Home Page | N | N | N | N | C | N | R | N | N | N | N |
 | Use Case Diagram Revision  | N | R | C | N | N | N | C | R | N | N | N |
 | List and Status of Deliverables | C | R | N | N | N | N | N | N | N | N | N |
 | Individual Contribution Report-Fatma Sena Alçı | C | N | N | N | N | N | N | N | N | R | N |
@@ -107,7 +109,6 @@ It will be continued according to weekly assignments 🔨
 | Implementing forum endpoints| N | N | N| N | N | N | N | C | C | C | C | 
 | Implementing forum page-mobile| C | C | C | C | N | N | N | N | N | N | N |
 | Implementing game endpoints| N | N | N| N | N | N | N | C | C | C | C | 
-| Implementing game page-frontend | N | N | N| N | C | C | C | N | N | N | N | 
 | Implementing game page-mobile| C | C | C | C | N | N | N | N | N | N | N |
 | Implementing search endpoints| N | N | N| N | N | N | N | C | C | C | C | 
 | Designing and implementing search page-frontend | N | N | N| N | C | C | C | N | N | N | N | 
