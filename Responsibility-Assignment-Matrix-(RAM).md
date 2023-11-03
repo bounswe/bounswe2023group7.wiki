@@ -76,7 +76,7 @@ It will be continued according to weekly assignments 🔨
 | Individual Contribution Report - Elif Kızılkaya | N | N | N | N | N | N | C | N | N | R | N | 
 | Individual Contribution Report Template Update | N | N | N | R | N | N | C | N | N | N | N |
 | Meeting Notes #3 | N | N | N | N | N | N | C | R | N | N | N |
-| Revising Project Plan | N | N | N | R | N | N | C | N | N | N | N |
+| Revising Project Plan | N | N | N | C | N | N | R | N | N | N | N |
 | Revision of Mockups and Scenarios | N | N | N | C | N | C | N | N | N | R | N |
 | Revision of Software Design (UML Diagrams) | N | R | C | C | N | N | N | N | N | N | N |
 | Milestone Report Template and Link | R | N | N | N | N | N | C | N | N | N | N |
