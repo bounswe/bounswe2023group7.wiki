@@ -55,7 +55,7 @@ Our platform will have different parts to provide users with a good experience. 
 
 * 1.1.1.1.1. Guests shall be able to register to the platform.
 * 1.1.1.1.2. Users should verify their accounts via e-mails, which proves mail address belongs to user.
-* 1.1.1.1.3. Famous developers, professional e-sports players, famous streamers, famous video producers should be able to get verified accounts.
+* 1.1.1.1.3. Famous developers, professional e-sports players, famous streamers, famous video producers should be able to get official accounts.
 
 </details>
 
@@ -150,7 +150,7 @@ Our platform will have different parts to provide users with a good experience. 
 * 1.1.3.5. Users shall be able to like or dislike the other reviews.
 * 1.1.3.6. Users shall be able to share their rating on their reviews. 
 * 1.1.3.7. Users shall be able to delete their reviews.
-* 1.1.3.8. Users should be able to follow the game page.
+* 1.1.3.8. Users should be able to follow the game.
 * 1.1.3.9. Users shall be able to see the number of the followers of the game.
 * 1.1.3.10. Users should be able to see the system requirements of the game.
 * 1.1.3.11. Users should be able to see if his/her computer can run the game or not.
@@ -245,6 +245,7 @@ Our platform will have different parts to provide users with a good experience. 
 * 1.2.1.2. System shall include a timestamp for each forum and review entry.
 * 1.2.1.3. System should direct to user owner of the content’s name should direct to that user’s profile page.
 * 1.2.1.4. System shall calculate the average rating of the game.
+* 1.2.1.5. System shall calculate the average completion duration of the game.
 
 
 </blockquote></details>
@@ -261,7 +262,7 @@ Our platform will have different parts to provide users with a good experience. 
 
  </blockquote></details>
 
-<details><summary>1.2.3.  Notifications </summary><blockquote>
+<details><summary>1.2.3. Notifications </summary><blockquote>
 
 * 1.2.3.1. System shall notify the user when another user likes or comments on the user's post.
 * 1.2.3.2. System shall notify the user when another user likes or comments the user's comment.
@@ -360,7 +361,7 @@ Our platform will have different parts to provide users with a good experience. 
 
 * 1. _**Guest:**_ Someone who has not registered or logged in to the platform.
 * 2. _**User:**_ Someone who has registered and logged in to the platform.
-* 3. _**Verified Account:**_ An account which confirms user's real identity.
+* 3. _**Official Account:**_ An account which confirms user's real identity.
 * 4. _**Developer:**_ A user type for a spesific users who aims to publish and advertise their games on the platform. 
 * 5. _**E-sports Player:**_ Tag for a spesific users who have been a member of a professional e-sports team. 
 * 6. _**Post:**_ A forum content of a user to start a discussion about something. 
