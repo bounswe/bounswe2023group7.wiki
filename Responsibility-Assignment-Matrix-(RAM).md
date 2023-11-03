@@ -84,18 +84,20 @@ It will be continued according to weekly assignments 🔨
 | README.md For Frontend | N | N | N | N | R | N | C | N | N | N | N |
 | Deployment IP arrangement | N | N | N | N | R | N | C | N | N | N | N |
 | Guest User & Registered User Experience Difference | N | N | N | N | N | R | C | N | N | N | N |
-| Fix: Mui version change | N | N | N | N | N | r | C |  | N | N | N |
+| Fix: Mui version change | N | N | N | N | N | R | C | N | N | N | N |
 | Adding ESlint and Prettier  | N | N | N | N | R | N | C | N | N | N | N |
 | Preparation of Presentation Scenerio  | N | C | C | N | N | C | C | N | N | R | N |
-| Event-GrNup Requirement Revision  | R | N | C | N | N | N | C | R | N | N | N |
+| Event-Grup Requirement Revision  | R | N | C | N | N | N | C | R | N | N | N |
 | Implementation of Web Forum Page  | N | N | N | N | R | N | C | N | N | N | N |
 | Implementation of Web Header  | N | N | N | N | N | R | C | N | N | N | N |
 | Implementation of Web Sidebar  | N | N | N | N | R | N | C | N | N | N | N |
 | Use Case Diagram Revision  | N | R | C | N | N | N | C | R | N | N | N |
-| UPCOMING | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
-| Implementing forget password/change password| N | N | N| N | N | N | N | C | C | C | C | 
+| List and Status of Deliverables | C | R | N | N | N | N | N | N | N | N | N |
+| Individual Contribution Report-Fatma Sena Alçı | C | N | N | N | N | N | N | N | N | R | N |
 | Milestone 1-Report Preparation| C | C | C| C | C | C | C | C | C| C | C |
 | Milestone 1-Feedback Meeting| C | C | C| C | C | C | C | C | C| C | C |
+| UPCOMING | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
+| Implementing forget password/change password| N | N | N| N | N | N | N | C | C | C | C | 
 | Planning Milestone 2| C | C | C| C | C | C | C | C | C| C | C |
 | Implementing forum endpoints| N | N | N| N | N | N | N | C | C | C | C | 
 | Implementing forum page-mobile| C | C | C | C | N | N | N | N | N | N | N |
