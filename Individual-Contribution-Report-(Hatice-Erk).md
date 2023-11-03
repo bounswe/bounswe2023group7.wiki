@@ -33,9 +33,7 @@ I was responsible in the mobile application of the project. I updated the home p
 | Designing home page for mobile | 2 hours | [#274](https://github.com/bounswe/bounswe2023group7/issues/274) |
 | Folder Structure Design for mobile | 30 minutes | [#287](https://github.com/bounswe/bounswe2023group7/issues/287) |
 | Revision of Implementation of Mobil Home Page | 1 hour | [#301](https://github.com/bounswe/bounswe2023group7/issues/301) |
-| Revision of .gitignore in Mobil Folder | 1 hour | [#303](https://github.com/bounswe/bounswe2023group7/issues/301)
-| Implementation of Mobil Loading Spinner | 2 hours | [#315](https://github.com/bounswe/bounswe2023group7/issues/315) |
-| Sidebar in Home Page of Mobile | 2 hours | [#356](https://github.com/bounswe/bounswe2023group7/issues/356) |
+| Revision of .gitignore in Mobil Folder | 1 hour | [#303](https://github.com/bounswe/bounswe2023group7/issues/303)
 | Creating .apk for mobile application and updating ReadMe.md | 45 minutes | [#365](https://github.com/bounswe/bounswe2023group7/issues/365) |
 | Creating a Pre-Release Version | 1 hour | [#374](https://github.com/bounswe/bounswe2023group7/issues/374)
 
