@@ -230,6 +230,23 @@ I am interested in every subdomain of history. Also, getting lost in the Tolkien
 <!---Note the *double enter* or else Markdown won't work--->
 | Task                 | Subject        | Result   |  Issues  |  Duration  |
 | ------------------   | -------------- | -------  |  ------  |  --------  |
+| Creating Custom Widgets for Game Page | Development | [#PR451](https://github.com/bounswe/bounswe2023group7/pull/451) | [#313](https://github.com/bounswe/bounswe2023group7/issues/313) | 4 hours |
+
+</details>
+
+<details><summary>Week 7</summary>
+
+<!---Note the *double enter* or else Markdown won't work--->
+| Task                 | Subject        | Result   |  Issues  |  Duration  |
+| ------------------   | -------------- | -------  |  ------  |  --------  |
+
+</details>
+
+<details><summary>Week 8</summary>
+
+<!---Note the *double enter* or else Markdown won't work--->
+| Task                 | Subject        | Result   |  Issues  |  Duration  |
+| ------------------   | -------------- | -------  |  ------  |  --------  |
 
 </details>
 
