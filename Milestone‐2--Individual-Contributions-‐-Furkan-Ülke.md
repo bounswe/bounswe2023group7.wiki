@@ -50,33 +50,41 @@ As a reviewer, I provide insights for refining game stories, average ratings, an
 
 * ###  **Code-related significant issues:**
 
- Your issues (that you have resolved or reviewed significantly) that contribute to the code base demonstrated during the demo.
-
 | Resolved Issue | Reviewed Issue |
 | ---            | ---            |
-| ---            | ---            |
-
+| [#424](https://github.com/bounswe/bounswe2023group7/issues/424) | [#427](https://github.com/bounswe/bounswe2023group7/issues/427) |
+| [#466](https://github.com/bounswe/bounswe2023group7/issues/466) | [#461](https://github.com/bounswe/bounswe2023group7/issues/461) |
+| [#469](https://github.com/bounswe/bounswe2023group7/issues/469) | [#467](https://github.com/bounswe/bounswe2023group7/issues/467) |
+| [#529](https://github.com/bounswe/bounswe2023group7/issues/529) | [#479](https://github.com/bounswe/bounswe2023group7/issues/479) |
+| [#530](https://github.com/bounswe/bounswe2023group7/issues/530) | [#521](https://github.com/bounswe/bounswe2023group7/issues/521) |
+| ---            | [#531](https://github.com/bounswe/bounswe2023group7/issues/531) |
+| ---            | [#537](https://github.com/bounswe/bounswe2023group7/issues/537) |
+| ---            | [#538](https://github.com/bounswe/bounswe2023group7/issues/538) |
+| ---            | [#596](https://github.com/bounswe/bounswe2023group7/issues/596) |
+| ---            | [#603](https://github.com/bounswe/bounswe2023group7/issues/603) |
 
 *  ###  **Management-related significant issues:** 
 
-Your issues (that you have resolved or reviewed significantly) that contribute to the management of the project.
-
 | Resolved Issue | Reviewed Issue |
 | ---            | ---            |
 | ---            | ---            |
 
-
 * ### **Pull requests:** 
-You have created, merged, and reviewed. Please also briefly summarize what the conflict was (if you had any) and how it was resolved regarding the pull requests you have reviewed.
 
 | Created PR | Conflict | How It Resolved |
 | ---        | ---      | ----            |
-| ---        | ---      | ----            |
+| [#515](https://github.com/bounswe/bounswe2023group7/pull/515) | No Conflict Occurred | ----            |
+| [#493](https://github.com/bounswe/bounswe2023group7/pull/493) | No Conflict Occurred | ----            |
+| [#553](https://github.com/bounswe/bounswe2023group7/pull/553) | No Conflict Occurred | ----            |
+| [#578](https://github.com/bounswe/bounswe2023group7/pull/578) | No Conflict Occurred | ----            |
+| [#602](https://github.com/bounswe/bounswe2023group7/pull/602) | No Conflict Occurred | ----            |
 
 | Merged/Reviewed PR | Conflict | How It Resolved |
 | ---                | ---      |  ----           |
-| ---                | ---      |   ----          |
+| [#444](https://github.com/bounswe/bounswe2023group7/pull/444) | No Conflict Occurred |   ----          |
+| [#470](https://github.com/bounswe/bounswe2023group7/pull/470) | No Conflict Occurred |  ----           |
+| [#567](https://github.com/bounswe/bounswe2023group7/pull/567) | No Conflict Occurred |  ----           |
+| [#598](https://github.com/bounswe/bounswe2023group7/pull/598) | No Conflict Occurred |  ----           |
 
 * ### **Additional information:** 
-
-Mention any additional task you have performed that is not listed above.
+--
