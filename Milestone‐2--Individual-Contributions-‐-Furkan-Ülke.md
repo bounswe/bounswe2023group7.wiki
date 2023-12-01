@@ -9,7 +9,21 @@ As a reviewer, I provide insights for refining game stories, average ratings, an
 
 * ###  **Main contributions:** 
 
-The overall description of your contributions to the project until Customer Milestone 1.
+> * Mobile Follow/Unfollow Implementation and Backend Connection:
+> > * Spearheading the development of mobile follow/unfollow functionality for games, a crucial feature for enhancing user engagement.
+> > * Establishing a robust backend connection to ensure the responsiveness and efficiency of the mobile application.
+> * Security Enhancement with API Tokenization:
+> > * Actively contributing to fortifying the security posture of the mobile application by implementing tokenization into API requests, elevating data security.
+> * User Profile Page Creation:
+> > * Crafting a comprehensive user profile page within the mobile app to provide users with a seamless display of information and an intuitive interface for enhanced interaction and personalization.
+> * Game Visibility and User Accessibility:
+> > * Implementing updates to expand game visibility to unregistered users, enticing potential users to explore further and register.
+> > * Enhancing the search functionality within the app to ensure users can effortlessly discover and engage with their preferred games.
+> * UI/UX Enhancement - Pixel Overflow Resolution:
+> > * Addressing nuanced UI/UX concerns, specifically resolving pixel overflow mobile pages.
+> * Review and Insight Contributions:
+> > * Contributing insights and enhancements to refine game stories and average ratings on game pages.
+> > * Reviewer role in the generation of .apk files for project milestones, streamlining the deployment process.
 
 * ###  **Code-related significant issues:**
 
