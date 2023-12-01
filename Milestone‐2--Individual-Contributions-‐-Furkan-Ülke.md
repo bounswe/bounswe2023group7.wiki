@@ -1,4 +1,4 @@
-* ###  **Member:** Furkan Ülke
+* ###  **Member:** Furkan Ülke - 2018400054 - Group 7 - Mobile Team
 * ### **Responsibilities:** 
 
 As part of my role, I am tasked with a diverse set of responsibilities spanning mobile app development and backend connectivity. Key among these is the implementation of mobile follow/unfollow functionality and the establishment of a robust backend connection. Security is a paramount concern, and I actively contribute by adding tokenization to API requests from the mobile app.
