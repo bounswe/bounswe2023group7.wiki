@@ -7,23 +7,46 @@ In the realm of user engagement, I play a central role in crafting a seamless ex
 
 As a reviewer, I provide insights for refining game stories, average ratings, and contribute to milestone achievements like creating .apk files. Navigational features, such as drawers for game pages and forum searches, fall within my purview. I also contribute to the meticulous revision of game pages in the mobile environment, ensuring accuracy and visual appeal. My responsibilities reflect a holistic approach to mobile app development, prioritizing functionality, security, and user satisfaction.
 
-* ###  **Main contributions:** 
+* ### **Main Contributions:**
 
-> * Mobile Follow/Unfollow Implementation and Backend Connection:
-> > * Spearheading the development of mobile follow/unfollow functionality for games, a crucial feature for enhancing user engagement.
-> > * Establishing a robust backend connection to ensure the responsiveness and efficiency of the mobile application.
-> * Security Enhancement with API Tokenization:
-> > * Actively contributing to fortifying the security posture of the mobile application by implementing tokenization into API requests, elevating data security.
-> * User Profile Page Creation:
-> > * Crafting a comprehensive user profile page within the mobile app to provide users with a seamless display of information and an intuitive interface for enhanced interaction and personalization.
-> * Game Visibility and User Accessibility:
-> > * Implementing updates to expand game visibility to unregistered users, enticing potential users to explore further and register.
-> > * Enhancing the search functionality within the app to ensure users can effortlessly discover and engage with their preferred games.
-> * UI/UX Enhancement - Pixel Overflow Resolution:
-> > * Addressing nuanced UI/UX concerns, specifically resolving pixel overflow mobile pages.
-> * Review and Insight Contributions:
-> > * Contributing insights and enhancements to refine game stories and average ratings on game pages.
-> > * Reviewer role in the generation of .apk files for project milestones, streamlining the deployment process.
+<details>
+  <summary>Mobile Follow/Unfollow Implementation and Backend Connection</summary>
+
+  * Spearheading the development of mobile follow/unfollow functionality for games, a crucial feature for enhancing user engagement.
+  * Establishing a robust backend connection to ensure the responsiveness and efficiency of the mobile application.
+</details>
+
+<details>
+  <summary>Security Enhancement with API Tokenization</summary>
+
+  * Actively contributing to fortifying the security posture of the mobile application by implementing tokenization into API requests, elevating data security.
+</details>
+
+<details>
+  <summary>User Profile Page Creation</summary>
+
+  * Crafting a comprehensive user profile page within the mobile app to provide users with a seamless display of information and an intuitive interface for enhanced interaction and personalization.
+</details>
+
+<details>
+  <summary>Game Visibility and User Accessibility</summary>
+
+  * Implementing updates to expand game visibility to unregistered users, enticing potential users to explore further and register.
+  * Enhancing the search functionality within the app to ensure users can effortlessly discover and engage with their preferred games.
+</details>
+
+<details>
+  <summary>UI/UX Enhancement - Pixel Overflow Resolution</summary>
+
+  * Addressing nuanced UI/UX concerns, specifically resolving pixel overflow in the pages of mobile app.
+</details>
+
+<details>
+  <summary>Review and Insight Contributions</summary>
+
+  * Contributing insights and enhancements to refine game stories and average ratings on game pages.
+  * Reviewer role in the generation of .apk files for project milestones, streamlining the deployment process.
+</details>
 
 * ###  **Code-related significant issues:**
 
