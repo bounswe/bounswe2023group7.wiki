@@ -212,15 +212,12 @@ Our platform will have different parts to provide users with a good experience. 
 * 1.1.6.4. Group administrators shall be able to add description to their groups.
 * 1.1.6.5. Group administrators shall be able to specify the game on their groups.
 * 1.1.6.6. Group administrators shall be able to discard a group member.
-* 1.1.6.7. Group administrators shall be able to add members to their groups.
-* 1.1.6.8. Group administrators shall be able to make other members group administrators.
-* 1.1.6.9. Group administrators shall be able to leave the group administrator role if there is another group administrator.
-* 1.1.6.10. Users shall be able to display the members of the group.
-* 1.1.6.11. Users shall be able to filter the groups according to games, tags, and names.
-* 1.1.6.12. Users shall be able to sort the groups alphabetically, by number of users, number of empty slots ascending or descending.
-* 1.1.6.13. Users shall be able to participate in the group unless it is full.
-* 1.1.6.14. Users shall be able to leave the group.
-* 1.1.6.15. Users should be able to chat with other group members.
+* 1.1.6.7. Users shall be able to display the members of the group.
+* 1.1.6.8. Users shall be able to filter the groups according to games, tags, and names.
+* 1.1.6.9. Users shall be able to sort the groups alphabetically, by number of users, number of empty slots ascending or descending.
+* 1.1.6.10. Users shall be able to participate in the group unless it is full.
+* 1.1.6.11. Users shall be able to leave the group.
+
 
 </details>
 
