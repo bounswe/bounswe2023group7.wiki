@@ -268,9 +268,7 @@ Our platform will have different parts to provide users with a good experience. 
  
 <details><summary>1.2.5.Recommendations </summary><blockquote>
 
-* 1.2.5.1. System shall recommend the posts according to the user's preferences.
-* 1.2.5.2. System shall recommend other users according to the user's preferences.
-* 1.2.5.3. System shall recommend games for users.
+* 1.2.5.1. System shall recommend games for users.
 
 </blockquote>
 </details>
