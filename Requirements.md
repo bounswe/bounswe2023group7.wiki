@@ -93,7 +93,7 @@ Our platform will have different parts to provide users with a good experience. 
 * 1.1.2.6.3. Users shall be able to add their favorite games on their profiles.
 * 1.1.2.6.4. Users shall be able to share the number of comments on the forum, the number of posts on the forum and number of reviews they published, on their profiles.
 * 1.1.2.6.6. Developers and e-sports players shall be able to add their associated titles/teams/companies to their profiles.
-* 1.1.2.6.7. Users shall be able to share their gaming platform profiles, which are Steam, Epic, IndieGala, Humble Bundle, Ubisoft Connect, GOG, Origins, Xbox Live, itch.io, Google Play Games, on their profiles.
+* 1.1.2.6.7. Users shall be able to share their gaming platform profiles which is Steam on their profiles.
 * 1.1.2.6.8. Users shall be able to display their user types, that are gamer, developer, and e-sports player.
 
 
