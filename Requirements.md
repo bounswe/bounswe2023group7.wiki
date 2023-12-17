@@ -53,9 +53,8 @@ Our platform will have different parts to provide users with a good experience. 
 
 <details><summary>1.1.1.1. Register</summary>
 
-* 1.1.1.1.1. Guests shall be able to register to the platform.
-* 1.1.1.1.2. Users should verify their accounts via e-mails, which proves mail address belongs to user.
-* 1.1.1.1.3. Famous developers, professional e-sports players, famous streamers, famous video producers should be able to get official accounts.
+* 1.1.1.1.1. Guests shall be able to register to the platform with an email address, username, and password.
+* 1.1.1.1.2. Developers and professional e-sports players should be able to get official accounts.
 
 </details>
 
@@ -67,7 +66,6 @@ Our platform will have different parts to provide users with a good experience. 
 <details><summary> 1.1.1.2.5. Password</summary>
 
 * 1.1.1.2.5.1. Users shall be able to change their password.
-* 1.1.1.2.5.2. Users shall be able to reset their password.
 </details>
 </blockquote>
 </details>
@@ -87,16 +85,13 @@ Our platform will have different parts to provide users with a good experience. 
 * 1.1.2.1. Users shall have a profile page.
 * 1.1.2.2. Users shall be able to edit their profile page.
 * 1.1.2.3. Users shall be able to add a profile photo to their profiles.
-* 1.1.2.4. Users should be able to share their game achievements on their profiles.
-* 1.1.2.5. Users should be able to get and share badges on their profiles for experiences in the platform.
 
 <details><summary>1.1.2.6. Personal Information </summary>
 
 * 1.1.2.6.1. Users shall be able to have and display their username on their profile page.
 * 1.1.2.6.2. Users shall have a bio in their profile pages.
-* 1.1.2.6.3. Users shall be able to add tags related to their favorite genre to their profiles.
-* 1.1.2.6.4. Users shall be able to add their favorite games on their profiles.
-* 1.1.2.6.5. Users shall be able to share the number of comments on the forum, the number of posts on the forum and number of reviews they published, on their profiles.
+* 1.1.2.6.3. Users shall be able to add their favorite games on their profiles.
+* 1.1.2.6.4. Users shall be able to share the number of comments on the forum, the number of posts on the forum and number of reviews they published, on their profiles.
 * 1.1.2.6.6. Developers and e-sports players shall be able to add their associated titles/teams/companies to their profiles.
 * 1.1.2.6.7. Users shall be able to share their gaming platform profiles, which are Steam, Epic, IndieGala, Humble Bundle, Ubisoft Connect, GOG, Origins, Xbox Live, itch.io, Google Play Games, on their profiles.
 * 1.1.2.6.8. Users shall be able to display their user types, that are gamer, developer, and e-sports player.
@@ -132,10 +127,6 @@ Our platform will have different parts to provide users with a good experience. 
 <details><summary>1.1.2.10. Actions </summary>
 
 * 1.1.2.10.1. Users shall be able to view the other user’s profiles.
-* 1.1.2.10.2. Users should be able to follow the other users.
-* 1.1.2.10.3. Users should be able to unfollow the other users.
-* 1.1.2.10.4. Users should be able to block some users.
-* 1.1.2.10.5. Users should be able to unblock some users which they blocked.
 
 
 </blockquote></details>
@@ -153,21 +144,19 @@ Our platform will have different parts to provide users with a good experience. 
 * 1.1.3.8. Users should be able to follow the game.
 * 1.1.3.9. Users shall be able to see the number of the followers of the game.
 * 1.1.3.10. Users should be able to see the system requirements of the game.
-* 1.1.3.11. Users should be able to see if his/her computer can run the game or not.
-* 1.1.3.12. Users should be able to add his/her game completion duration. 
-* 1.1.3.13. Users should be able to see average completion duration of the game.
-* 1.1.3.14. Users should be able to see predecessors and succesors of the game if it has.
-* 1.1.3.15. Users should be able to add and modify a guide for the game.
-* 1.1.3.16. Users should be able to see the platforms that the game is downloadable.
-* 1.1.3.17. Users should be able to see the age restrictions (PEGI).
-* 1.1.3.18. Users shall be able to add tag or tags to a game.
+* 1.1.3.11. Users should be able to add his/her game completion duration. 
+* 1.1.3.12. Users should be able to see average completion duration of the game.
+* 1.1.3.13. Users should be able to see predecessors and succesors of the game if it has.
+* 1.1.3.14. Users should be able to add and modify a guide for the game.
+* 1.1.3.15. Users should be able to see the platforms that the game is downloadable.
+* 1.1.3.16. Users should be able to see the age restrictions (PEGI).
+* 1.1.3.17. Users shall be able to add tag or tags to a game.
 
 <details><summary>1.1.3.19. Entity Page</summary><blockquote>
 
-* 1.1.3.19.1. Users shall be able to create a page for game entities.
+* 1.1.3.19.1. Users shall be able to create a page for game entities which are characters, packages, items, and environments.
 * 1.1.3.19.2  Users and guests shall be able to view game entities.
-* 1.1.3.19.3. Game entities are characters, packages, items, and environments.
-* 1.1.3.19.4. Users shall be able to reach the entity pages from game pages.
+* 1.1.3.19.3. Users shall be able to reach the entity pages from game pages.
 
 </blockquote></details>
 </blockquote></details>
@@ -193,14 +182,13 @@ Our platform will have different parts to provide users with a good experience. 
 * 1.1.5.1. Guests and users shall be able to visit the forum.
 * 1.1.5.2. Users shall be able to open a thread.
 * 1.1.5.3. Users shall be able to cite and comment to post.
-* 1.1.5.4. Users shall be able to mention other users in the forum.
-* 1.1.5.5. Users shall be able to like or dislike posts and comments.
-* 1.1.5.6. Users shall be able to cite and comment on the other comments.
-* 1.1.5.7. Users shall be able to edit their comments.
-* 1.1.5.8. Users shall be able to delete their comment on the post.
-* 1.1.5.9. The post owners shall be able to edit their posts.
-* 1.1.5.10. The post owners shall be able to tag their threads.
-* 1.1.5.11. Users should be able to screen image links.
+* 1.1.5.4. Users shall be able to like or dislike posts and comments.
+* 1.1.5.5. Users shall be able to cite and comment on the other comments.
+* 1.1.5.6. Users shall be able to edit their comments.
+* 1.1.5.7. Users shall be able to delete their comment on the post.
+* 1.1.5.8. The post owners shall be able to edit their posts.
+* 1.1.5.9. The post owners shall be able to tag their threads.
+* 1.1.5.10. Users should be able to screen image links.
 
 </blockquote></details>
 
