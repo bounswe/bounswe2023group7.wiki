@@ -239,15 +239,75 @@ I am interested in every subdomain of history. Also, getting lost in the Tolkien
 <!---Note the *double enter* or else Markdown won't work--->
 | Task                 | Subject        | Result   |  Issues  |  Duration  |
 | ------------------   | -------------- | -------  |  ------  |  --------  |
+| Mobile follow/unfollow game backend connection  | Development | Blocked  | [#424](https://github.com/bounswe/bounswe2023group7/issues/424) | -- |
+| Mobile games page | Development | [#451](https://github.com/bounswe/bounswe2023group7/pull/451) | [#313](https://github.com/bounswe/bounswe2023group7/issues/313) | 5 hrs |
 
 </details>
+
 
 <details><summary>Week 8</summary>
 
 <!---Note the *double enter* or else Markdown won't work--->
 | Task                 | Subject        | Result   |  Issues  |  Duration  |
 | ------------------   | -------------- | -------  |  ------  |  --------  |
+| Token for all mobile requests | Development | [#493](https://github.com/bounswe/bounswe2023group7/pull/493) |  [#466](https://github.com/bounswe/bounswe2023group7/issues/466)  | 1 hr |
+| Initialazing user profile page in mobile | Development | [#469](https://github.com/bounswe/bounswe2023group7/issues/469) | [#469](https://github.com/bounswe/bounswe2023group7/issues/469) | 3 hrs |
 
 </details>
+
+<details><summary>Week 9</summary>
+
+<!---Note the *double enter* or else Markdown won't work--->
+| Task                 | Subject        | Result   |  Issues  |  Duration  |
+| ------------------   | -------------- | -------  |  ------  |  --------  |
+| Search in the games | Development | [#602](https://github.com/bounswe/bounswe2023group7/pull/602) | [#530](https://github.com/bounswe/bounswe2023group7/issues/530) | 1.5 hrs |
+| Update the visibility of the game to unregistered user | Development | [#553](https://github.com/bounswe/bounswe2023group7/pull/553) | [#529](https://github.com/bounswe/bounswe2023group7/issues/529) | 2 hrs |
+| User profile page | Development | [#578](https://github.com/bounswe/bounswe2023group7/pull/578) | [#469](https://github.com/bounswe/bounswe2023group7/issues/469) | 6 hrs |
+| Preparing Unit Test Reports and General Testing Plan for Mobile App | Milestone | [result](https://github.com/bounswe/bounswe2023group7/blob/development/reports/m2_group7.md#for-mobile) | [#628](https://github.com/bounswe/bounswe2023group7/issues/628) | 2 hrs |
+
+</details>
+
+<details><summary>Week 10</summary>
+
+<!---Note the *double enter* or else Markdown won't work--->
+| Task                 | Subject        | Result   |  Issues  |  Duration  |
+| ------------------   | -------------- | -------  |  ------  |  --------  |
+| Main Search Page for the Mobile App | Development | [#677](https://github.com/bounswe/bounswe2023group7/pull/677), [#682](https://github.com/bounswe/bounswe2023group7/pull/682) | [#643](https://github.com/bounswe/bounswe2023group7/issues/643) | 6 hrs |
+| Coverting BottomNavigationBar to a reusable widget | Update | [#665](https://github.com/bounswe/bounswe2023group7/pull/665) | [#664](https://github.com/bounswe/bounswe2023group7/issues/664) | 1 hr |
+
+</details>
+
+<details><summary>Week 11</summary>
+
+<!---Note the *double enter* or else Markdown won't work--->
+| Task                 | Subject        | Result   |  Issues  |  Duration  |
+| ------------------   | -------------- | -------  |  ------  |  --------  |
+| Image size problem  | Development | [#736](https://github.com/bounswe/bounswe2023group7/pull/736) | [#689](https://github.com/bounswe/bounswe2023group7/issues/689) | 1.5 hrs |
+| Detailed Game Search   | Development| [#725](https://github.com/bounswe/bounswe2023group7/pull/725) | [#690](https://github.com/bounswe/bounswe2023group7/issues/690) | 5 hrs |
+| Detailed Thread Search | Development | [#734](https://github.com/bounswe/bounswe2023group7/pull/734) | [#691](https://github.com/bounswe/bounswe2023group7/issues/691) | 6 hrs |
+| Merging user search to the Main Search Page | Update | [#745](https://github.com/bounswe/bounswe2023group7/pull/745)  | [#744](https://github.com/bounswe/bounswe2023group7/issues/744) | 2 hrs |
+
+</details>
+
+<details><summary>Week 12</summary>
+
+<!---Note the *double enter* or else Markdown won't work--->
+| Task                 | Subject        | Result   |  Issues  |  Duration  |
+| ------------------   | -------------- | -------  |  ------  |  --------  |
+| ------------------   | -------------- | -------  |  ------  |  --------  |
+| ------------------   | -------------- | -------  |  ------  |  --------  |
+
+</details>
+
+<details><summary>Week 13</summary>
+
+<!---Note the *double enter* or else Markdown won't work--->
+| Task                 | Subject        | Result   |  Issues  |  Duration  |
+| ------------------   | -------------- | -------  |  ------  |  --------  |
+| ------------------   | -------------- | -------  |  ------  |  --------  |
+| ------------------   | -------------- | -------  |  ------  |  --------  |
+
+</details>
+
 
 
