@@ -181,9 +181,9 @@ Our platform will have different parts to provide users with a good experience. 
 
 * 1.1.5.1. Guests and users shall be able to visit the forum.
 * 1.1.5.2. Users shall be able to open a thread.
-* 1.1.5.3. Users shall be able to cite and comment to post.
+* 1.1.5.3. Users shall be able to comment to post.
 * 1.1.5.4. Users shall be able to like or dislike posts and comments.
-* 1.1.5.5. Users shall be able to cite and comment on the other comments.
+* 1.1.5.5. Users shall be able to comment on the other comments.
 * 1.1.5.6. Users shall be able to edit their comments.
 * 1.1.5.7. Users shall be able to delete their comment on the post.
 * 1.1.5.8. The post owners shall be able to edit their posts.
@@ -237,11 +237,11 @@ Our platform will have different parts to provide users with a good experience. 
 
 <details><summary>1.2.2. Search </summary><blockquote>
 
-* 1.2.2.1. System shall allow users to search for forum thread, subforum, forum comment, upcoming titles, gaming communities-groups, users, and games.
+* 1.2.2.1. System shall allow users to search for forum thread, game, upcoming titles, groups, users, and games.
 * 1.2.2.2. System shall allow the user to filter the search for the users, games, and tags.
 * 1.2.2.3. System shall allow users to use sorting features ascending or descending.
 * 1.2.2.4. System shall allow users to sort the threads, alphabetically, by first post date, by last post date,by number of comments in threads.
-* 1.2.2.5. System shall allow users to sort the comments by date, number of replies and difference of upvotes and downvotes for the comment.
+* 1.2.2.5. System shall allow users to sort the comments by date, number of replies and difference of likes and dislikes for the comment.
 * 1.2.2.6. System shall allow users to sort upcoming titles by post date or launch date.
 
 
