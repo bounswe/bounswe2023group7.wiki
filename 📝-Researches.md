@@ -34,3 +34,4 @@
 + [Web3 Annotation Model](https://github.com/bounswe/bounswe2023group7/wiki/Web3-Annotation-Model)
 + [Semantic Search](https://github.com/bounswe/bounswe2023group7/wiki/Semantic-Search)
 + [Geotagging](https://github.com/bounswe/bounswe2023group7/wiki/Geotagging)
++ [Annotation For Frontend](https://github.com/bounswe/bounswe2023group7/wiki/Annotation-%E2%80%90-Frontend)
